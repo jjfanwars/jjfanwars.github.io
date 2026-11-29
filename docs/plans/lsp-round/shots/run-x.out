@@ -1,0 +1,7 @@
+--- tour x-01,x-02,x-03,x-04 med 1280x720 shots 4 2026-11-29T06:30:21.063Z
+start 47557 ms {"first2":489,"sky":28760,"terrain":20,"frame1":12064,"settle":6216}
+x-01-ember-from-frost-tele {"ms":4444,"mean":2.4,"max":62,"dark":0.973,"terr":{"ms":1279,"left":0},"calls":15,"tris":40,"frameMs":675,"alt":28377,"built":1532,"hour":8.73,"chunks":[6,6,6,147,6,6],"r":{"distKm":71480,"FAR":60000000}}
+x-02-home-from-frost-tele {"ms":6935,"mean":3.3,"max":201,"dark":0.955,"terr":{"ms":60,"left":0},"calls":320,"tris":114324,"frameMs":778,"alt":28377,"built":1544,"hour":8.73,"chunks":[6,6,6,144,6,6],"r":{"distKm":52000}}
+x-03-earthrise-moon {"ms":26599,"mean":62.6,"max":245,"dark":0.323,"terr":{"ms":6883,"left":0},"calls":592,"tris":812206,"frameMs":4082,"alt":-957,"built":2292,"hour":8.73,"chunks":[6,476,6,6,6,6],"r":{"sunEl":55.5,"homeEl":18.4}}
+x-04-moon-night-side-surface {"ms":20209,"mean":20.3,"max":73,"dark":0.329,"terr":{"ms":6178,"left":0},"calls":189,"tris":699086,"frameMs":2720,"alt":1173,"built":2996,"hour":8.73,"chunks":[6,484,6,6,6,6],"r":{"sunEl":-47.5}}
+errors [] mem {"chromeMB":3667,"gpuMB":1975,"rendererMB":1193,"procs":12,"freeMB":12408}

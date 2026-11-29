@@ -1,0 +1,41 @@
+site {
+  file: '/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/example/site.png',
+  w: 800,
+  h: 450,
+  mean: 97.5,
+  max: 244,
+  dark: 0,
+  ms: 1583
+}
+orbit fly ap 80110 pe 79141 game t 347.38 missions done [ 'hop', 'space', 'orbit' ]
+orbit shot {
+  file: '/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/example/orbit-hud.png',
+  ms: 286
+}
+info {
+  calls: 221,
+  triangles: 376584,
+  points: 0,
+  lines: 0,
+  geometries: 288,
+  textures: 81,
+  programs: 110,
+  frameMs: 209,
+  gfx: 'low',
+  lite: false,
+  rs: 1,
+  w: 800,
+  h: 450,
+  heapMB: 257
+}
+moon {
+  file: '/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/example/moon.png',
+  w: 800,
+  h: 450,
+  mean: 79.7,
+  max: 214,
+  dark: 0.422,
+  ms: 710
+}
+tests: pad cabin orbit reentry chute moonOrbit moonLand rustOrbit frostOrbit rustWalk frostWalk moonWalk mc deck centre sunrise noon sunset night fuel cloudsMore cloudsLess emberOrbit pebbleOrbit emberWalk pebbleWalk peakWalk roverWalk geyserWalk stationIn
+errors: []

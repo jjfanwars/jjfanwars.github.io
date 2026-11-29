@@ -264,3 +264,6 @@ Sandbox plus missions (21 Nov 2026: 15 missions, see below). Astronauts are thro
 - Cloud shell sphere 256x128 (was 384x192, two meshes).
 - Left alone on purpose (would change the look): terrain triangle budget (~830k in view on foot) and terrain in the near shadow map (~300k).
 
+
+## Career / ships / planets / lag round (29 Nov 2026; owner: "better gameplay loop, proper career mode, more customisable ships, better planets, less lag")
+- **Not built.** Planning work only, saved in `docs/plans/lsp-round/` (read its README first): a proven headless test harness (`harness.js`, `HARNESS.md`) and unreviewed code maps with design proposals for career, ships and planets. Performance profile, loop playtest and save/multiplayer rules were not finished.

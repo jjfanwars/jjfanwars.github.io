@@ -1,0 +1,52 @@
+[31s] setup {"terrChunks":{"n":1326,"v":872,"w":706,"wv":405}}
+[36s] base {"shadow@1024x1024":119.2,"main@800x450":1470.4,"cloud@400x225":5.5,"cloudBlur@400x225":7.3,"atmo@800x450":86.3,"lum@16x8":0.7,"avg@1x1":0.3,"bright@200x112":0.8,"blur@200x112":2.5,"down@50x28":0.3,"blur@50x28":1.3,"comp@800x450":28,"taa@800x450":31.5,"sharp@800x450":10.1,"TOTAL":1764.2,"calls":1091,"tris":2194449}
+[41s] M hide terrain (and its water) [ret 872 hits null] -> {"shadow@1024x1024":-55.8,"main@800x450":-968.9,"TOTAL":-1025.6,"calls":-633,"tris":-1331712}
+[50s] M hide water only [ret 706 hits null] -> {"main@800x450":-50.8,"TOTAL":-50.9,"calls":-141,"tris":-72192}
+[55s] M terrain flat shader (geometry cost kept) [ret 1326 hits null] -> {"main@800x450":-891.4,"TOTAL":-900}
+[62s] M hide site (buildings, grounds, town, trees) [ret undefined hits null] -> {"shadow@1024x1024":-50.5,"main@800x450":-494.7,"cloud@400x225":11.2,"TOTAL":-530.4,"calls":-307,"tris":-822667}
+[70s] M hide hangar inside (gIn) [ret true hits null] -> {"main@800x450":-118.7,"TOTAL":-124.2,"calls":-92,"tris":-73394}
+[77s] M hide trees+flora (gFl) [ret true hits null] -> {"shadow@1024x1024":-36.1,"main@800x450":-293.3,"TOTAL":-332.2,"calls":-105,"tris":-665361}
+[86s] M hide town (gTown) [ret true hits null] -> {"shadow@1024x1024":-10.8,"main@800x450":-108,"TOTAL":-121.4,"calls":-19,"tris":-19728}
+[94s] M hide rocket [ret undefined hits null] -> {"main@800x450":9.4,"TOTAL":1.7,"calls":-133,"tris":-40024}
+[103s] M hide shell clouds (Low) [ret 0 hits null] -> {"main@800x450":-48,"TOTAL":-54.4}
+[112s] M no star background [ret undefined hits null] -> {"shadow@1024x1024":-9.3,"main@800x450":-60.3,"TOTAL":-69.6,"tris":-12}
+[120s] M other worlds hidden (Moon, Rust, Frost, Ember, Pebble) [ret 5 hits null] -> {"main@800x450":8.9,"TOTAL":14.3}
+page.evaluate: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist --no-proxy-server --autoplay-policy=no-user-gesture-required --mute-audio --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --user-data-dir=/tmp/playwright_chromiumdev_profile-Qht34i --remote-debugging-pipe --no-startup-window
+<launched> pid=14127
+[pid=14127][err] [1129/063752.442988:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=14127][err] [1129/063752.443129:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=14127][err] [1129/063752.444076:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=14127][err] [1129/063752.444110:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=14127][err] [1129/063752.447955:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=14127][err] [1129/063752.447972:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[pid=14127][err] [1129/063752.447979:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=14127][err] [1129/063752.447985:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=14127][err] [1129/063752.452411:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[pid=14127][err] [1129/063752.452684:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[pid=14127][err] [1129/063752.454803:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=14127][err] [1129/063752.457530:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[pid=14127][err] [1129/063752.465152:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1652] drmGetDevices2() has not found any devices
+[pid=14127][err] [1129/063752.466579:WARNING:sandbox/policy/linux/sandbox_linux.cc:405] InitializeSandbox() called with multiple threads in process gpu-process.
+[pid=14127][err] [1129/063752.946869:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=14127][err] [1129/063752.983941:INFO:CONSOLE:322] "[.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:41115/space/index.html?noprops (322)
+[pid=14127][err] [1129/063753.088097:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:41115/three-r170.js (7)
+[pid=14127][err] [1129/063753.088703:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:41115/three-r170.js (7)
+[pid=14127][err] [1129/063753.089061:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:41115/three-r170.js (7)
+[pid=14127][err] [1129/063753.092663:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:41115/three-r170.js (7)
+[pid=14127][err] [1129/063758.114159:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=14127][err] [1129/063758.177606:INFO:CONSOLE:337] "[.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:41115/space/index.html?noprops (337)
+[pid=14127][err] [1129/063759.203180:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=14127][err] [1129/063816.384169:INFO:CONSOLE:0] "[.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:41115/space/index.html?noprops (0)
+[pid=14127][err] [1129/063818.708548:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[pid=14127][err] [1129/063823.703374:INFO:CONSOLE:0] "[.WebGL-0xbf40037b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)", source: http://127.0.0.1:41115/space/index.html?noprops (0)
+[pid=14127] <gracefully close start>
+[pid=14127] <forcefully close>
+[pid=14127] <kill>
+[pid=14127] <will force kill>
+[pid=14127][err] [1129/064006.822995:WARNING:content/common/zygote/zygote_communication_linux.cc:335] Error reading message from zygote: Connection reset by peer (104)
+    at /tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/perf/p4-ablate.js:81:42 {
+  log: []
+}

@@ -1,0 +1,999 @@
+{
+ "gfx": "high",
+ "scenes": {
+  "site": {
+   "base": {
+    "main": {
+     "calls": 615,
+     "tris": 1326071
+    },
+    "shadow": {
+     "calls": 1151,
+     "tris": 2308570
+    }
+   },
+   "rows": [
+    {
+     "cat": "terrain Home",
+     "n": 842,
+     "mainCalls": 419,
+     "mainTris": 783872,
+     "shadowCalls": 532,
+     "shadowTris": 1361920
+    },
+    {
+     "cat": "water",
+     "n": 706,
+     "mainCalls": 141,
+     "mainTris": 72192,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "site base (buildings, pads)",
+     "n": 112,
+     "mainCalls": 20,
+     "mainTris": 6952,
+     "shadowCalls": 88,
+     "shadowTris": 43568
+    },
+    {
+     "cat": "hangar inside",
+     "n": 1,
+     "mainCalls": 61,
+     "mainTris": 37680,
+     "shadowCalls": 62,
+     "shadowTris": 71428
+    },
+    {
+     "cat": "grounds",
+     "n": 1,
+     "mainCalls": 7,
+     "mainTris": 8024,
+     "shadowCalls": 41,
+     "shadowTris": 54860
+    },
+    {
+     "cat": "town",
+     "n": 1,
+     "mainCalls": 15,
+     "mainTris": 11466,
+     "shadowCalls": 20,
+     "shadowTris": 19798
+    },
+    {
+     "cat": "flora",
+     "n": 1,
+     "mainCalls": 92,
+     "mainTris": 478065,
+     "shadowCalls": 142,
+     "shadowTris": 676948
+    },
+    {
+     "cat": "rocket",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 266,
+     "shadowTris": 80048
+    },
+    {
+     "cat": "shell clouds",
+     "n": 0
+    },
+    {
+     "cat": "other worlds",
+     "n": 5,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    }
+   ],
+   "census": {
+    "cats": {
+     "rocket": {
+      "meshes": 154,
+      "visible": 148,
+      "tris": 54713,
+      "visTris": 43854,
+      "casters": 130
+     },
+     "rocket (instanced)": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 9648,
+      "visTris": 9648,
+      "casters": 3
+     },
+     "other": {
+      "meshes": 139,
+      "visible": 134,
+      "tris": 10520,
+      "visTris": 3088,
+      "casters": 133
+     },
+     "far moon": {
+      "meshes": 1,
+      "visible": 0,
+      "tris": 65024,
+      "visTris": 0,
+      "casters": 0
+     },
+     "shell clouds": {
+      "meshes": 2,
+      "visible": 0,
+      "tris": 130048,
+      "visTris": 0,
+      "casters": 0
+     },
+     "site base": {
+      "meshes": 117,
+      "visible": 117,
+      "tris": 26014,
+      "visTris": 26014,
+      "casters": 44
+     },
+     "hangar inside": {
+      "meshes": 59,
+      "visible": 59,
+      "tris": 37656,
+      "visTris": 37656,
+      "casters": 31
+     },
+     "grounds": {
+      "meshes": 28,
+      "visible": 28,
+      "tris": 27526,
+      "visTris": 27526,
+      "casters": 21
+     },
+     "grounds (instanced)": {
+      "meshes": 4,
+      "visible": 4,
+      "tris": 756,
+      "visTris": 756,
+      "casters": 0
+     },
+     "town": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 830,
+      "visTris": 830,
+      "casters": 2
+     },
+     "town (instanced)": {
+      "meshes": 14,
+      "visible": 14,
+      "tris": 10708,
+      "visTris": 10708,
+      "casters": 14
+     },
+     "flora (instanced)": {
+      "meshes": 223,
+      "visible": 218,
+      "tris": 818000,
+      "visTris": 814080,
+      "casters": 164
+     },
+     "terrain Home": {
+      "meshes": 1296,
+      "visible": 842,
+      "tris": 3317760,
+      "visTris": 2155520,
+      "casters": 318
+     },
+     "water": {
+      "meshes": 706,
+      "visible": 405,
+      "tris": 361472,
+      "visTris": 207360,
+      "casters": 0
+     },
+     "terrain Moon": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "other (instanced)": {
+      "meshes": 1,
+      "visible": 1,
+      "tris": 720,
+      "visTris": 720,
+      "casters": 0
+     },
+     "terrain Rust": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Frost": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Ember": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Pebble": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     }
+    },
+    "homeLevels": {
+     "4": 20,
+     "5": 72,
+     "6": 72,
+     "7": 72,
+     "8": 72,
+     "9": 72,
+     "10": 72,
+     "11": 72,
+     "12": 72,
+     "13": 70,
+     "14": 80,
+     "15": 96
+    },
+    "chunksVisible": 872,
+    "chunksBuilt": 1326,
+    "materials": 327,
+    "programs": 108,
+    "objects": 2831
+   }
+  },
+  "hangar": {
+   "base": {
+    "main": {
+     "calls": 602,
+     "tris": 1319614
+    },
+    "shadow": {
+     "calls": 1149,
+     "tris": 2303450
+    }
+   },
+   "rows": [
+    {
+     "cat": "terrain Home",
+     "n": 842,
+     "mainCalls": 423,
+     "mainTris": 794112,
+     "shadowCalls": 530,
+     "shadowTris": 1356800
+    },
+    {
+     "cat": "water",
+     "n": 706,
+     "mainCalls": 141,
+     "mainTris": 72192,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "site base (buildings, pads)",
+     "n": 112,
+     "mainCalls": 15,
+     "mainTris": 6872,
+     "shadowCalls": 88,
+     "shadowTris": 43568
+    },
+    {
+     "cat": "hangar inside",
+     "n": 1,
+     "mainCalls": 51,
+     "mainTris": 36840,
+     "shadowCalls": 62,
+     "shadowTris": 71428
+    },
+    {
+     "cat": "grounds",
+     "n": 1,
+     "mainCalls": 7,
+     "mainTris": 8024,
+     "shadowCalls": 41,
+     "shadowTris": 54860
+    },
+    {
+     "cat": "town",
+     "n": 1,
+     "mainCalls": 14,
+     "mainTris": 9626,
+     "shadowCalls": 20,
+     "shadowTris": 19798
+    },
+    {
+     "cat": "flora",
+     "n": 1,
+     "mainCalls": 91,
+     "mainTris": 464128,
+     "shadowCalls": 142,
+     "shadowTris": 676948
+    },
+    {
+     "cat": "rocket",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 266,
+     "shadowTris": 80048
+    },
+    {
+     "cat": "shell clouds",
+     "n": 0
+    },
+    {
+     "cat": "other worlds",
+     "n": 5,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    }
+   ],
+   "census": {
+    "cats": {
+     "rocket": {
+      "meshes": 154,
+      "visible": 148,
+      "tris": 54713,
+      "visTris": 43854,
+      "casters": 130
+     },
+     "rocket (instanced)": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 9648,
+      "visTris": 9648,
+      "casters": 3
+     },
+     "other": {
+      "meshes": 139,
+      "visible": 134,
+      "tris": 10520,
+      "visTris": 3088,
+      "casters": 133
+     },
+     "far moon": {
+      "meshes": 1,
+      "visible": 0,
+      "tris": 65024,
+      "visTris": 0,
+      "casters": 0
+     },
+     "shell clouds": {
+      "meshes": 2,
+      "visible": 0,
+      "tris": 130048,
+      "visTris": 0,
+      "casters": 0
+     },
+     "site base": {
+      "meshes": 117,
+      "visible": 117,
+      "tris": 26014,
+      "visTris": 26014,
+      "casters": 44
+     },
+     "hangar inside": {
+      "meshes": 59,
+      "visible": 59,
+      "tris": 37656,
+      "visTris": 37656,
+      "casters": 31
+     },
+     "grounds": {
+      "meshes": 28,
+      "visible": 28,
+      "tris": 27526,
+      "visTris": 27526,
+      "casters": 21
+     },
+     "grounds (instanced)": {
+      "meshes": 4,
+      "visible": 4,
+      "tris": 756,
+      "visTris": 756,
+      "casters": 0
+     },
+     "town": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 830,
+      "visTris": 830,
+      "casters": 2
+     },
+     "town (instanced)": {
+      "meshes": 14,
+      "visible": 14,
+      "tris": 10708,
+      "visTris": 10708,
+      "casters": 14
+     },
+     "flora (instanced)": {
+      "meshes": 223,
+      "visible": 218,
+      "tris": 818000,
+      "visTris": 814080,
+      "casters": 164
+     },
+     "terrain Home": {
+      "meshes": 1296,
+      "visible": 842,
+      "tris": 3317760,
+      "visTris": 2155520,
+      "casters": 318
+     },
+     "water": {
+      "meshes": 706,
+      "visible": 405,
+      "tris": 361472,
+      "visTris": 207360,
+      "casters": 0
+     },
+     "terrain Moon": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "other (instanced)": {
+      "meshes": 1,
+      "visible": 1,
+      "tris": 720,
+      "visTris": 720,
+      "casters": 0
+     },
+     "terrain Rust": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Frost": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Ember": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Pebble": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     }
+    },
+    "homeLevels": {
+     "4": 20,
+     "5": 72,
+     "6": 72,
+     "7": 72,
+     "8": 72,
+     "9": 72,
+     "10": 72,
+     "11": 72,
+     "12": 72,
+     "13": 70,
+     "14": 80,
+     "15": 96
+    },
+    "chunksVisible": 872,
+    "chunksBuilt": 1326,
+    "materials": 327,
+    "programs": 108,
+    "objects": 2831
+   }
+  },
+  "fly2km": {
+   "base": {
+    "main": {
+     "calls": 497,
+     "tris": 694520
+    },
+    "shadow": {
+     "calls": 465,
+     "tris": 630396
+    }
+   },
+   "rows": [
+    {
+     "cat": "terrain Home",
+     "n": 500,
+     "mainCalls": 300,
+     "mainTris": 475136,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "water",
+     "n": 692,
+     "mainCalls": 143,
+     "mainTris": 73216,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "site base (buildings, pads)",
+     "n": 112,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 44,
+     "shadowTris": 21784
+    },
+    {
+     "cat": "hangar inside",
+     "n": 0
+    },
+    {
+     "cat": "grounds",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 21,
+     "shadowTris": 27436
+    },
+    {
+     "cat": "town",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 16,
+     "shadowTris": 11536
+    },
+    {
+     "cat": "flora",
+     "n": 1,
+     "mainCalls": 40,
+     "mainTris": 92832,
+     "shadowCalls": 118,
+     "shadowTris": 489592
+    },
+    {
+     "cat": "rocket",
+     "n": 1,
+     "mainCalls": 154,
+     "mainTris": 59134,
+     "shadowCalls": 266,
+     "shadowTris": 80048
+    },
+    {
+     "cat": "shell clouds",
+     "n": 0
+    },
+    {
+     "cat": "other worlds",
+     "n": 4,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    }
+   ],
+   "census": {
+    "cats": {
+     "rocket": {
+      "meshes": 154,
+      "visible": 150,
+      "tris": 54713,
+      "visTris": 48974,
+      "casters": 130
+     },
+     "rocket (instanced)": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 9648,
+      "visTris": 9648,
+      "casters": 3
+     },
+     "other": {
+      "meshes": 139,
+      "visible": 118,
+      "tris": 10520,
+      "visTris": 2256,
+      "casters": 117
+     },
+     "far moon": {
+      "meshes": 1,
+      "visible": 1,
+      "tris": 65024,
+      "visTris": 65024,
+      "casters": 0
+     },
+     "shell clouds": {
+      "meshes": 2,
+      "visible": 0,
+      "tris": 130048,
+      "visTris": 0,
+      "casters": 0
+     },
+     "site base": {
+      "meshes": 117,
+      "visible": 117,
+      "tris": 26014,
+      "visTris": 26014,
+      "casters": 44
+     },
+     "hangar inside": {
+      "meshes": 59,
+      "visible": 0,
+      "tris": 37656,
+      "visTris": 0,
+      "casters": 0
+     },
+     "grounds": {
+      "meshes": 28,
+      "visible": 28,
+      "tris": 27526,
+      "visTris": 27526,
+      "casters": 21
+     },
+     "grounds (instanced)": {
+      "meshes": 4,
+      "visible": 4,
+      "tris": 756,
+      "visTris": 756,
+      "casters": 0
+     },
+     "town": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 830,
+      "visTris": 830,
+      "casters": 2
+     },
+     "town (instanced)": {
+      "meshes": 14,
+      "visible": 14,
+      "tris": 10708,
+      "visTris": 10708,
+      "casters": 14
+     },
+     "flora (instanced)": {
+      "meshes": 223,
+      "visible": 166,
+      "tris": 818000,
+      "visTris": 617980,
+      "casters": 158
+     },
+     "terrain Home": {
+      "meshes": 808,
+      "visible": 500,
+      "tris": 2068480,
+      "visTris": 1280000,
+      "casters": 0
+     },
+     "water": {
+      "meshes": 692,
+      "visible": 418,
+      "tris": 354304,
+      "visTris": 214016,
+      "casters": 0
+     },
+     "terrain Moon": {
+      "meshes": 6,
+      "visible": 0,
+      "tris": 15360,
+      "visTris": 0,
+      "casters": 0
+     },
+     "other (instanced)": {
+      "meshes": 1,
+      "visible": 0,
+      "tris": 720,
+      "visTris": 0,
+      "casters": 0
+     },
+     "terrain Rust": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Frost": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Ember": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Pebble": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     }
+    },
+    "homeLevels": {
+     "3": 8,
+     "4": 36,
+     "5": 72,
+     "6": 72,
+     "7": 72,
+     "8": 72,
+     "9": 78,
+     "10": 66,
+     "11": 24
+    },
+    "chunksVisible": 530,
+    "chunksBuilt": 838,
+    "materials": 327,
+    "programs": 119,
+    "objects": 2329
+   }
+  },
+  "orbit": {
+   "base": {
+    "main": {
+     "calls": 236,
+     "tris": 267904
+    },
+    "shadow": {
+     "calls": 236,
+     "tris": 73848
+    }
+   },
+   "rows": [
+    {
+     "cat": "terrain Home",
+     "n": 176,
+     "mainCalls": 96,
+     "mainTris": 149504,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "water",
+     "n": 287,
+     "mainCalls": 47,
+     "mainTris": 24064,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "site base (buildings, pads)",
+     "n": 112,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "hangar inside",
+     "n": 0
+    },
+    {
+     "cat": "grounds",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "town",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "flora",
+     "n": 1,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    },
+    {
+     "cat": "rocket",
+     "n": 1,
+     "mainCalls": 137,
+     "mainTris": 50914,
+     "shadowCalls": 236,
+     "shadowTris": 73848
+    },
+    {
+     "cat": "shell clouds",
+     "n": 0
+    },
+    {
+     "cat": "other worlds",
+     "n": 4,
+     "mainCalls": 0,
+     "mainTris": 0,
+     "shadowCalls": 0,
+     "shadowTris": 0
+    }
+   ],
+   "census": {
+    "cats": {
+     "rocket": {
+      "meshes": 137,
+      "visible": 133,
+      "tris": 46493,
+      "visTris": 40754,
+      "casters": 115
+     },
+     "rocket (instanced)": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 9648,
+      "visTris": 9648,
+      "casters": 3
+     },
+     "other": {
+      "meshes": 139,
+      "visible": 118,
+      "tris": 10520,
+      "visTris": 2256,
+      "casters": 117
+     },
+     "far moon": {
+      "meshes": 1,
+      "visible": 1,
+      "tris": 65024,
+      "visTris": 65024,
+      "casters": 0
+     },
+     "shell clouds": {
+      "meshes": 2,
+      "visible": 0,
+      "tris": 130048,
+      "visTris": 0,
+      "casters": 0
+     },
+     "site base": {
+      "meshes": 117,
+      "visible": 117,
+      "tris": 26014,
+      "visTris": 26014,
+      "casters": 44
+     },
+     "hangar inside": {
+      "meshes": 59,
+      "visible": 0,
+      "tris": 37656,
+      "visTris": 0,
+      "casters": 0
+     },
+     "grounds": {
+      "meshes": 28,
+      "visible": 28,
+      "tris": 27526,
+      "visTris": 27526,
+      "casters": 21
+     },
+     "grounds (instanced)": {
+      "meshes": 4,
+      "visible": 4,
+      "tris": 756,
+      "visTris": 756,
+      "casters": 0
+     },
+     "town": {
+      "meshes": 3,
+      "visible": 3,
+      "tris": 830,
+      "visTris": 830,
+      "casters": 2
+     },
+     "town (instanced)": {
+      "meshes": 14,
+      "visible": 14,
+      "tris": 10708,
+      "visTris": 10708,
+      "casters": 14
+     },
+     "flora (instanced)": {
+      "meshes": 223,
+      "visible": 166,
+      "tris": 818000,
+      "visTris": 617980,
+      "casters": 158
+     },
+     "terrain Home": {
+      "meshes": 296,
+      "visible": 176,
+      "tris": 757760,
+      "visTris": 450560,
+      "casters": 0
+     },
+     "water": {
+      "meshes": 287,
+      "visible": 167,
+      "tris": 146944,
+      "visTris": 85504,
+      "casters": 0
+     },
+     "terrain Moon": {
+      "meshes": 6,
+      "visible": 0,
+      "tris": 15360,
+      "visTris": 0,
+      "casters": 0
+     },
+     "other (instanced)": {
+      "meshes": 1,
+      "visible": 0,
+      "tris": 720,
+      "visTris": 0,
+      "casters": 0
+     },
+     "terrain Rust": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Frost": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Ember": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     },
+     "terrain Pebble": {
+      "meshes": 6,
+      "visible": 6,
+      "tris": 15360,
+      "visTris": 15360,
+      "casters": 0
+     }
+    },
+    "homeLevels": {
+     "2": 16,
+     "3": 48,
+     "4": 48,
+     "5": 64
+    },
+    "chunksVisible": 206,
+    "chunksBuilt": 326,
+    "materials": 324,
+    "programs": 126,
+    "objects": 1393
+   }
+  }
+ },
+ "errors": []
+}

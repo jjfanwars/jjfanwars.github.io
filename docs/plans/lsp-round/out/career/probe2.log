@@ -1,0 +1,45 @@
+STATS
+A flea                                 {"mass":5700,"dv":1492,"dvS":1326,"twr":3.02,"h":10.4,"stages":1,"cost":1060,"warn":[]}
+A2 hammer                              {"mass":9410,"dv":2290,"dvS":2041,"twr":2.99,"h":14.2,"stages":1,"cost":1190,"warn":[]}
+B sL+cricket                           {"mass":4330,"dv":1335,"dvS":1106,"twr":1.17,"h":10.1,"stages":1,"cost":1380,"warn":[]}
+B2 sXL+cricket                         {"mass":5950,"dv":2202,"dvS":1824,"twr":0.85,"h":12.6,"stages":1,"cost":1440,"warn":[]}
+B3 sL+ant                              {"mass":4220,"dv":1422,"dvS":1034,"twr":0.44,"h":9.9,"stages":1,"cost":1400,"warn":[]}
+C flea/dec/hammer                      {"mass":12780,"dv":2980,"dvS":2825,"twr":2.2,"h":18.6,"stages":2,"cost":1530,"warn":[]}
+C2 sL+cricket/dec/hammer               {"mass":11410,"dv":3079,"dvS":2896,"twr":2.47,"h":18.3,"stages":2,"cost":1850,"warn":[]}
+C3 sXL+cricket/dec/hammer              {"mass":13030,"dv":3678,"dvS":3527,"twr":2.16,"h":20.9,"stages":2,"cost":1910,"warn":[]}
+D tS+hopper                            {"mass":5550,"dv":1879,"dvS":1468,"twr":2.3,"h":9.1,"stages":1,"cost":1540,"warn":[]}
+D2 tS+tS+hopper                        {"mass":8250,"dv":2924,"dvS":2285,"twr":1.54,"h":10.3,"stages":1,"cost":1670,"warn":[]}
+D3 tM+hopper                           {"mass":8250,"dv":2924,"dvS":2285,"twr":1.54,"h":10.3,"stages":1,"cost":1640,"warn":[]}
+D4 tM+tS+hopper                        {"mass":10950,"dv":3626,"dvS":2833,"twr":1.16,"h":11.6,"stages":1,"cost":1770,"warn":[]}
+E sXL+cricket/dec/tM+hopper            {"mass":11930,"dv":3991,"dvS":3618,"twr":1.07,"h":18,"stages":2,"cost":2360,"warn":[]}
+E2 tS+cricket/dec/tM+hopper +2flea     {"mass":18230,"dv":4532,"dvS":4075,"twr":2.59,"h":15.3,"stages":3,"cost":2900,"warn":[]}
+C4 sXL+sL+cricket/dec/hammer           {"mass":14650,"dv":4116,"dvS":3987,"twr":1.92,"h":23.5,"stages":2,"cost":2000,"warn":[]}
+C5 sXL+cricket/dec/hammer+flea         {"mass":16400,"dv":4114,"dvS":4068,"twr":1.05,"h":25.3,"stages":3,"cost":2250,"warn":[]}
+D5 tM+tM+hopper                        {"mass":13650,"dv":4141,"dvS":3235,"twr":0.93,"h":12.8,"stages":1,"cost":1870,"warn":[]}
+E3 tS+cricket/dec/tM+tS+hopper         {"mass":14150,"dv":4363,"dvS":3844,"twr":0.9,"h":15.3,"stages":2,"cost":2470,"warn":[]}
+F2 tM+swift/dec/tL+tM+mule             {"mass":25080,"dv":5893,"dvS":5625,"twr":1.9,"h":21.4,"stages":2,"cost":3560,"warn":[]}
+F tM+swift/dec/tL+mule                 {"mass":19520,"dv":5433,"dvS":5221,"twr":2.44,"h":18.9,"stages":2,"cost":3130,"warn":[]}
+G Hopper preset                        {"mass":13700,"dv":3853,"dvS":3467,"twr":3.48,"h":14.3,"stages":1,"cost":2150,"warn":[]}
+H Lucas I                              {"mass":35880,"dv":6925,"dvS":6685,"twr":1.33,"h":26.4,"stages":2,"cost":3990,"warn":[]}
+VERTICAL
+{"name":"C4 sXL+sL+cricket/dec/hammer","out":"landed 5.6 m/s","maxAlt":727043,"maxV":2461,"burn":279,"t":2047,"pad":181584} 334ms
+{"name":"C5 sXL+cricket/dec/hammer+flea","out":"landed 5.6 m/s","maxAlt":1052831,"maxV":2665,"burn":234,"t":2726,"pad":294188} 309ms
+{"name":"D5 tM+tM+hopper","out":"never left the pad","maxAlt":0,"maxV":0,"burn":0,"t":20,"pad":null} 22ms
+{"name":"E3 tS+cricket/dec/tM+tS+hopper","out":"never left the pad","maxAlt":0,"maxV":0,"burn":0,"t":20,"pad":null} 21ms
+GUIDE
+{"name":"C flea/dec/hammer","out":"fell back","t":624,"ap":135397,"pe":-448498,"maxAlt":175484,"bot":1,"fuel":[0,0,0],"dvLeft":0} 89ms
+{"name":"C2 sL+cricket/dec/hammer","out":"fell back","t":372,"ap":62908,"pe":-429656,"maxAlt":85469,"bot":1,"fuel":[0,0,0],"dvLeft":0} 90ms
+{"name":"C3 sXL+cricket/dec/hammer","out":"orbit","t":195,"ap":70037,"pe":24953,"maxAlt":68896,"bot":1,"fuel":[0,104,0],"dvLeft":115} 73ms
+{"name":"D3 tM+hopper","out":"fell back","t":404,"ap":67688,"pe":-463883,"maxAlt":80205,"bot":0,"fuel":[0,0],"dvLeft":0} 68ms
+{"name":"D4 tM+tS+hopper","out":"fell back","t":591,"ap":36096,"pe":-301935,"maxAlt":80110,"bot":0,"fuel":[0,0],"dvLeft":0} 81ms
+{"name":"E sXL+cricket/dec/tM+hopper","out":"timeout","t":4000,"ap":80354,"pe":73501,"maxAlt":80355,"bot":1,"fuel":[0,0,0],"dvLeft":0} 294ms
+{"name":"E2 tS+cricket/dec/tM+hopper +2flea","out":"orbit","t":363,"ap":80067,"pe":79785,"maxAlt":80053,"bot":2,"fuel":[0,0,982,0],"dvLeft":938} 99ms
+{"name":"C4 sXL+sL+cricket/dec/hammer","out":"crash: Hit the ground at 294 m/s (safe is under 12)","t":409,"ap":3267,"pe":-591128,"maxAlt":43698,"bot":1,"fuel":[0,655,0],"dvLeft":568} 109ms
+{"name":"C5 sXL+cricket/dec/hammer+flea","out":"fell back","t":282,"ap":16963,"pe":-579729,"maxAlt":17351,"bot":2,"fuel":[0,0,0,0],"dvLeft":0} 124ms
+{"name":"D5 tM+tM+hopper","out":"never left the pad","t":20,"ap":null,"pe":null,"maxAlt":0,"bot":0,"fuel":[8993,0],"dvLeft":3054} 63ms
+{"name":"E3 tS+cricket/dec/tM+tS+hopper","out":"never left the pad","t":20,"ap":null,"pe":null,"maxAlt":0,"bot":0,"fuel":[6493,2500,0],"dvLeft":1675} 19ms
+{"name":"F2 tM+swift/dec/tL+tM+mule","out":"orbit","t":277,"ap":96227,"pe":59615,"maxAlt":80013,"bot":1,"fuel":[0,3530,0],"dvLeft":2538} 69ms
+{"name":"F tM+swift/dec/tL+mule","out":"orbit","t":250,"ap":81971,"pe":69421,"maxAlt":80350,"bot":1,"fuel":[0,2391,0],"dvLeft":1983} 69ms
+{"name":"G Hopper preset","out":"orbit","t":186,"ap":80723,"pe":77744,"maxAlt":79472,"bot":0,"fuel":[182,0],"dvLeft":142} 61ms
+{"name":"H Lucas I","out":"orbit","t":337,"ap":80084,"pe":79095,"maxAlt":80036,"bot":1,"fuel":[0,6604,0],"dvLeft":3551} 132ms
+errors []

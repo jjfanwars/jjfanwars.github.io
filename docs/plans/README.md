@@ -56,3 +56,5 @@ Seven missions for 2 to 7 players that rotate formats and finish with the bomber
 - [bomber-pacing.md](bomber-pacing.md): flight length, acts, director and tension plan for Operation Red Star
 
 - [iron-express.md](iron-express.md): Iron Express 2.0 "All Aboard" (walkable train, jobs, boarders, acts with breathers) and the emote wheel. Being built 2026-11-09.
+
+- [lsp-round/](lsp-round/README.md): Lucas Space Program career / ships / planets / lag round. Planning only (test harness, code maps, screenshots), stopped 2026-11-29 before any game code changed.

@@ -1,0 +1,901 @@
+{
+ "gfx": "med",
+ "scenes": {
+  "site": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 459,
+     "tris": 868344,
+     "ms": 209.5
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 615,
+     "tris": 1326071,
+     "ms": 2502.2
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 19.9
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 17.6
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 212.4
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.9
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 2
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 4.3
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.7
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 60.3
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 128.8
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 21.5
+    }
+   ],
+   "total": {
+    "calls": 1091,
+    "tris": 2194449,
+    "passMs": 3184.8,
+    "wallMs": 3196.7
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 1091,
+    "triangles": 2194449,
+    "points": 0,
+    "lines": 0,
+    "geometries": 824,
+    "textures": 82,
+    "programs": 106,
+    "frameMs": 3312,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    27.2,
+    20.3,
+    26.1,
+    32.5
+   ]
+  },
+  "hangar": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 457,
+     "tris": 863224,
+     "ms": 170.1
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 602,
+     "tris": 1319614,
+     "ms": 2024.4
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 11.1
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 143.7
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.7
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.9
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 3
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.5
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 40.7
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 50.1
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 13.3
+    }
+   ],
+   "total": {
+    "calls": 1076,
+    "tris": 2182872,
+    "passMs": 2469.3,
+    "wallMs": 2482.3
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 1076,
+    "triangles": 2182872,
+    "points": 0,
+    "lines": 0,
+    "geometries": 838,
+    "textures": 82,
+    "programs": 106,
+    "frameMs": 3015,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    19.9,
+    28.6,
+    23.5,
+    21.9
+   ]
+  },
+  "fly2km": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 133,
+     "tris": 40024,
+     "ms": 17.6
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 497,
+     "tris": 694592,
+     "ms": 877.7
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 46.1
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 12.9
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 126.4
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.3
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.2
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 4.1
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.6
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 28.9
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 68.7
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 16.4
+    }
+   ],
+   "total": {
+    "calls": 647,
+    "tris": 734650,
+    "passMs": 1204.6,
+    "wallMs": 1207.8
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 647,
+    "triangles": 734650,
+    "points": 0,
+    "lines": 0,
+    "geometries": 951,
+    "textures": 90,
+    "programs": 117,
+    "frameMs": 1109,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    13.5,
+    11.9,
+    15.6,
+    5.3
+   ]
+  },
+  "orbit": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 118,
+     "tris": 36924,
+     "ms": 17.3
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 236,
+     "tris": 267973,
+     "ms": 261.4
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 42.1
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 15.2
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 99.4
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.7
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.9
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.7
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 16.4
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 63.9
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 18
+    }
+   ],
+   "total": {
+    "calls": 371,
+    "tris": 304931,
+    "passMs": 540.7,
+    "wallMs": 542.4
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 371,
+    "triangles": 304928,
+    "points": 0,
+    "lines": 0,
+    "geometries": 789,
+    "textures": 128,
+    "programs": 123,
+    "frameMs": 389,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    4.8,
+    7.4,
+    7.7,
+    9.9
+   ]
+  },
+  "moon": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 131040,
+     "ms": 27.7
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 150,
+     "tris": 509862,
+     "ms": 883
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 6.8
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 10.5
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 69.8
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.6
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1.3
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 3
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.3
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 39.7
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 54
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 17
+    }
+   ],
+   "total": {
+    "calls": 168,
+    "tris": 640936,
+    "passMs": 1115.4,
+    "wallMs": 1117.5
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 168,
+    "triangles": 640930,
+    "points": 0,
+    "lines": 0,
+    "geometries": 715,
+    "textures": 128,
+    "programs": 125,
+    "frameMs": 1409,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    5.8,
+    8.6,
+    6.6,
+    5.9
+   ]
+  },
+  "moonOrbit": {
+   "passes": [
+    {
+     "label": "shadow",
+     "size": "1024x1024",
+     "perFrame": 1,
+     "calls": 118,
+     "tris": 36924,
+     "ms": 11
+    },
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 185,
+     "tris": 171219,
+     "ms": 202.2
+    },
+    {
+     "label": "cloud",
+     "size": "400x225",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 7.8
+    },
+    {
+     "label": "cloudBlur",
+     "size": "400x225",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 16.8
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 112.2
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 2.2
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 1
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 3.4
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.2
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 21.3
+    },
+    {
+     "label": "taa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 66.9
+    },
+    {
+     "label": "sharp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 19.8
+    }
+   ],
+   "total": {
+    "calls": 320,
+    "tris": 208177,
+    "passMs": 466.4,
+    "wallMs": 468
+   },
+   "gfx": "med",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 320,
+    "triangles": 208170,
+    "points": 0,
+    "lines": 0,
+    "geometries": 731,
+    "textures": 128,
+    "programs": 125,
+    "frameMs": 450,
+    "gfx": "med",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 215
+   },
+   "jsIssueMs": [
+    5.3,
+    7.2,
+    10.4,
+    10.8
+   ]
+  }
+ },
+ "errors": [],
+ "mem": {
+  "chromeMB": 3263,
+  "gpuMB": 1859,
+  "rendererMB": 904,
+  "procs": 12,
+  "freeMB": 12819
+ }
+}

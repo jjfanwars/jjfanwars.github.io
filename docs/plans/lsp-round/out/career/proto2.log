@@ -1,0 +1,6 @@
+FLIGHT {"st":"landed","done":["hop","space","home"],"cur":"orbit","funds":3340,"sci":21,"log":["liftoff: -1060 -> 1940","discovery Home:fly: +2 sci","milestone hop: +300 funds, +2 sci","discovery Home:high: +3 sci","milestone space: +500 funds, +3 sci","discovery Home:space: +5 sci","milestone home: +600 funds, +3 sci","discovery Home:grass: +3 sci"],"saved":["yc-flight","yc-mis","ye-set"]}
+CRASH {"f0":4140,"mid":3080,"alt":359,"st":"pad","on":false,"funds":3080,"flight":{"cost":1060,"t0":582.1833333333285,"open":true},"cont":false}
+DESK {"prompt":"F · Contracts desk","site":["-71.6","0.1","76.2"]} F fired 1
+shot {"file":"/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/career/proto-3-desk.png","ms":3187}
+SWITCH {"car":{"done":["hop","space","home"],"ship":"Flea Hopper"},"sand":{"done":[],"ship":"Flea Hopper","stages":2,"cont":false}}
+errors []

@@ -1,0 +1,769 @@
+{
+ "gfx": "low",
+ "scenes": {
+  "site": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 617,
+     "tris": 1456119,
+     "ms": 1854.7,
+     "avg": 2128.1
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 107.1,
+     "avg": 131.7
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.7,
+     "avg": 3
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.5,
+     "avg": 1.2
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.9,
+     "avg": 2.5
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.8,
+     "avg": 4.7
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4,
+     "avg": 1.5
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.4,
+     "avg": 1.5
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 39.4,
+     "avg": 46.3
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 13.5,
+     "avg": 21.5
+    }
+   ],
+   "total": {
+    "calls": 630,
+    "tris": 1456145,
+    "passMs": 2021.4,
+    "wallMs": 2351.2
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 630,
+    "triangles": 1456145,
+    "points": 0,
+    "lines": 0,
+    "geometries": 530,
+    "textures": 73,
+    "programs": 100,
+    "frameMs": 2487,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    24.9,
+    21.6,
+    16.5,
+    17.4
+   ]
+  },
+  "hangar": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 604,
+     "tris": 1449662,
+     "ms": 1332.4,
+     "avg": 1341.6
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 76.3,
+     "avg": 77.1
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.8,
+     "avg": 0.8
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4,
+     "avg": 0.4
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.7,
+     "avg": 0.8
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.3,
+     "avg": 2.3
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3,
+     "avg": 0.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.5,
+     "avg": 1.5
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 25.8,
+     "avg": 25.9
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9.5,
+     "avg": 10
+    }
+   ],
+   "total": {
+    "calls": 617,
+    "tris": 1449688,
+    "passMs": 1450,
+    "wallMs": 1472
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 617,
+    "triangles": 1449688,
+    "points": 0,
+    "lines": 0,
+    "geometries": 554,
+    "textures": 73,
+    "programs": 100,
+    "frameMs": 1525,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    17,
+    17.5,
+    15.3,
+    15.5
+   ]
+  },
+  "fly2km": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 499,
+     "tris": 824566,
+     "ms": 479.1,
+     "avg": 481.8
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 76.2,
+     "avg": 76.4
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.6,
+     "avg": 0.7
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3,
+     "avg": 0.4
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.6,
+     "avg": 0.7
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.1,
+     "avg": 2.2
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3,
+     "avg": 0.3
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.2,
+     "avg": 1.3
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 11.7,
+     "avg": 11.9
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9,
+     "avg": 9.2
+    }
+   ],
+   "total": {
+    "calls": 512,
+    "tris": 824592,
+    "passMs": 581.1,
+    "wallMs": 586
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 512,
+    "triangles": 824592,
+    "points": 0,
+    "lines": 0,
+    "geometries": 811,
+    "textures": 81,
+    "programs": 111,
+    "frameMs": 587,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    5.5,
+    7.7,
+    5.9,
+    6.7
+   ]
+  },
+  "orbit": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 238,
+     "tris": 397937,
+     "ms": 140.1,
+     "avg": 152.9
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 46.6,
+     "avg": 48
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.5,
+     "avg": 0.7
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3,
+     "avg": 0.4
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.7,
+     "avg": 0.7
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2,
+     "avg": 2.1
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.3,
+     "avg": 0.3
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.1,
+     "avg": 2.8
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 11.9,
+     "avg": 16.2
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9,
+     "avg": 11
+    }
+   ],
+   "total": {
+    "calls": 251,
+    "tris": 397963,
+    "passMs": 212.5,
+    "wallMs": 236.3
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 251,
+    "triangles": 397954,
+    "points": 0,
+    "lines": 0,
+    "geometries": 695,
+    "textures": 119,
+    "programs": 117,
+    "frameMs": 223,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    3.7,
+    4,
+    4.3,
+    6.1
+   ]
+  },
+  "moon": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 152,
+     "tris": 639813,
+     "ms": 488.7,
+     "avg": 509.4
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 48.5,
+     "avg": 49.1
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.8,
+     "avg": 0.9
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.5,
+     "avg": 0.6
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.8,
+     "avg": 1
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.6,
+     "avg": 3
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.4,
+     "avg": 1.4
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.4,
+     "avg": 2.1
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 26.1,
+     "avg": 30.4
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9.5,
+     "avg": 11
+    }
+   ],
+   "total": {
+    "calls": 165,
+    "tris": 639839,
+    "passMs": 579.3,
+    "wallMs": 610.5
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 165,
+    "triangles": 639836,
+    "points": 0,
+    "lines": 0,
+    "geometries": 622,
+    "textures": 119,
+    "programs": 118,
+    "frameMs": 558,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    4.2,
+    4.3,
+    3.5,
+    3.8
+   ]
+  },
+  "moonOrbit": {
+   "passes": [
+    {
+     "label": "main",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 187,
+     "tris": 301194,
+     "ms": 102.1,
+     "avg": 105.2
+    },
+    {
+     "label": "atmo",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 41.1,
+     "avg": 41.3
+    },
+    {
+     "label": "lum",
+     "size": "16x8",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.5,
+     "avg": 0.5
+    },
+    {
+     "label": "avg",
+     "size": "1x1",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.2,
+     "avg": 0.3
+    },
+    {
+     "label": "bright",
+     "size": "200x112",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.6,
+     "avg": 0.7
+    },
+    {
+     "label": "blur",
+     "size": "200x112",
+     "perFrame": 2,
+     "calls": 2,
+     "tris": 4,
+     "ms": 2.1,
+     "avg": 2.1
+    },
+    {
+     "label": "down",
+     "size": "50x28",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 0.2,
+     "avg": 0.3
+    },
+    {
+     "label": "blur",
+     "size": "50x28",
+     "perFrame": 4,
+     "calls": 4,
+     "tris": 8,
+     "ms": 1.1,
+     "avg": 1.2
+    },
+    {
+     "label": "comp",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 11.7,
+     "avg": 12.8
+    },
+    {
+     "label": "fxaa",
+     "size": "800x450",
+     "perFrame": 1,
+     "calls": 1,
+     "tris": 2,
+     "ms": 9,
+     "avg": 9.2
+    }
+   ],
+   "total": {
+    "calls": 200,
+    "tris": 301220,
+    "passMs": 168.6,
+    "wallMs": 175
+   },
+   "gfx": "low",
+   "lite": false,
+   "w": 800,
+   "h": 450,
+   "info": {
+    "calls": 200,
+    "triangles": 301216,
+    "points": 0,
+    "lines": 0,
+    "geometries": 638,
+    "textures": 119,
+    "programs": 118,
+    "frameMs": 169,
+    "gfx": "low",
+    "lite": false,
+    "rs": 1,
+    "w": 800,
+    "h": 450,
+    "heapMB": 228
+   },
+   "jsIssueMs": [
+    6.5,
+    3.1,
+    3.7,
+    3.3
+   ]
+  }
+ },
+ "errors": [],
+ "mem": {
+  "chromeMB": 1314,
+  "gpuMB": 573,
+  "rendererMB": 491,
+  "procs": 6,
+  "freeMB": 14449
+ }
+}

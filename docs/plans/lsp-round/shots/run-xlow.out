@@ -1,0 +1,7 @@
+--- tour x-05,x-06,x-07,x-08 low 1280x720 shots 4 2026-11-29T06:32:13.703Z
+start 22144 ms {"first2":229,"sky":8352,"terrain":4,"frame1":10093,"settle":3453}
+x-05-home-low-orbit {"ms":4686,"mean":60.1,"max":217,"dark":0.401,"terr":{"ms":632,"left":0},"calls":140,"tris":338982,"frameMs":1173,"alt":80000,"built":1550,"hour":8.73,"chunks":[180,6,6,6,6,6]}
+x-06-home-disc {"ms":5572,"mean":19.6,"max":241,"dark":0.464,"terr":{"ms":0,"left":0},"calls":382,"tris":322778,"frameMs":791,"alt":1200000,"built":1551,"hour":8.73,"chunks":[21,6,6,6,6,6]}
+x-07-rust-surface {"ms":11035,"mean":63.5,"max":142,"dark":0.28,"terr":{"ms":4002,"left":0},"calls":479,"tris":727058,"frameMs":2175,"alt":-2153,"built":2156,"hour":8.73,"chunks":[6,6,365,6,6,6],"r":{"h":-2154.8067127024947,"d":[-0.4021174914287967,0.7537921890019161,-0.5197103605728014]}}
+x-08-rust-low-orbit {"ms":4688,"mean":47.5,"max":126,"dark":0.47,"terr":{"ms":1559,"left":0},"calls":109,"tris":368166,"frameMs":1054,"alt":16800,"built":2408,"hour":8.73,"chunks":[6,6,218,6,6,6]}
+errors [] mem {"chromeMB":2743,"gpuMB":1092,"rendererMB":1147,"procs":12,"freeMB":13261}

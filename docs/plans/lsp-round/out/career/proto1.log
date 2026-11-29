@@ -1,0 +1,44 @@
+sandbox keys before career ye-mis:46 ye-set:50 ye-ship:233
+FLIGHT 1 (Flea, straight up) {
+ "frames": 2900,
+ "st": "landed",
+ "maxAlt": 45023,
+ "landV": 5.637260828613745,
+ "pad": 3598,
+ "done": [
+  "hop",
+  "space"
+ ],
+ "funds": 2740,
+ "sci": 15,
+ "log": [
+  "liftoff: -1060 -> 1940",
+  "discovery Home:fly: +2 sci",
+  "milestone hop: +300 funds, +2 sci",
+  "discovery Home:high: +3 sci",
+  "milestone space: +500 funds, +3 sci",
+  "discovery Home:space: +5 sci"
+ ],
+ "launchHasCar": true,
+ "flog": [
+  "launched",
+  "space",
+  "nearAp",
+  "staged"
+ ],
+ "tGame": 580
+}
+shot {"file":"/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/career/proto-1-landed.png","ms":6125}
+RECOVER {"before":2740,"attachedValue":800,"after":3540,"st":"pad","on":false,"log":["recovered 3598 m from the pad: +800 -> 3540"]}
+REVERT {"f0":3540,"s0":15,"mid":{"funds":2480,"st":"fly","alt":638,"launch":true},"after":{"funds":3540,"sci":15,"st":"pad"},"log":["liftoff: -1060 -> 2480","revert -> 3540"]}
+GATE {"lit":false,"st":"pad","log":["refused: cost 1060 > funds 100"]}
+STORAGE {"all":["yc-mis:96","yc-ship:158","yc-world:27","ye-mis:46","ye-set:50","ye-ship:233"],"sandboxDone":[],"careerDone":["hop","space"],"sandboxShip":"Lucas I","careerShip":"Flea Hopper"}
+BUILDER {"rows":["Mini tankƒ60 · 0.7 t fuel · 0.8 t","Mini tank Lƒ90 · 1.5 t fuel · 1.6 t","Mini tank XLƒ150 · 3 t fuel · 3.2 t"],"n":35,"rad":4,"side":6,"cargo":8}
+GUIDE {"mass":11450,"dv":3794,"twr":1.11,"cost":2340,"name":"T2a tS+cricket/dec/tM+hopper","out":"fell back","t":847,"ap":19733,"pe":-420515,"maxAlt":67876,"bot":1,"fuel":[0,0,0],"dvLeft":0}
+GUIDE {"mass":15390,"dv":4130,"twr":1.83,"cost":2110,"name":"T2b tM+hopper/dec/hammer","out":"orbit","t":274,"ap":80252,"pe":79534,"maxAlt":80049,"bot":1,"fuel":[0,551,0],"dvLeft":514}
+GUIDE {"mass":12690,"dv":3396,"twr":2.22,"cost":2010,"name":"T2c tS+hopper/dec/hammer","out":"fell back","t":427,"ap":40852,"pe":-395184,"maxAlt":80071,"bot":1,"fuel":[0,0,0],"dvLeft":0}
+GUIDE {"mass":9230,"dv":3278,"twr":1.38,"cost":2260,"name":"T2d sXL+cricket/dec/tS+hopper","out":"fell back","t":438,"ap":29745,"pe":-369473,"maxAlt":41890,"bot":1,"fuel":[0,0,0],"dvLeft":0}
+GUIDE {"mass":13030,"dv":3678,"twr":2.16,"cost":1910,"name":"T1b sXL+cricket/dec/hammer (again)","out":"orbit","t":195,"ap":70039,"pe":24952,"maxAlt":68897,"bot":1,"fuel":[0,104,0],"dvLeft":115}
+GUIDE {"mass":19520,"dv":5433,"twr":2.44,"cost":3130,"name":"T3 tM+swift/dec/tL+mule","out":"orbit","t":250,"ap":81974,"pe":69415,"maxAlt":80349,"bot":1,"fuel":[0,2391,0],"dvLeft":1983}
+GUIDE {"mass":35880,"dv":6925,"twr":1.33,"cost":3990,"name":"T3L tM+tM(legs)+swift/dec/tL+tL+mule = Lucas I","out":"orbit","t":337,"ap":80085,"pe":79090,"maxAlt":80034,"bot":1,"fuel":[0,6604,0],"dvLeft":3551}
+errors []

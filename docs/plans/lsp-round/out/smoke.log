@@ -1,0 +1,22 @@
+syntax check space/*.js: ok
+booted in 6353 ms · http://127.0.0.1:35033/space/index.html?noprops · {"chromeMB":925,"gpuMB":118,"rendererMB":550,"procs":8,"freeMB":14844}
+start: {"paused":false,"st":"pad","inRocket":false,"gfx":"low","frames":9,"errs":[],"ms":13063,"parts":{"first2":240,"sky":4862,"terrain":3,"frame1":6228,"settle":1718}}
+shot 1 (space centre, on foot): {"file":"/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/smoke-1-site.png","w":800,"h":450,"mean":97.5,"max":244,"dark":0,"ms":1483}
+on foot, Low: {"calls":630,"triangles":1456145,"points":0,"lines":0,"geometries":530,"textures":73,"programs":100,"frameMs":1504,"gfx":"low","lite":false,"rs":1,"w":800,"h":450,"heapMB":242}
+jump orbit: {"ms":4238,"terrain":{"ms":79,"left":0}}
+before: {"t":0.27,"warp":1,"on":true,"paused":false,"inRocket":true,"st":"fly","body":"Home","stage":1,"stages":3,"lit":true,"thr":0,"sas":"pro","fuel":[20000,10000,0],"alt":80000,"speed":2279,"ap":80000,"pe":80000,"seat":0,"view":"in","playerBody":"Home","test":true,"mission":"hop","done":[]}
+after 5 s: {"t":5.27,"warp":1,"on":true,"paused":false,"inRocket":true,"st":"fly","body":"Home","stage":1,"stages":3,"lit":true,"thr":0,"sas":"pro","fuel":[20000,10000,0],"alt":80000,"speed":2279,"ap":80000,"pe":80000,"seat":0,"view":"in","playerBody":"Home","test":true,"mission":"hop","done":[]}
+shot 2 (80 km orbit, chase view): {"file":"/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/smoke-2-orbit.png","w":800,"h":450,"mean":31,"max":255,"dark":0.551,"ms":306}
+in orbit, Low: {"calls":257,"triangles":340312,"points":0,"lines":0,"geometries":586,"textures":118,"programs":115,"frameMs":505,"gfx":"low","lite":false,"rs":1,"w":800,"h":450,"heapMB":242}
+shot 3 (page with HUD): {"file":"/tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/out/smoke-3-orbit-hud.png","ms":358}
+timings ms: {"open":6584,"start":13063,"shot1":1483,"info1":1510,"jump":4238,"step5s":6,"shot2":306,"info2":509,"shotPage":358,"benchRender":264} · peak Chromium RSS 1330 MB · least free RAM 14394 MB
+console errors during boot (0):
+console errors in total (0):
+warnings (8, distinct):
+  [.WebGL-0x…]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @/space/index.html?noprops:321
+  THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed. @/three-r170.js:6
+  [.WebGL-0x…]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @/space/index.html?noprops:336
+  [.WebGL-0x…]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels @/space/index.html?noprops:0
+  [.WebGL-0x…]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) @/space/index.html?noprops:0
+404s: []
+SMOKE OK

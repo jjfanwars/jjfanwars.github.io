@@ -1,0 +1,34 @@
+DECISION BRIEF: MORE CUSTOMISABLE SHIPS
+
+Full map: /tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/map-ships.md
+Test scripts and pictures: /tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/ships/
+
+FACTS THAT CONSTRAIN THE DESIGN
+1. Paint is broken in flight today. world.js:399 wraps shipApply with two parameters and drops paint, so the launched rocket, the capsule colour, ye-ship, flight saves and crew sync always carry the default scheme, and the builder forgets your paint when reopened. Reproduced: red chequers in the builder, white rocket on the pad.
+2. A design is a flat list of parts, top to bottom, under one fixed capsule. Decouplers split stages; one engine per stage; side sets are 2-4 identical stacks on a host part; fins, legs and RCS are flags drawn four times. Physics reads only per-stage sums. No lift, heat damage, electricity or crossfeed.
+3. The capsule cannot change shape this round: y 21.6-26.1 and the cabin (CAB, SEATS) are hard-coded in about 55 places across 6 files; walking, the Pilot-seat authority, docking and station entry stand on them. Only its outside, the top slot and its constants are free.
+4. Compatibility: unknown fields on a part or in paint are safe everywhere (partOk passes them, PAINT0 fills defaults). An unknown part key rejects the whole design silently (saved designs, flight saves, crew sync): never rename or remove keys, and bump every ?v= tag. The same parts list must keep giving the same stages, because saves and snapshots index fuel by stage. New per-part options must be added to stripD (build.js:175).
+5. Tank textures leak: TANKM is keyed by the whole paint and never pruned. Five keystrokes in the name box took it from 23 to 58 textures, 149 MB of canvas.
+6. Big fins have no physics effect; the docking port part does nothing; legs cannot reach under engines taller than 2.45 m and the warning gives wrong advice (the Deep Space preset ships with it); undo ignores paint.
+7. The catalogue is one 3327 px column with Paint at the bottom. The action bar (bldActs) is the ready place for per-part options.
+8. Lag: the cabin is 111 of the rocket's 157 meshes and is drawn in every view. Hiding it cut an orbit frame on Low from 258 to 162 draw calls.
+
+PROPOSALS, RANKED
+1. Make paint work: the colours you picked, in flight, in saves, in the crew. world.js:399 (forward all arguments); flight.js tankMat (prune the cache); build.js bldPush/bldUndo. S. No risk.
+2. Paint shop: four more patterns, finish (paint, gloss, steel), a badge and the name drawn once, fin and adapter colours, parachute colours, flame colour, Parts and Paint tabs. flight.js PAINT0, tankMat, shipLayout, partMeshes, plumeSet, applyCapPaint; build.js bldInit (environment map: without one steel renders charcoal, tested), bldCatalog, bldPaintUI; index.html CSS. S-M. Low risk; keep #bldPaint inside #bldParts (station.js:279 needs it).
+3. Per-part options: colour (d.c), flame per engine (d.fx), thrust limit (d.lim), 6 side boosters (fits every pairing tested; 8 overlaps). build.js bldActs, stripD, bldPlace; flight.js stageEngine, partMeshes, sideStage; station.js:74. M. Low risk.
+4. Legs that fit: leg length follows the engine under the tank. flight.js shipLayout, legSet; build.js:146. S-M. Low risk.
+5. Three parts, data only, already run through layout, stats, meshes and the catalogue: 5 m nose cone, Rhino 3.8 m vacuum engine (420 kN, Isp 215/348, 1.9 t), small cargo bay (station.js must test cat === 'cargo', not k === 'bay'). S. Risk: stale tabs in a crew.
+6. Share a design as a text code, plus "keep the crew ship". build.js, index.html. S. No risk.
+7. Hide the cabin when the camera is outside. flight.js buildCapsule, flightVisuals. S. Low risk.
+8. Escape tower and Abort (Backspace twice): top-slot part, abort() built on dropStage, parachute armed. flight.js. M. Low risk, nothing new to sync. A stretch, but the best new toy: a failed launch becomes a saved crew.
+9. Small fixes: big fins count, docking port text, pattern buttons overflow.
+
+Build 1-7 and 9 in the session, 8 if time allows. Say no to other capsules, wings, rovers, heat shields, struts, action groups, a staging editor, tank sliders and crossfeed. A satellite payload for the small bay is worth doing only if career gets satellite jobs (M, station.js).
+
+NOT VERIFIED
+- Nothing is implemented. Six boosters, the new parts, the steel finish and the cabin saving were tried with page-only patches; items 2-4 and 8 are designs.
+- GPU cost of the builder on a real laptop (it renders every frame at up to 2x pixels with antialiasing and a 2048 shadow map).
+- The cabin saving on Medium and High (measured on Low only).
+- Stale-client behaviour in a crew: read from the code, not run.
+- Six boosters were laid out and drawn, not flown or dropped.

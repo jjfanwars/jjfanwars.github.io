@@ -1,0 +1,84 @@
+[37s] start {"first2":506,"sky":25901,"terrain":40,"frame1":8115,"settle":2069}
+[38s] props loaded, meshes 3505, requests 41
+[76s] site {"calls":2538,"tris":4369326,"passMs":6196,"wallMs":6384.6}
+### site with props (med, canvas 800x450)
+| pass | target | per frame | calls | tris | ms min (swiftshader) | ms avg | share |
+|---|---|---|---|---|---|---|---|
+| main | 800x450 | 1 | 1336 | 2976268 | 5841.8 | 5965.3 | 94.3% |
+| shadow | 1024x1024 | 1 | 1185 | 1393024 | 178.6 | 214.6 | 2.9% |
+| atmo | 800x450 | 1 | 1 | 2 | 86.9 | 88.2 | 1.4% |
+| taa | 800x450 | 1 | 1 | 2 | 31.6 | 36.2 | 0.5% |
+| comp | 800x450 | 1 | 1 | 2 | 27.4 | 29.3 | 0.4% |
+| sharp | 800x450 | 1 | 1 | 2 | 9.7 | 11.1 | 0.2% |
+| cloudBlur | 400x225 | 2 | 2 | 4 | 7.3 | 9.3 | 0.1% |
+| cloud | 400x225 | 1 | 1 | 2 | 6.9 | 9.7 | 0.1% |
+| blur | 200x112 | 2 | 2 | 4 | 2.3 | 4 | 0.0% |
+| blur | 50x28 | 4 | 4 | 8 | 1.1 | 1.3 | 0.0% |
+| lum | 16x8 | 1 | 1 | 2 | 0.7 | 2.1 | 0.0% |
+| bright | 200x112 | 1 | 1 | 2 | 0.7 | 2.3 | 0.0% |
+| avg | 1x1 | 1 | 1 | 2 | 0.6 | 1.6 | 0.0% |
+| down | 50x28 | 1 | 1 | 2 | 0.4 | 1.8 | 0.0% |
+| **total** | | | 2538 | 4369326 | 6196 | (wall avg 6384.6) | |
+[76s] prop totals {"groups":120,"meshes":720,"tris":524440,"visMeshes":720,"visTris":524440,"casters":720,"materials":119}
+[102s] js issue [23.6,32.3,30.4,17.6]
+[114s] hangar {"calls":1844,"tris":2744547,"passMs":1833.7,"wallMs":1912.3}
+### hangar with props (med, canvas 800x450)
+| pass | target | per frame | calls | tris | ms min (swiftshader) | ms avg | share |
+|---|---|---|---|---|---|---|---|
+| main | 800x450 | 1 | 644 | 1356609 | 1483.1 | 1524.5 | 80.9% |
+| shadow | 1024x1024 | 1 | 1183 | 1387904 | 177.5 | 194.9 | 9.7% |
+| atmo | 800x450 | 1 | 1 | 2 | 85.8 | 93.5 | 4.7% |
+| taa | 800x450 | 1 | 1 | 2 | 31.9 | 33.9 | 1.7% |
+| comp | 800x450 | 1 | 1 | 2 | 27.2 | 27.3 | 1.5% |
+| sharp | 800x450 | 1 | 1 | 2 | 9.9 | 9.9 | 0.5% |
+| cloudBlur | 400x225 | 2 | 2 | 4 | 7.2 | 8.9 | 0.4% |
+| cloud | 400x225 | 1 | 1 | 2 | 5.1 | 6.4 | 0.3% |
+| blur | 200x112 | 2 | 2 | 4 | 2.2 | 2.3 | 0.1% |
+| blur | 50x28 | 4 | 4 | 8 | 1.4 | 1.5 | 0.1% |
+| lum | 16x8 | 1 | 1 | 2 | 0.8 | 0.9 | 0.0% |
+| bright | 200x112 | 1 | 1 | 2 | 0.8 | 0.9 | 0.0% |
+| avg | 1x1 | 1 | 1 | 2 | 0.5 | 0.5 | 0.0% |
+| down | 50x28 | 1 | 1 | 2 | 0.3 | 0.4 | 0.0% |
+| **total** | | | 1844 | 2744547 | 1833.7 | (wall avg 1912.3) | |
+PROP TOTAL (site) {"groups":120,"meshes":720,"tris":524440,"visMeshes":720,"visTris":524440,"casters":720,"materials":119}
+  {"key":"polyhaven/flood_lights","placed":6,"loaded":6,"visibleNow":6,"meshes":450,"trisEach":30471,"trisVisible":182826}
+  {"key":"polyhaven/propane_tank","placed":9,"loaded":9,"visibleNow":9,"meshes":9,"trisEach":5238,"trisVisible":47142}
+  {"key":"polyhaven/fern_02","placed":4,"loaded":4,"visibleNow":4,"meshes":16,"trisEach":5721,"trisVisible":22884}
+  {"key":"polyhaven/portable_generator","placed":3,"loaded":3,"visibleNow":3,"meshes":15,"trisEach":7374,"trisVisible":22122}
+  {"key":"polyhaven/security_camera_01","placed":4,"loaded":4,"visibleNow":4,"meshes":8,"trisEach":5429,"trisVisible":21716}
+  {"key":"polyhaven/utility_box_01","placed":4,"loaded":4,"visibleNow":4,"meshes":4,"trisEach":4404,"trisVisible":17616}
+  {"key":"polyhaven/metal_jerrycan","placed":2,"loaded":2,"visibleNow":2,"meshes":2,"trisEach":8008,"trisVisible":16016}
+  {"key":"kenney-industrial/solar-panel-landscape-group","placed":15,"loaded":15,"visibleNow":15,"meshes":30,"trisEach":976,"trisVisible":14640}
+  {"key":"kenney-car/sedan","placed":7,"loaded":7,"visibleNow":7,"meshes":35,"trisEach":2032,"trisVisible":14224}
+  {"key":"polyhaven/cardboard_box_01","placed":2,"loaded":2,"visibleNow":2,"meshes":2,"trisEach":6780,"trisVisible":13560}
+  {"key":"polyhaven/korean_fire_extinguisher_01","placed":4,"loaded":3,"visibleNow":3,"meshes":9,"trisEach":4169,"trisVisible":12507}
+  {"key":"polyhaven/portable_welding_cart","placed":1,"loaded":1,"visibleNow":1,"meshes":2,"trisEach":11846,"trisVisible":11846}
+  {"key":"polyhaven/metal_toolbox","placed":2,"loaded":2,"visibleNow":2,"meshes":12,"trisEach":5912,"trisVisible":11824}
+  {"key":"polyhaven/tool_cart","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":11756,"trisVisible":11756}
+  {"key":"polyhaven/ladder_sectioned_01","placed":1,"loaded":1,"visibleNow":1,"meshes":4,"trisEach":11708,"trisVisible":11708}
+  {"key":"polyhaven/barrel_01","placed":4,"loaded":4,"visibleNow":4,"meshes":4,"trisEach":2682,"trisVisible":10728}
+  {"key":"polyhaven/old_military_crate","placed":1,"loaded":1,"visibleNow":1,"meshes":10,"trisEach":8940,"trisVisible":8940}
+  {"key":"polyhaven/industrial_storage_cart","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":7603,"trisVisible":7603}
+  {"key":"polyhaven/shrub_03","placed":2,"loaded":2,"visibleNow":2,"meshes":8,"trisEach":3428,"trisVisible":6856}
+  {"key":"polyhaven/metal_stool_01","placed":2,"loaded":2,"visibleNow":2,"meshes":2,"trisEach":3333,"trisVisible":6666}
+  {"key":"polyhaven/wooden_crate_01","placed":2,"loaded":2,"visibleNow":2,"meshes":6,"trisEach":3278,"trisVisible":6556}
+  {"key":"polyhaven/hand_truck","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":6318,"trisVisible":6318}
+  {"key":"kenney-car/truck","placed":3,"loaded":3,"visibleNow":3,"meshes":15,"trisEach":2082,"trisVisible":6246}
+  {"key":"kenney-car/delivery","placed":2,"loaded":2,"visibleNow":2,"meshes":12,"trisEach":2476,"trisVisible":4952}
+  {"key":"kenney-car/suv","placed":2,"loaded":2,"visibleNow":2,"meshes":12,"trisEach":2474,"trisVisible":4948}
+  {"key":"polyhaven/retro_multimeter","placed":1,"loaded":1,"visibleNow":1,"meshes":8,"trisEach":4224,"trisVisible":4224}
+  {"key":"kenney-car/ambulance","placed":1,"loaded":1,"visibleNow":1,"meshes":7,"trisEach":2804,"trisVisible":2804}
+  {"key":"kenney-car/firetruck","placed":1,"loaded":1,"visibleNow":1,"meshes":6,"trisEach":2767,"trisVisible":2767}
+  {"key":"polyhaven/fire_alarm","placed":1,"loaded":1,"visibleNow":1,"meshes":2,"trisEach":2705,"trisVisible":2705}
+  {"key":"kenney-car/tractor-shovel","placed":1,"loaded":1,"visibleNow":1,"meshes":6,"trisEach":2646,"trisVisible":2646}
+  {"key":"kenney-car/truck-flat","placed":1,"loaded":1,"visibleNow":1,"meshes":5,"trisEach":2488,"trisVisible":2488}
+  {"key":"kenney-car/van","placed":1,"loaded":1,"visibleNow":1,"meshes":5,"trisEach":2082,"trisVisible":2082}
+  {"key":"kenney-industrial/shipping-container-b","placed":2,"loaded":2,"visibleNow":2,"meshes":4,"trisEach":402,"trisVisible":804}
+  {"key":"kenney-car/cone","placed":4,"loaded":4,"visibleNow":4,"meshes":4,"trisEach":172,"trisVisible":688}
+  {"key":"kenney-industrial/shipping-container-a","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":402,"trisVisible":402}
+  {"key":"kenney-industrial/shipping-container-c","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":402,"trisVisible":402}
+  {"key":"polyhaven/wetfloorsign_01","placed":1,"loaded":1,"visibleNow":1,"meshes":1,"trisEach":228,"trisVisible":228}
+  {"key":"polyhaven/vintage_spacecraft_instrument","placed":6,"loaded":0,"visibleNow":0,"meshes":0,"trisEach":0,"trisVisible":0}
+  {"key":"polyhaven/classic_laptop","placed":6,"loaded":0,"visibleNow":0,"meshes":0,"trisEach":0,"trisVisible":0}
+  {"key":"polyhaven/potted_plant_04","placed":5,"loaded":0,"visibleNow":0,"meshes":0,"trisEach":0,"trisVisible":0}
+errors [] mem {"chromeMB":1979,"gpuMB":1028,"rendererMB":693,"procs":6,"freeMB":13781}

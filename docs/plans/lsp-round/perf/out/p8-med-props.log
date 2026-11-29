@@ -1,0 +1,113 @@
+
+## site: main 1337 draws / 2976268 tris, shadow 0 / 0; info {"calls":2538,"tris":4369326}; materials drawn {"main":131,"shadow":0}; programs 116; transmission mats 3
+  {"cat":"terrain","main":556,"mainTris":1423360,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"flora","main":184,"mainTris":956130,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"hangar inside (built)","main":117,"mainTris":74352,"shadow":0,"shadowTris":0,"transparentDraws":5}
+  {"cat":"water","main":141,"mainTris":72192,"shadow":0,"shadowTris":0,"transparentDraws":141}
+  {"cat":"prop polyhaven/security_camera_01","main":16,"mainTris":43432,"shadow":0,"shadowTris":0,"transparentDraws":8}
+  {"cat":"prop polyhaven/metal_jerrycan","main":4,"mainTris":32032,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-industrial/solar-panel-landscape-group","main":60,"mainTris":29280,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/cardboard_box_01","main":4,"mainTris":27120,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/korean_fire_extinguisher_01","main":15,"mainTris":24924,"shadow":0,"shadowTris":0,"transparentDraws":9}
+  {"cat":"prop polyhaven/portable_welding_cart","main":4,"mainTris":23692,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop polyhaven/metal_toolbox","main":24,"mainTris":23648,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/tool_cart","main":2,"mainTris":23512,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/ladder_sectioned_01","main":8,"mainTris":23416,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"town","main":30,"mainTris":22932,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/barrel_01","main":8,"mainTris":21456,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/old_military_crate","main":20,"mainTris":17880,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"grounds","main":14,"mainTris":16048,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/industrial_storage_cart","main":2,"mainTris":15206,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/portable_generator","main":11,"mainTris":14782,"shadow":0,"shadowTris":0,"transparentDraws":3}
+  {"cat":"site base","main":40,"mainTris":13904,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/metal_stool_01","main":4,"mainTris":13332,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/wooden_crate_01","main":12,"mainTris":13112,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/hand_truck","main":2,"mainTris":12636,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/propane_tank","main":2,"mainTris":10476,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/retro_multimeter","main":16,"mainTris":8448,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop kenney-car/sedan","main":20,"mainTris":8128,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/fire_alarm","main":4,"mainTris":5410,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/suv","main":12,"mainTris":4948,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/wetfloorsign_01","main":2,"mainTris":456,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"other:Mesh/ShaderMaterial","main":3,"mainTris":24,"shadow":0,"shadowTris":0,"transparentDraws":1}
+
+## hangar: main 645 draws / 1356609 tris, shadow 0 / 0; info {"calls":1844,"tris":2744547}; materials drawn {"main":83,"shadow":0}; programs 116; transmission mats 3
+  {"cat":"terrain","main":282,"mainTris":721920,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"flora","main":91,"mainTris":464128,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"water","main":141,"mainTris":72192,"shadow":0,"shadowTris":0,"transparentDraws":141}
+  {"cat":"hangar inside (built)","main":51,"mainTris":36840,"shadow":0,"shadowTris":0,"transparentDraws":5}
+  {"cat":"prop kenney-industrial/solar-panel-landscape-group","main":30,"mainTris":14640,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/security_camera_01","main":6,"mainTris":10862,"shadow":0,"shadowTris":0,"transparentDraws":4}
+  {"cat":"town","main":14,"mainTris":9626,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"grounds","main":7,"mainTris":8024,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"site base","main":15,"mainTris":6872,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/cardboard_box_01","main":1,"mainTris":6780,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/korean_fire_extinguisher_01","main":4,"mainTris":4485,"shadow":0,"shadowTris":0,"transparentDraws":3}
+  {"cat":"prop polyhaven/wetfloorsign_01","main":1,"mainTris":228,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"other:Mesh/ShaderMaterial","main":2,"mainTris":12,"shadow":0,"shadowTris":0,"transparentDraws":1}
+
+## mission control: main 883 draws / 1574055 tris, shadow 0 / 0; info {"calls":2097,"tris":3016430}; materials drawn {"main":237,"shadow":0}; programs 126; transmission mats 3
+  {"cat":"terrain","main":279,"mainTris":714240,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"flora","main":90,"mainTris":475446,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"water","main":141,"mainTris":72192,"shadow":0,"shadowTris":0,"transparentDraws":141}
+  {"cat":"hangar inside (built)","main":58,"mainTris":37474,"shadow":0,"shadowTris":0,"transparentDraws":5}
+  {"cat":"prop polyhaven/potted_plant_04","main":12,"mainTris":21291,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"site base","main":83,"mainTris":19724,"shadow":0,"shadowTris":0,"transparentDraws":10}
+  {"cat":"prop polyhaven/classic_laptop","main":10,"mainTris":17107,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/metal_jerrycan","main":2,"mainTris":16016,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-industrial/solar-panel-landscape-group","main":30,"mainTris":14640,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/sedan","main":35,"mainTris":14224,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/cardboard_box_01","main":2,"mainTris":13560,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/portable_welding_cart","main":3,"mainTris":11990,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop polyhaven/metal_toolbox","main":12,"mainTris":11824,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/tool_cart","main":1,"mainTris":11756,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/ladder_sectioned_01","main":4,"mainTris":11708,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"town","main":15,"mainTris":11466,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/barrel_01","main":4,"mainTris":10728,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/old_military_crate","main":10,"mainTris":8940,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"grounds","main":8,"mainTris":8192,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/metal_stool_01","main":2,"mainTris":6666,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/wooden_crate_01","main":6,"mainTris":6556,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/hand_truck","main":1,"mainTris":6318,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/vintage_spacecraft_instrument","main":3,"mainTris":5897,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop kenney-car/truck","main":13,"mainTris":5582,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/security_camera_01","main":3,"mainTris":5431,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop polyhaven/propane_tank","main":1,"mainTris":5238,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/delivery","main":12,"mainTris":4952,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/suv","main":12,"mainTris":4948,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/korean_fire_extinguisher_01","main":4,"mainTris":4485,"shadow":0,"shadowTris":0,"transparentDraws":3}
+  {"cat":"prop polyhaven/retro_multimeter","main":9,"mainTris":4226,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop polyhaven/modern_arm_chair_01","main":2,"mainTris":3565,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/fire_alarm","main":2,"mainTris":2705,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/tractor-shovel","main":6,"mainTris":2646,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/van","main":5,"mainTris":2082,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/wetfloorsign_01","main":1,"mainTris":228,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"other:Mesh/ShaderMaterial","main":2,"mainTris":12,"shadow":0,"shadowTris":0,"transparentDraws":1}
+
+## pad, pilot seat (cabin view): main 610 draws / 1142576 tris, shadow 0 / 0; info {"calls":1678,"tris":2297545}; materials drawn {"main":42,"shadow":0}; programs 135; transmission mats 3
+  {"cat":"terrain","main":276,"mainTris":706560,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"flora","main":56,"mainTris":281685,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"water","main":147,"mainTris":75264,"shadow":0,"shadowTris":0,"transparentDraws":147}
+  {"cat":"rocket","main":20,"mainTris":31998,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"prop polyhaven/flood_lights","main":90,"mainTris":30801,"shadow":0,"shadowTris":0,"transparentDraws":30}
+  {"cat":"site base","main":11,"mainTris":7956,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"grounds","main":2,"mainTris":6692,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-industrial/shipping-container-b","main":4,"mainTris":804,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-industrial/shipping-container-a","main":1,"mainTris":402,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-industrial/shipping-container-c","main":1,"mainTris":402,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"other:Mesh/ShaderMaterial","main":2,"mainTris":12,"shadow":0,"shadowTris":0,"transparentDraws":1}
+
+## pad, chase view: main 1682 draws / 2715660 tris, shadow 0 / 0; info {"calls":2756,"tris":3823829}; materials drawn {"main":63,"shadow":0}; programs 142; transmission mats 3
+  {"cat":"terrain","main":560,"mainTris":1433600,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"flora","main":166,"mainTris":811512,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/flood_lights","main":450,"mainTris":182826,"shadow":0,"shadowTris":0,"transparentDraws":90}
+  {"cat":"rocket","main":302,"mainTris":107004,"shadow":0,"shadowTris":0,"transparentDraws":2}
+  {"cat":"water","main":138,"mainTris":70656,"shadow":0,"shadowTris":0,"transparentDraws":138}
+  {"cat":"prop polyhaven/propane_tank","main":8,"mainTris":41904,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"site base","main":34,"mainTris":22432,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/utility_box_01","main":4,"mainTris":17616,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop polyhaven/portable_generator","main":11,"mainTris":14782,"shadow":0,"shadowTris":0,"transparentDraws":3}
+  {"cat":"grounds","main":2,"mainTris":12616,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"prop kenney-car/cone","main":4,"mainTris":688,"shadow":0,"shadowTris":0,"transparentDraws":0}
+  {"cat":"other:Mesh/ShaderMaterial","main":3,"mainTris":24,"shadow":0,"shadowTris":0,"transparentDraws":1}
+errors []

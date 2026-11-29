@@ -1,0 +1,548 @@
+{
+ "nParts": 35,
+ "cats": {
+  "tank": 13,
+  "engine": 11,
+  "srb": 4,
+  "struct": 6,
+  "cargo": 1
+ },
+ "radial": [
+  "fins",
+  "bigfins",
+  "legs",
+  "rcs"
+ ],
+ "modules": [
+  "hub",
+  "hab",
+  "lab",
+  "solar",
+  "depot",
+  "green",
+  "cupola",
+  "tele"
+ ],
+ "prices": {
+  "sS": 60,
+  "sL": 90,
+  "sXL": 150,
+  "ball": 80,
+  "tS": 130,
+  "tM": 230,
+  "tL": 430,
+  "tXL": 830,
+  "hS": 390,
+  "hM": 750,
+  "hL": 1470,
+  "xM": 1630,
+  "xL": 3230,
+  "ant": 430,
+  "cricket": 410,
+  "swift": 590,
+  "hopper": 530,
+  "spike": 670,
+  "twin": 620,
+  "mule": 840,
+  "vector": 1390,
+  "atom": 1890,
+  "titan": 1750,
+  "mammoth": 4840,
+  "flea": 180,
+  "hammer": 310,
+  "thumper": 1050,
+  "kraken": 3130,
+  "dec": 160,
+  "cone": 100,
+  "coneL": 190,
+  "coneH": 340,
+  "wheel": 340,
+  "dock": 160,
+  "bay": 900
+ },
+ "dry": {
+  "sS": 60,
+  "sL": 120,
+  "sXL": 240,
+  "ball": 130,
+  "tS": 200,
+  "tM": 400,
+  "tL": 800,
+  "tXL": 1600,
+  "hS": 720,
+  "hM": 1440,
+  "hL": 2880,
+  "xM": 3200,
+  "xL": 6400,
+  "ant": 150,
+  "cricket": 260,
+  "swift": 300,
+  "hopper": 400,
+  "spike": 850,
+  "twin": 700,
+  "mule": 450,
+  "vector": 1400,
+  "atom": 2600,
+  "titan": 1100,
+  "mammoth": 5200,
+  "flea": 450,
+  "hammer": 960,
+  "thumper": 3840,
+  "kraken": 12160,
+  "dec": 120,
+  "cone": 60,
+  "coneL": 150,
+  "coneH": 300,
+  "wheel": 300,
+  "dock": 120,
+  "bay": 1600
+ },
+ "mis": [
+  [
+   "hop",
+   "First hop",
+   "",
+   4
+  ],
+  [
+   "space",
+   "Touch space",
+   "",
+   3
+  ],
+  [
+   "home",
+   "Safe return",
+   "",
+   4
+  ],
+  [
+   "orbit",
+   "Orbit",
+   "",
+   4
+  ],
+  [
+   "lap",
+   "Around the world",
+   "",
+   2
+  ],
+  [
+   "down",
+   "Come home",
+   "",
+   4
+  ],
+  [
+   "flyby",
+   "Moon flyby",
+   "",
+   4
+  ],
+  [
+   "moonorbit",
+   "Moon orbit",
+   "",
+   3
+  ],
+  [
+   "moonland",
+   "Moon landing",
+   "",
+   4
+  ],
+  [
+   "moonwalk",
+   "Moonwalk",
+   "",
+   2
+  ],
+  [
+   "back",
+   "There and back again",
+   "",
+   5
+  ],
+  [
+   "mystery",
+   "Moon mystery",
+   "",
+   3
+  ],
+  [
+   "rust",
+   "Red world",
+   "",
+   4
+  ],
+  [
+   "frost",
+   "Ice world",
+   "",
+   4
+  ],
+  [
+   "high",
+   "High flyer",
+   "bonus",
+   2
+  ],
+  [
+   "polar",
+   "Over the poles",
+   "bonus",
+   3
+  ],
+  [
+   "splash",
+   "Splashdown",
+   "bonus",
+   2
+  ],
+  [
+   "bull",
+   "Bullseye",
+   "bonus",
+   2
+  ],
+  [
+   "st1",
+   "Start a station",
+   "",
+   3
+  ],
+  [
+   "st2",
+   "Grow your station",
+   "",
+   4
+  ],
+  [
+   "st3",
+   "Visit the station",
+   "",
+   2
+  ],
+  [
+   "st4",
+   "Gas station",
+   "",
+   2
+  ],
+  [
+   "st5",
+   "Space city",
+   "bonus",
+   1
+  ],
+  [
+   "peak",
+   "Peak bagger",
+   "bonus",
+   2
+  ],
+  [
+   "pebble",
+   "Pebble hop",
+   "",
+   5
+  ],
+  [
+   "ember",
+   "Fire world",
+   "",
+   4
+  ],
+  [
+   "fire",
+   "Fire Mountain",
+   "",
+   3
+  ],
+  [
+   "rover",
+   "Rusty's last drive",
+   "",
+   3
+  ],
+  [
+   "geyser",
+   "Ice fountains",
+   "",
+   3
+  ],
+  [
+   "in1",
+   "Moving in",
+   "",
+   2
+  ],
+  [
+   "in2",
+   "Science in orbit",
+   "",
+   2
+  ],
+  [
+   "in3",
+   "Space salad",
+   "bonus",
+   1
+  ],
+  [
+   "in4",
+   "Stargazer",
+   "bonus",
+   1
+  ],
+  [
+   "in5",
+   "Night shift",
+   "bonus",
+   1
+  ]
+ ],
+ "nMis": 34,
+ "misCur": "hop",
+ "presets": {
+  "Lucas I": {
+   "mass": 35880,
+   "dv": 6925,
+   "dvS": 6685,
+   "twr": 1.33,
+   "h": 26.4,
+   "stages": 2,
+   "cost": 3990,
+   "warn": []
+  },
+  "Hopper": {
+   "mass": 13700,
+   "dv": 3853,
+   "dvS": 3467,
+   "twr": 3.48,
+   "h": 14.3,
+   "stages": 1,
+   "cost": 2150,
+   "warn": []
+  },
+  "Lander": {
+   "mass": 46780,
+   "dv": 7152,
+   "dvS": 6850,
+   "twr": 1.02,
+   "h": 31.7,
+   "stages": 2,
+   "cost": 4360,
+   "warn": []
+  },
+  "Heavy": {
+   "mass": 78710,
+   "dv": 8767,
+   "dvS": 8426,
+   "twr": 1.46,
+   "h": 32.4,
+   "stages": 2,
+   "cost": 6460,
+   "warn": []
+  },
+  "Sparrow (solids)": {
+   "mass": 55620,
+   "dv": 7662,
+   "dvS": 7222,
+   "twr": 1.87,
+   "h": 28.9,
+   "stages": 3,
+   "cost": 4940,
+   "warn": []
+  },
+  "Atlas Pro": {
+   "mass": 176660,
+   "dv": 9420,
+   "dvS": 9000,
+   "twr": 2.44,
+   "h": 39.2,
+   "stages": 3,
+   "cost": 10680,
+   "warn": []
+  },
+  "Deep Space (nuclear)": {
+   "mass": 240640,
+   "dv": 16730,
+   "dvS": 16274,
+   "twr": 1.53,
+   "h": 54.3,
+   "stages": 3,
+   "cost": 18560,
+   "warn": []
+  },
+  "Mega Lifter": {
+   "mass": 419760,
+   "dv": 12287,
+   "dvS": 11894,
+   "twr": 2.01,
+   "h": 59.3,
+   "stages": 4,
+   "cost": 23320,
+   "warn": []
+  },
+  "Station Hauler": {
+   "mass": 115820,
+   "dv": 5898,
+   "dvS": 5501,
+   "twr": 2.22,
+   "h": 41.3,
+   "stages": 3,
+   "cost": 9870,
+   "warn": []
+  },
+  "Depot Hauler": {
+   "mass": 179660,
+   "dv": 6363,
+   "dvS": 5965,
+   "twr": 2.4,
+   "h": 43.8,
+   "stages": 3,
+   "cost": 13310,
+   "warn": []
+  }
+ },
+ "ye": 163,
+ "acts": 17,
+ "actsXZ": [
+  [
+   0,
+   -2.2,
+   2.6
+  ],
+  [
+   -15.7,
+   -21.2,
+   1.8
+  ],
+  [
+   -15.2,
+   -16.3,
+   1.8
+  ],
+  [
+   -15.2,
+   -11.2,
+   1.8
+  ],
+  [
+   -15.2,
+   -5.6,
+   1.8
+  ],
+  [
+   -14.5,
+   1.2,
+   1.8
+  ],
+  [
+   -15.2,
+   6.9,
+   1.8
+  ],
+  [
+   -15.2,
+   11.8,
+   1.8
+  ],
+  [
+   -15.2,
+   17.4,
+   1.8
+  ],
+  [
+   14.5,
+   -15.2,
+   1.8
+  ],
+  [
+   14.5,
+   -9.6,
+   1.8
+  ],
+  [
+   15.2,
+   -4.6,
+   1.8
+  ],
+  [
+   15.2,
+   -0.8,
+   1.8
+  ],
+  [
+   15.2,
+   3,
+   1.8
+  ],
+  [
+   15.7,
+   6.4,
+   1.8
+  ],
+  [
+   15.7,
+   9.4,
+   1.8
+  ],
+  [
+   14,
+   18.6,
+   2.6
+  ]
+ ],
+ "pads": [
+  [
+   260,
+   3.4,
+   40
+  ],
+  [
+   260,
+   3.4,
+   -70
+  ]
+ ],
+ "warps": [
+  1,
+  2,
+  4,
+  10,
+  50,
+  100,
+  1000,
+  10000,
+  100000
+ ],
+ "storage": [
+  "ye-set"
+ ],
+ "G0": 9.81,
+ "soi": [
+  [
+   "Moon",
+   2430
+  ],
+  [
+   "Rust",
+   3903
+  ],
+  [
+   "Frost",
+   3728
+  ],
+  [
+   "Ember",
+   2459
+  ],
+  [
+   "Pebble",
+   24
+  ]
+ ]
+}
