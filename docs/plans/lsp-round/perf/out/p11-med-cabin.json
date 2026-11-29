@@ -1,0 +1,166 @@
+{
+ "gfx": "med",
+ "scene": "cabin",
+ "rows": [
+  {
+   "name": "M hide terrain (and its water)",
+   "ret": 851,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4845,
+     "wall": 1252,
+     "cpuHi": 5110
+    },
+    {
+     "cpu": 4920,
+     "wall": 1278,
+     "cpuHi": 5110
+    }
+   ],
+   "abl": {
+    "cpu": 1045,
+    "wall": 278,
+    "cpuHi": 1050
+   },
+   "cpuChange": -78.6,
+   "wallChange": -78,
+   "cpuDelta": -3837,
+   "baseDrift": 1.5
+  },
+  {
+   "name": "A atmo: no march when the view ray through the air is shorter than 60 m (walls, cabin, the rocket in close-up)",
+   "ret": true,
+   "hits": null,
+   "pass": "atmo",
+   "base": [
+    {
+     "cpu": 331,
+     "wall": 87,
+     "cpuHi": 331
+    },
+    {
+     "cpu": 336,
+     "wall": 91,
+     "cpuHi": 339
+    }
+   ],
+   "abl": {
+    "cpu": 231,
+    "wall": 63,
+    "cpuHi": 233
+   },
+   "cpuChange": -30.7,
+   "wallChange": -29.2,
+   "cpuDelta": -102,
+   "baseDrift": 1.5
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 1298,
+   "v": 851,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "passes": {
+  "frame": {
+   "cpu": 5910,
+   "min": 5840,
+   "max": 5970,
+   "wall": 1559
+  },
+  "main": {
+   "cpu": 5075,
+   "min": 5030,
+   "max": 5095,
+   "wall": 1322
+  },
+  "mainPlusShadow": {
+   "cpu": 5375,
+   "min": 5345,
+   "max": 5610,
+   "wall": 1392
+  },
+  "atmo": {
+   "cpu": 333,
+   "min": 332,
+   "max": 338,
+   "wall": 92
+  },
+  "cloud": {
+   "cpu": 46,
+   "min": 46,
+   "max": 47,
+   "wall": 14
+  },
+  "cloudBlur x2": {
+   "cpu": 24,
+   "min": 24,
+   "max": 26,
+   "wall": 7
+  },
+  "taa": {
+   "cpu": 119,
+   "min": 118,
+   "max": 121,
+   "wall": 34
+  },
+  "sharp": {
+   "cpu": 37,
+   "min": 36,
+   "max": 38,
+   "wall": 9
+  },
+  "ssao": {
+   "cpu": 33,
+   "min": 33,
+   "max": 36,
+   "wall": 9
+  },
+  "rays (+4 blurs not counted)": {
+   "cpu": 19,
+   "min": 19,
+   "max": 21,
+   "wall": 5
+  },
+  "comp": {
+   "cpu": 107,
+   "min": 107,
+   "max": 108,
+   "wall": 29
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 10,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 0,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 43,
+   "min": 42,
+   "max": 50,
+   "wall": 13
+  }
+ },
+ "errors": []
+}

@@ -1,0 +1,4871 @@
+{
+ "gfx": "med",
+ "scenes": {
+  "menu": {
+   "frames": 5,
+   "jsMsPerFrame": 21.64,
+   "gpuWaitMsPerFrame": 3396.9,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 12.46
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.36
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.24
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 3397.18
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 2.9
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 2.06
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.86
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0.8
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 0.78
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 0.78
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.76
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»",
+     "ms": 0.72
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 0.7
+    },
+    {
+     "fn": "compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»",
+     "ms": 0.58
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 0.56
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.48
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.48
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.44
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.42
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 0.42
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "ms": 0.4
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.4
+    },
+    {
+     "fn": "b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»",
+     "ms": 0.36
+    },
+    {
+     "fn": "setup three-r170.js:7:361255 «,s=new sr,a=new sr;return{setup:function(r){let s=0,a=0,o=0;for(let t=0;t<9;t++)i.probe[t].set(0,0,0);let l=0,»",
+     "ms": 0.34
+    },
+    {
+     "fn": "setFromMatrix4 three-r170.js:7:10454 «atrix3Column(this,2),this}setFromMatrix4(t){const e=t.elements;return this.set(e[0],e[4],e[8],e[1],e[5],e[9],e»",
+     "ms": 0.28
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.26
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.24
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "ms": 0.22
+    },
+    {
+     "fn": "go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»",
+     "ms": 0.18
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.18
+    },
+    {
+     "fn": "setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»",
+     "ms": 0.18
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.18
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037 «nsity)},refreshMaterialUniforms:function(t,r,s,a,o){r.isMeshBasicMaterial||r.isMeshLambertMaterial?i(t,r):r.is»",
+     "ms": 0.16
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»",
+     "ms": 0.16
+    },
+    {
+     "fn": "isURL :50",
+     "ms": 0.16
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0.14
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:48429 «andByScalar(this.radius),t)}applyMatrix4(t){return this.center.applyMatrix4(t),this.radius=this.radius*t.getMa»",
+     "ms": 0.14
+    },
+    {
+     "fn": "sort three-r170.js:7:359242 «terial=null,e.group=null}},sort:function(t,e){n.length>1&&n.sort(t||El),i.length>1&&i.sort(e||Al),r.length>1&&»",
+     "ms": 0.14
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.14
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 0.14
+    },
+    {
+     "fn": "b three-r170.js:7:344959 «),S=el(r,r.FRAGMENT_SHADER,y);function b(e){if(t.debug.checkShaderErrors){const n=r.getProgramInfoLog(f).trim(»",
+     "ms": 0.12
+    },
+    {
+     "fn": "render three-r170.js:7:457936 «er(\"sessionend\",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error(\"THREE.»",
+     "ms": 0.12
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "ms": 0.1
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 3418.64
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 3418.64
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 3397.18
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 3397.18
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 21.18
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 21.18
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 21.18
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 12.44
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 12.44
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 12.44
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 12.44
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 12.2
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 8.04
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 8
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 7.96
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 6.32
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 5.94
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 5.88
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 5.8
+    },
+    {
+     "fn": "moonFar flight.js:1044",
+     "ms": 4.94
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 4.9
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 4.02
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 3.52
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 3.5
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 3.44
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 3.02
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 2.84
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 2.3
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 2.24
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 2.02
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 1.78
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 1.78
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 1.48
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 1.4
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 1.22
+    },
+    {
+     "fn": "b three-r170.js:7:344959",
+     "ms": 1.08
+    },
+    {
+     "fn": "getUniforms three-r170.js:7:346298",
+     "ms": 1.08
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 1.04
+    },
+    {
+     "fn": "mareAt game.js:110",
+     "ms": 0.84
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0.8
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 0.78
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.78
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.76
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300",
+     "ms": 0.72
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 0.7
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037",
+     "ms": 0.64
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.58
+    },
+    {
+     "fn": "compose three-r170.js:7:59640",
+     "ms": 0.58
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.48
+    },
+    {
+     "fn": "i three-r170.js:7:428187",
+     "ms": 0.48
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.42
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.4
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052",
+     "ms": 0.4
+    },
+    {
+     "fn": "setup three-r170.js:7:361255",
+     "ms": 0.38
+    },
+    {
+     "fn": "setupLights three-r170.js:7:365890",
+     "ms": 0.38
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.38
+    },
+    {
+     "fn": "setFromMatrix4 three-r170.js:7:10454",
+     "ms": 0.28
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.26
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.26
+    },
+    {
+     "fn": "ridged game.js:37",
+     "ms": 0.24
+    }
+   ]
+  },
+  "site": {
+   "frames": 8,
+   "jsMsPerFrame": 17.85,
+   "gpuWaitMsPerFrame": 1782,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 4.6
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 2.51
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.74
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 1782.01
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 2.51
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 1.77
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 1.57
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 1.43
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 1.15
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 1.13
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.55
+    },
+    {
+     "fn": "copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»",
+     "ms": 0.44
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 0.44
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.41
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.31
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.31
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.3
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "ms": 0.28
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»",
+     "ms": 0.25
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.25
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "ms": 0.24
+    },
+    {
+     "fn": "getProgramCacheKey three-r170.js:7:354379 «.clear(),_t},getProgramCacheKey:function(e){const n=[];if(e.shaderID?n.push(e.shaderID):(n.push(e.customVertex»",
+     "ms": 0.24
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.19
+    },
+    {
+     "fn": "map flight.js:936",
+     "ms": 0.19
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.17
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.16
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.15
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.15
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 0.14
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 0.14
+    },
+    {
+     "fn": "setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»",
+     "ms": 0.14
+    },
+    {
+     "fn": "ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»",
+     "ms": 0.13
+    },
+    {
+     "fn": "i three-r170.js:7:428187 «trix(),e.value.copy(t.matrix)}function i(t,i){t.opacity.value=i.opacity,i.color&&t.diffuse.value.copy(i.color)»",
+     "ms": 0.11
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "ms": 0.11
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 0.11
+    },
+    {
+     "fn": "bindBuffer :0",
+     "ms": 0.11
+    },
+    {
+     "fn": "test three-r170.js:7:64602 «k&=~(1<<t)}disableAll(){this.mask=0}test(t){return!!(this.mask&t.mask)}isEnabled(t){return!!(this.mask&1<<t)}}»",
+     "ms": 0.09
+    },
+    {
+     "fn": "(anon) three-r170.js:7:295161 «ENT_ARRAY_BUFFER),(v||a)&&(a=!1,function(n,i,r,s){h();const a=s.attributes,o=r.getAttributes(),l=i.defaultAttr»",
+     "ms": 0.09
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358 «.viewport=c),y.toneMapping=l}function Wt(t,e,n){const i=!0===e.isScene?e.overrideMaterial:null;for(let r=0,s=t»",
+     "ms": 0.09
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.09
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.09
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0.09
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 1797.38
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 1797.38
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 1782.01
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 1782.01
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 15.29
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 15.29
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 15.26
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 7.64
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 7.64
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 7.64
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 7.63
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 7.51
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 7.15
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 6.59
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 6.59
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 6.59
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 6.53
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 4.54
+    },
+    {
+     "fn": "moonFar flight.js:1044",
+     "ms": 4.54
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 4.1
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 3.04
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 3.01
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 3.01
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 2.86
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 2.84
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 2.65
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 2.51
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 2.4
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 2.26
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 2.09
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 1.99
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 1.6
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 1.43
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 1.21
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 1.19
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 1.15
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 1.13
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 1.01
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.9
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.89
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.86
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.76
+    },
+    {
+     "fn": "mareAt game.js:110",
+     "ms": 0.6
+    },
+    {
+     "fn": "ridged game.js:37",
+     "ms": 0.57
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.55
+    },
+    {
+     "fn": "map flight.js:936",
+     "ms": 0.55
+    },
+    {
+     "fn": "copy three-r170.js:7:36239",
+     "ms": 0.44
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.39
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.39
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0.33
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052",
+     "ms": 0.28
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300",
+     "ms": 0.25
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070",
+     "ms": 0.24
+    },
+    {
+     "fn": "getProgramCacheKey three-r170.js:7:354379",
+     "ms": 0.24
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:295161",
+     "ms": 0.2
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.19
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.19
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.16
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.16
+    },
+    {
+     "fn": "oo three-r170.js:7:322106",
+     "ms": 0.15
+    }
+   ]
+  },
+  "paused": {
+   "frames": 5,
+   "jsMsPerFrame": 16.8,
+   "gpuWaitMsPerFrame": 1793.7,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 7.54
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.9
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.24
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 1793.82
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 2.42
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.9
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 1.24
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 0.96
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 0.92
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 0.9
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 0.52
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "ms": 0.52
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.5
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.46
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.4
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.38
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.38
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.36
+    },
+    {
+     "fn": "copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»",
+     "ms": 0.3
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "ms": 0.26
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»",
+     "ms": 0.24
+    },
+    {
+     "fn": "setFromMatrix4 three-r170.js:7:10454 «atrix3Column(this,2),this}setFromMatrix4(t){const e=t.elements;return this.set(e[0],e[4],e[8],e[1],e[5],e[9],e»",
+     "ms": 0.24
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 0.22
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "ms": 0.18
+    },
+    {
+     "fn": "i three-r170.js:7:428187 «trix(),e.value.copy(t.matrix)}function i(t,i){t.opacity.value=i.opacity,i.color&&t.diffuse.value.copy(i.color)»",
+     "ms": 0.18
+    },
+    {
+     "fn": "go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»",
+     "ms": 0.14
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.14
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 0.14
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.14
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.12
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.12
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.1
+    },
+    {
+     "fn": "so three-r170.js:7:321788 «ay(9),ro=new Float32Array(4);function so(t,e,n){const i=t[0];if(i<=0||i>0)return t;const r=e*n;let s=to[r];if(»",
+     "ms": 0.1
+    },
+    {
+     "fn": "get three-r170.js:7:357855 «unction(e){return t.has(e)},get:function(e){let n=t.get(e);return void 0===n&&(n={},t.set(e,n)),n},remove:func»",
+     "ms": 0.1
+    },
+    {
+     "fn": "sort three-r170.js:7:359242 «terial=null,e.group=null}},sort:function(t,e){n.length>1&&n.sort(t||El),i.length>1&&i.sort(e||Al),r.length>1&&»",
+     "ms": 0.1
+    },
+    {
+     "fn": "vertexAttribPointer :0",
+     "ms": 0.1
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.1
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.08
+    },
+    {
+     "fn": "drawArrays :0",
+     "ms": 0.08
+    },
+    {
+     "fn": "s three-r170.js:7:358469 «;let e=0;const n=[],i=[],r=[];function s(n,i,r,s,a,o){let l=t[e];return void 0===l?(l={id:n.id,object:n,geomet»",
+     "ms": 0.08
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.08
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.08
+    },
+    {
+     "fn": "b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»",
+     "ms": 0.08
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 1808.74
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 1808.74
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 1793.82
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 1793.82
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 14.88
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 14.78
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 14.78
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 7.74
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 7.74
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 7.74
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 7.74
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 7.64
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 6.74
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 6.64
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 6.64
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 6.56
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 5.98
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 5.9
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 5.9
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 5.9
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 4.18
+    },
+    {
+     "fn": "moonFar flight.js:1044",
+     "ms": 4.18
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 4.08
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 3.8
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 3.62
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 3.6
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 3.56
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 3.26
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 3.26
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 2.28
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 2.12
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.9
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 1.88
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 1.72
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 1.66
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 1.58
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 1
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 0.98
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 0.92
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 0.9
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 0.88
+    },
+    {
+     "fn": "mareAt game.js:110",
+     "ms": 0.88
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.86
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.72
+    },
+    {
+     "fn": "o three-r170.js:7:293091",
+     "ms": 0.54
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070",
+     "ms": 0.52
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.5
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.5
+    },
+    {
+     "fn": "ridged game.js:37",
+     "ms": 0.48
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.44
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.42
+    },
+    {
+     "fn": "i three-r170.js:7:428187",
+     "ms": 0.34
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037",
+     "ms": 0.34
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.34
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.34
+    },
+    {
+     "fn": "copy three-r170.js:7:36239",
+     "ms": 0.3
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300",
+     "ms": 0.24
+    },
+    {
+     "fn": "setFromMatrix4 three-r170.js:7:10454",
+     "ms": 0.24
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052",
+     "ms": 0.18
+    },
+    {
+     "fn": "getNormalMatrix three-r170.js:7:11747",
+     "ms": 0.16
+    },
+    {
+     "fn": "(anon) three-r170.js:7:295161",
+     "ms": 0.14
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.14
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.14
+    },
+    {
+     "fn": "taaResolve game.js:656",
+     "ms": 0.12
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.12
+    }
+   ]
+  },
+  "hangar": {
+   "frames": 8,
+   "jsMsPerFrame": 17.68,
+   "gpuWaitMsPerFrame": 1855.5,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 6.25
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.16
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.09
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 1855.64
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 2.42
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 1.21
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.16
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 1.09
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 1.05
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 1.02
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 0.91
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.72
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»",
+     "ms": 0.66
+    },
+    {
+     "fn": "render three-r170.js:7:457936 «er(\"sessionend\",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error(\"THREE.»",
+     "ms": 0.41
+    },
+    {
+     "fn": "ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»",
+     "ms": 0.4
+    },
+    {
+     "fn": "copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»",
+     "ms": 0.4
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.36
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.3
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.28
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.25
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.25
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 0.25
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.25
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.23
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.23
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "ms": 0.2
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 0.19
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "ms": 0.17
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 0.16
+    },
+    {
+     "fn": "b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»",
+     "ms": 0.14
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»",
+     "ms": 0.14
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "ms": 0.14
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.14
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.13
+    },
+    {
+     "fn": "i three-r170.js:7:428187 «trix(),e.value.copy(t.matrix)}function i(t,i){t.opacity.value=i.opacity,i.color&&t.diffuse.value.copy(i.color)»",
+     "ms": 0.11
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.09
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.09
+    },
+    {
+     "fn": "El three-r170.js:7:358030 «e:function(){t=new WeakMap}}}function El(t,e){return t.groupOrder!==e.groupOrder?t.groupOrder-e.groupOrder:t.r»",
+     "ms": 0.07
+    },
+    {
+     "fn": "uniform1f :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "s three-r170.js:7:358469 «;let e=0;const n=[],i=[],r=[];function s(n,i,r,s,a,o){let l=t[e];return void 0===l?(l={id:n.id,object:n,geomet»",
+     "ms": 0.06
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.06
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372 «niformLocation(e,n.name),this)}}setValue(t,e,n,i){const r=this.map[e];void 0!==r&&r.setValue(t,n,i)}setOptiona»",
+     "ms": 0.06
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 1872.08
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 1872.08
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 1855.64
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 1855.64
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 16.44
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 16.3
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 16.3
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 8.43
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 8.43
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 8.43
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 8.38
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 8.25
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 7.38
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 7.35
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 7.24
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 6.89
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 6.89
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 6.86
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 6.8
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 4.55
+    },
+    {
+     "fn": "moonFar flight.js:1044",
+     "ms": 4.55
+    },
+    {
+     "fn": "heightAt game.js:119",
+     "ms": 4.1
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 3.86
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 3.42
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 3.36
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 3.11
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 3.11
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 3.06
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "ms": 2.7
+    },
+    {
+     "fn": "mapBuild world.js:422",
+     "ms": 2.61
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 2.25
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 2.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 1.77
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 1.34
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 1.26
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 1.24
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 1.16
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "ms": 1.09
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 1.07
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 1.04
+    },
+    {
+     "fn": "hsh game.js:28",
+     "ms": 1.02
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.95
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.8
+    },
+    {
+     "fn": "mareAt game.js:110",
+     "ms": 0.69
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300",
+     "ms": 0.66
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.63
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.63
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.6
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.59
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.5
+    },
+    {
+     "fn": "ao three-r170.js:7:321993",
+     "ms": 0.4
+    },
+    {
+     "fn": "copy three-r170.js:7:36239",
+     "ms": 0.4
+    },
+    {
+     "fn": "ridged game.js:37",
+     "ms": 0.36
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.28
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.25
+    },
+    {
+     "fn": "o three-r170.js:7:293091",
+     "ms": 0.25
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.23
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.23
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705",
+     "ms": 0.2
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070",
+     "ms": 0.2
+    },
+    {
+     "fn": "i three-r170.js:7:428187",
+     "ms": 0.16
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037",
+     "ms": 0.16
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0.14
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052",
+     "ms": 0.14
+    }
+   ]
+  },
+  "fly2km": {
+   "frames": 8,
+   "jsMsPerFrame": 8.53,
+   "gpuWaitMsPerFrame": 696,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 7.26
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.2
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 696.06
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 1.54
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.6
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.59
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.59
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.36
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.36
+    },
+    {
+     "fn": "copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»",
+     "ms": 0.28
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.23
+    },
+    {
+     "fn": "texSubImage2D :0",
+     "ms": 0.21
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»",
+     "ms": 0.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:295161 «ENT_ARRAY_BUFFER),(v||a)&&(a=!1,function(n,i,r,s){h();const a=s.attributes,o=r.getAttributes(),l=i.defaultAttr»",
+     "ms": 0.2
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "ms": 0.2
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372 «niformLocation(e,n.name),this)}}setValue(t,e,n,i){const r=this.map[e];void 0!==r&&r.setValue(t,n,i)}setOptiona»",
+     "ms": 0.19
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "ms": 0.19
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "ms": 0.17
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.17
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.15
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037 «nsity)},refreshMaterialUniforms:function(t,r,s,a,o){r.isMeshBasicMaterial||r.isMeshLambertMaterial?i(t,r):r.is»",
+     "ms": 0.14
+    },
+    {
+     "fn": "copy three-r170.js:7:21972 «ructor(this.x,this.y,this.z,this.w)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this.w=void 0!==t.w?t.w:1,»",
+     "ms": 0.14
+    },
+    {
+     "fn": "b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»",
+     "ms": 0.11
+    },
+    {
+     "fn": "El three-r170.js:7:358030 «e:function(){t=new WeakMap}}}function El(t,e){return t.groupOrder!==e.groupOrder?t.groupOrder-e.groupOrder:t.r»",
+     "ms": 0.1
+    },
+    {
+     "fn": "ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»",
+     "ms": 0.09
+    },
+    {
+     "fn": "copy three-r170.js:7:83796 «s.constructor(this.r,this.g,this.b)}copy(t){return this.r=t.r,this.g=t.g,this.b=t.b,this}copySRGBToLinear(t){r»",
+     "ms": 0.09
+    },
+    {
+     "fn": "go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»",
+     "ms": 0.06
+    },
+    {
+     "fn": "depthMask :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»",
+     "ms": 0.06
+    },
+    {
+     "fn": "uo three-r170.js:7:322560 «orm2fv(this.addr,e),oo(n,e)}}function uo(t,e){const n=this.cache;if(void 0!==e.x)n[0]===e.x&&n[1]===e.y&&n[2]=»",
+     "ms": 0.06
+    },
+    {
+     "fn": "get three-r170.js:7:357855 «unction(e){return t.has(e)},get:function(e){let n=t.get(e);return void 0===n&&(n={},t.set(e,n)),n},remove:func»",
+     "ms": 0.05
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.05
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.05
+    },
+    {
+     "fn": "s three-r170.js:7:358469 «;let e=0;const n=[],i=[],r=[];function s(n,i,r,s,a,o){let l=t[e];return void 0===l?(l={id:n.id,object:n,geomet»",
+     "ms": 0.05
+    },
+    {
+     "fn": "render three-r170.js:7:457936 «er(\"sessionend\",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error(\"THREE.»",
+     "ms": 0.05
+    },
+    {
+     "fn": "useProgram :0",
+     "ms": 0.05
+    },
+    {
+     "fn": "_promiseAwareJsonValueNoThrow :327",
+     "ms": 0.05
+    },
+    {
+     "fn": "fillText :0",
+     "ms": 0.05
+    },
+    {
+     "fn": "getNormalMatrix three-r170.js:7:11747 «5],e[5]=e[7],e[7]=t,this}getNormalMatrix(t){return this.setFromMatrix4(t).invert().transpose()}transposeIntoAr»",
+     "ms": 0.03
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "blendFuncSeparate :0",
+     "ms": 0.03
+    }
+   ],
+   "incl": [
+    {
+     "fn": "(anon) :1",
+     "ms": 704.67
+    },
+    {
+     "fn": "evaluate :305",
+     "ms": 704.64
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 696.06
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 696.06
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 8.53
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 8.53
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 8.53
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 8.2
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 8.2
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 8.2
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 8.18
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 8.15
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 3.51
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 3.49
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 3.49
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 3.49
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 2.51
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 2
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 1.59
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 1.29
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 1.11
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.93
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.65
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.61
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.59
+    },
+    {
+     "fn": "o three-r170.js:7:293091",
+     "ms": 0.59
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.5
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.44
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.39
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.38
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.35
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 0.35
+    },
+    {
+     "fn": "wo three-r170.js:7:325162",
+     "ms": 0.31
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.3
+    },
+    {
+     "fn": "E three-r170.js:7:390832",
+     "ms": 0.29
+    },
+    {
+     "fn": "copy three-r170.js:7:36239",
+     "ms": 0.28
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037",
+     "ms": 0.25
+    },
+    {
+     "fn": "L three-r170.js:7:393661",
+     "ms": 0.24
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.23
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.23
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.23
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.23
+    },
+    {
+     "fn": "texSubImage2D :0",
+     "ms": 0.21
+    },
+    {
+     "fn": "texSubImage2D three-r170.js:7:381101",
+     "ms": 0.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294300",
+     "ms": 0.21
+    },
+    {
+     "fn": "(anon) three-r170.js:7:295161",
+     "ms": 0.2
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070",
+     "ms": 0.2
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052",
+     "ms": 0.19
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.16
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.16
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.16
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.16
+    },
+    {
+     "fn": "taaResolve game.js:656",
+     "ms": 0.16
+    },
+    {
+     "fn": "setMaterial three-r170.js:7:378764",
+     "ms": 0.14
+    },
+    {
+     "fn": "copy three-r170.js:7:21972",
+     "ms": 0.14
+    },
+    {
+     "fn": "sort three-r170.js:7:359242",
+     "ms": 0.13
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.11
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.11
+    },
+    {
+     "fn": "i three-r170.js:7:428187",
+     "ms": 0.11
+    },
+    {
+     "fn": "El three-r170.js:7:358030",
+     "ms": 0.1
+    },
+    {
+     "fn": "ao three-r170.js:7:321993",
+     "ms": 0.09
+    },
+    {
+     "fn": "copy three-r170.js:7:83796",
+     "ms": 0.09
+    },
+    {
+     "fn": "depthMask :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "setMask three-r170.js:7:373721",
+     "ms": 0.06
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705",
+     "ms": 0.06
+    },
+    {
+     "fn": "uo three-r170.js:7:322560",
+     "ms": 0.06
+    },
+    {
+     "fn": "get three-r170.js:7:357855",
+     "ms": 0.05
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0.05
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0.05
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.05
+    }
+   ]
+  },
+  "flyLogic": {
+   "frames": 300,
+   "jsMsPerFrame": 0.63,
+   "gpuWaitMsPerFrame": 0,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 0.19
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.02
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    }
+   ],
+   "top": [
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.14
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.14
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.05
+    },
+    {
+     "fn": "_pcmp flight.js:575",
+     "ms": 0.04
+    },
+    {
+     "fn": "attDial polish.js:11",
+     "ms": 0.04
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.03
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.02
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.01
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.01
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "flightHud flight.js:757",
+     "ms": 0.01
+    },
+    {
+     "fn": "add :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "fillText :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "setTxt flight.js:755",
+     "ms": 0
+    },
+    {
+     "fn": "setFromRotationMatrix three-r170.js:7:62497 «ngeCallback(),this}setFromRotationMatrix(t,e=this._order,n=!0){const i=t.elements,r=i[0],s=i[4],a=i[8],o=i[1],»",
+     "ms": 0
+    },
+    {
+     "fn": "hud flight.js:1091",
+     "ms": 0
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0
+    },
+    {
+     "fn": "camera flight.js:1089",
+     "ms": 0
+    },
+    {
+     "fn": "worldCull world.js:396",
+     "ms": 0
+    },
+    {
+     "fn": "scrBg flight.js:905",
+     "ms": 0
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 0
+    },
+    {
+     "fn": "querySelectorAll :0",
+     "ms": 0
+    },
+    {
+     "fn": "flightCamera flight.js:640",
+     "ms": 0
+    },
+    {
+     "fn": "getShaderInfoLog :0",
+     "ms": 0
+    },
+    {
+     "fn": "stkDraw ui.js:8",
+     "ms": 0
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0
+    },
+    {
+     "fn": "FLIGHT.hud ui.js:49",
+     "ms": 0
+    },
+    {
+     "fn": "lmStep places.js:55",
+     "ms": 0
+    },
+    {
+     "fn": "clearRect :0",
+     "ms": 0
+    },
+    {
+     "fn": "moonRocks game.js:1318",
+     "ms": 0
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0
+    },
+    {
+     "fn": "lmWorld places.js:53",
+     "ms": 0
+    },
+    {
+     "fn": "vaporStep mission.js:331",
+     "ms": 0
+    },
+    {
+     "fn": "flowStep flow.js:13",
+     "ms": 0
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0
+    },
+    {
+     "fn": "now :0",
+     "ms": 0
+    },
+    {
+     "fn": "orbit flight.js:916",
+     "ms": 0
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 0.63
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 0.63
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.62
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 0.62
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.62
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.41
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.41
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.41
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.36
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.36
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.36
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.36
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.34
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.32
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.hud polish.js:83",
+     "ms": 0.09
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.05
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.05
+    },
+    {
+     "fn": "_pcmp flight.js:575",
+     "ms": 0.04
+    },
+    {
+     "fn": "attDial nav.js:205",
+     "ms": 0.04
+    },
+    {
+     "fn": "attDial polish.js:11",
+     "ms": 0.04
+    },
+    {
+     "fn": "FLIGHT.hud ui.js:49",
+     "ms": 0.04
+    },
+    {
+     "fn": "FLIGHT.hud inside.js:202",
+     "ms": 0.04
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.04
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0.03
+    },
+    {
+     "fn": "fromScene three-r170.js:7:303930",
+     "ms": 0.02
+    },
+    {
+     "fn": "updateEnv game.js:341",
+     "ms": 0.02
+    },
+    {
+     "fn": "hud flight.js:1091",
+     "ms": 0.02
+    },
+    {
+     "fn": "_sceneToCubeUV three-r170.js:7:308974",
+     "ms": 0.02
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 0.02
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 0.02
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 0.02
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 0.02
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 0.02
+    },
+    {
+     "fn": "flightHud flight.js:757",
+     "ms": 0.01
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.01
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "b three-r170.js:7:344959",
+     "ms": 0.01
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0.01
+    },
+    {
+     "fn": "camera flight.js:1089",
+     "ms": 0.01
+    },
+    {
+     "fn": "step flight.js:1088",
+     "ms": 0.01
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0.01
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "flightCamera flight.js:640",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep station.js:190",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep net.js:128",
+     "ms": 0.01
+    },
+    {
+     "fn": "add :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "scrBg flight.js:905",
+     "ms": 0.01
+    },
+    {
+     "fn": "fillText :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "orbit flight.js:916",
+     "ms": 0.01
+    },
+    {
+     "fn": "$ game.js:5",
+     "ms": 0
+    },
+    {
+     "fn": "setFromQuaternion three-r170.js:7:63714",
+     "ms": 0
+    },
+    {
+     "fn": "(anon) three-r170.js:7:65254",
+     "ms": 0
+    },
+    {
+     "fn": "setTxt flight.js:755",
+     "ms": 0
+    },
+    {
+     "fn": "stkDraw ui.js:8",
+     "ms": 0
+    },
+    {
+     "fn": "setFromRotationMatrix three-r170.js:7:62497",
+     "ms": 0
+    },
+    {
+     "fn": "groundR game.js:933",
+     "ms": 0
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0
+    },
+    {
+     "fn": "stationHud station.js:249",
+     "ms": 0
+    },
+    {
+     "fn": "tele flight.js:912",
+     "ms": 0
+    },
+    {
+     "fn": "_blur three-r170.js:7:310441",
+     "ms": 0
+    },
+    {
+     "fn": "_applyPMREM three-r170.js:7:310179",
+     "ms": 0
+    },
+    {
+     "fn": "worldCull world.js:396",
+     "ms": 0
+    },
+    {
+     "fn": "copy three-r170.js:7:31053",
+     "ms": 0
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 0
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 0
+    },
+    {
+     "fn": "querySelectorAll :0",
+     "ms": 0
+    },
+    {
+     "fn": "lmStep places.js:55",
+     "ms": 0
+    }
+   ]
+  },
+  "orbit": {
+   "frames": 8,
+   "jsMsPerFrame": 6.53,
+   "gpuWaitMsPerFrame": 445.8,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 7.6
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.03
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 446.31
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.84
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569 «(n.layers)&&Xt(a,e,n,o,l,c)}}function Xt(t,e,n,i,r,s){t.onBeforeRender(y,e,n,i,r,s),t.modelViewMatrix.multiply»",
+     "ms": 0.51
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.49
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.44
+    },
+    {
+     "fn": "uniform1f :0",
+     "ms": 0.28
+    },
+    {
+     "fn": "useProgram :0",
+     "ms": 0.23
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 0.16
+    },
+    {
+     "fn": "copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»",
+     "ms": 0.15
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.14
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.14
+    },
+    {
+     "fn": "compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»",
+     "ms": 0.14
+    },
+    {
+     "fn": "uo three-r170.js:7:322560 «orm2fv(this.addr,e),oo(n,e)}}function uo(t,e){const n=this.cache;if(void 0!==e.x)n[0]===e.x&&n[1]===e.y&&n[2]=»",
+     "ms": 0.14
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.13
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "ms": 0.13
+    },
+    {
+     "fn": "disable :0",
+     "ms": 0.11
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.11
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.11
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.11
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.1
+    },
+    {
+     "fn": "qt three-r170.js:7:455024 «t.onAfterRender(y,e,n,i,r,s)}function qt(t,e,n){!0!==e.isScene&&(e=q);const i=tt.get(t),r=v.state.lights,s=v.s»",
+     "ms": 0.09
+    },
+    {
+     "fn": "setupLightsView three-r170.js:7:365929 «n(){e.setup(n)},setupLightsView:function(t){e.setupView(n,t)},pushLight:function(t){n.push(t)},pushShadow:func»",
+     "ms": 0.09
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.09
+    },
+    {
+     "fn": "scissor :0",
+     "ms": 0.09
+    },
+    {
+     "fn": "attDial polish.js:11",
+     "ms": 0.07
+    },
+    {
+     "fn": "uniformMatrix3fv :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "get alphaTest three-r170.js:7:87609 «ersion=0,this._alphaTest=0}get alphaTest(){return this._alphaTest}set alphaTest(t){this._alphaTest>0!=t>0&&thi»",
+     "ms": 0.07
+    },
+    {
+     "fn": "bindFramebuffer :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "fo three-r170.js:7:323329 «fv(this.addr,!1,ro),oo(n,i)}}function fo(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»",
+     "ms": 0.07
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.06
+    },
+    {
+     "fn": "go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»",
+     "ms": 0.06
+    },
+    {
+     "fn": "stkDraw ui.js:8",
+     "ms": 0.05
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.05
+    },
+    {
+     "fn": "getParameters three-r170.js:7:348380 «\":`uv${t}`}return{getParameters:function(s,o,h,g,v){const _=g.fog,x=v.geometry,y=s.isMeshStandardMaterial?g.en»",
+     "ms": 0.04
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.04
+    },
+    {
+     "fn": "ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»",
+     "ms": 0.04
+    },
+    {
+     "fn": "sasDir station.js:196",
+     "ms": 0.03
+    },
+    {
+     "fn": "(anon) :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "n three-r170.js:7:428106 «fr,$l=new sr;function Ql(t,e){function n(t,e){!0===t.matrixAutoUpdate&&t.updateMatrix(),e.value.copy(t.matrix)»",
+     "ms": 0.03
+    },
+    {
+     "fn": "copy three-r170.js:7:10174 «rn this.set(1,0,0,0,1,0,0,0,1),this}copy(t){const e=this.elements,n=t.elements;return e[0]=n[0],e[1]=n[1],e[2]»",
+     "ms": 0.03
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 452.69
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 452.69
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 446.31
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 446.31
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 6.35
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 6.35
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 6.35
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 5.64
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 5.64
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 5.64
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 5.64
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 5.44
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 3.26
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 3.13
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 3.13
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 2.69
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 1.9
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 1.2
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 1.06
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 1.01
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.99
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.95
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.78
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 0.66
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.57
+    },
+    {
+     "fn": "taaResolve game.js:656",
+     "ms": 0.55
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.53
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 0.49
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.49
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.44
+    },
+    {
+     "fn": "o three-r170.js:7:293091",
+     "ms": 0.44
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 0.33
+    },
+    {
+     "fn": "co three-r170.js:7:322295",
+     "ms": 0.3
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.29
+    },
+    {
+     "fn": "uniform1f :0",
+     "ms": 0.28
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.25
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.25
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.25
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.23
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.23
+    },
+    {
+     "fn": "useProgram :0",
+     "ms": 0.23
+    },
+    {
+     "fn": "useProgram three-r170.js:7:378685",
+     "ms": 0.23
+    },
+    {
+     "fn": "FLIGHT.hud polish.js:83",
+     "ms": 0.21
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.2
+    },
+    {
+     "fn": "setRenderTarget three-r170.js:7:460331",
+     "ms": 0.2
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0.2
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.2
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.2
+    },
+    {
+     "fn": "fo three-r170.js:7:323329",
+     "ms": 0.19
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.17
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0.15
+    },
+    {
+     "fn": "copy three-r170.js:7:36239",
+     "ms": 0.15
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.14
+    },
+    {
+     "fn": "clear three-r170.js:7:443118",
+     "ms": 0.14
+    },
+    {
+     "fn": "render three-r170.js:7:290515",
+     "ms": 0.14
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.14
+    },
+    {
+     "fn": "setTest three-r170.js:7:373664",
+     "ms": 0.14
+    },
+    {
+     "fn": "compose three-r170.js:7:59640",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.hud ui.js:49",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.hud inside.js:202",
+     "ms": 0.14
+    },
+    {
+     "fn": "uo three-r170.js:7:322560",
+     "ms": 0.14
+    },
+    {
+     "fn": "disable :0",
+     "ms": 0.11
+    },
+    {
+     "fn": "st three-r170.js:7:375782",
+     "ms": 0.11
+    },
+    {
+     "fn": "setMaterial three-r170.js:7:378764",
+     "ms": 0.11
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.11
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.11
+    },
+    {
+     "fn": "setupLightsView three-r170.js:7:365929",
+     "ms": 0.11
+    },
+    {
+     "fn": "bindFramebuffer three-r170.js:7:378218",
+     "ms": 0.1
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705",
+     "ms": 0.1
+    },
+    {
+     "fn": "i three-r170.js:7:428187",
+     "ms": 0.09
+    }
+   ]
+  },
+  "orbitLogic": {
+   "frames": 300,
+   "jsMsPerFrame": 0.46,
+   "gpuWaitMsPerFrame": 0,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 0.19
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.02
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    }
+   ],
+   "top": [
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.13
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.12
+    },
+    {
+     "fn": "_pcmp flight.js:575",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.01
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.01
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.01
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.01
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "fillText :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "gravAt flight.js:24",
+     "ms": 0.01
+    },
+    {
+     "fn": "satPos flight.js:14",
+     "ms": 0.01
+    },
+    {
+     "fn": "getProgramParameter :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "attDial polish.js:11",
+     "ms": 0
+    },
+    {
+     "fn": "step flight.js:1088",
+     "ms": 0
+    },
+    {
+     "fn": "flightHud flight.js:757",
+     "ms": 0
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0
+    },
+    {
+     "fn": "add :0",
+     "ms": 0
+    },
+    {
+     "fn": "misPoll mission.js:234",
+     "ms": 0
+    },
+    {
+     "fn": "hud flight.js:1091",
+     "ms": 0
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 0
+    },
+    {
+     "fn": "$ game.js:5",
+     "ms": 0
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0
+    },
+    {
+     "fn": "getContext :0",
+     "ms": 0
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0
+    },
+    {
+     "fn": "sndExtra extras.js:51",
+     "ms": 0
+    },
+    {
+     "fn": "length three-r170.js:7:39348 «his.x+this.y*this.y+this.z*this.z}length(){return Math.sqrt(this.x*this.x+this.y*this.y+this.z*this.z)}manhatt»",
+     "ms": 0
+    },
+    {
+     "fn": "rocketStep station.js:190",
+     "ms": 0
+    },
+    {
+     "fn": "setTxt flight.js:755",
+     "ms": 0
+    },
+    {
+     "fn": "getShaderInfoLog :0",
+     "ms": 0
+    },
+    {
+     "fn": "tele flight.js:912",
+     "ms": 0
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0
+    },
+    {
+     "fn": "fillRect :0",
+     "ms": 0
+    },
+    {
+     "fn": "predict mission.js:14",
+     "ms": 0
+    },
+    {
+     "fn": "(anon) polish.js:22",
+     "ms": 0
+    },
+    {
+     "fn": "addScaledVector three-r170.js:7:36486 «+e.y,this.z=t.z+e.z,this}addScaledVector(t,e){return this.x+=t.x*e,this.y+=t.y*e,this.z+=t.z*e,this}sub(t){ret»",
+     "ms": 0
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 0.46
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 0.46
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 0.46
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.46
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.45
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.34
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.34
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.34
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.32
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.32
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.32
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.32
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0.3
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.28
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.27
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.13
+    },
+    {
+     "fn": "FLIGHT.hud polish.js:83",
+     "ms": 0.04
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.hud ui.js:49",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.hud inside.js:202",
+     "ms": 0.03
+    },
+    {
+     "fn": "_pcmp flight.js:575",
+     "ms": 0.03
+    },
+    {
+     "fn": "fromScene three-r170.js:7:303930",
+     "ms": 0.02
+    },
+    {
+     "fn": "updateEnv game.js:341",
+     "ms": 0.02
+    },
+    {
+     "fn": "_sceneToCubeUV three-r170.js:7:308974",
+     "ms": 0.02
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.02
+    },
+    {
+     "fn": "misPoll mission.js:234",
+     "ms": 0.02
+    },
+    {
+     "fn": "misPoll extras.js:110",
+     "ms": 0.02
+    },
+    {
+     "fn": "step flight.js:1088",
+     "ms": 0.02
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.02
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 0.02
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 0.01
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 0.01
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 0.01
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 0.01
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 0.01
+    },
+    {
+     "fn": "attDial nav.js:205",
+     "ms": 0.01
+    },
+    {
+     "fn": "predict mission.js:14",
+     "ms": 0.01
+    },
+    {
+     "fn": "hud flight.js:1091",
+     "ms": 0.01
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.01
+    },
+    {
+     "fn": "b three-r170.js:7:344959",
+     "ms": 0.01
+    },
+    {
+     "fn": "getUniforms three-r170.js:7:346298",
+     "ms": 0.01
+    },
+    {
+     "fn": "updateScreens flight.js:960",
+     "ms": 0.01
+    },
+    {
+     "fn": "attDial polish.js:11",
+     "ms": 0.01
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0.01
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.01
+    },
+    {
+     "fn": "flightHud flight.js:757",
+     "ms": 0.01
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep station.js:190",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep net.js:128",
+     "ms": 0.01
+    },
+    {
+     "fn": "fillText :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "gravAt flight.js:24",
+     "ms": 0.01
+    },
+    {
+     "fn": "$ game.js:5",
+     "ms": 0.01
+    },
+    {
+     "fn": "satPos flight.js:14",
+     "ms": 0.01
+    },
+    {
+     "fn": "getProgramParameter :0",
+     "ms": 0.01
+    },
+    {
+     "fn": "camera flight.js:1089",
+     "ms": 0.01
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0
+    },
+    {
+     "fn": "orbit flight.js:916",
+     "ms": 0
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "ms": 0
+    },
+    {
+     "fn": "add :0",
+     "ms": 0
+    },
+    {
+     "fn": "tele flight.js:912",
+     "ms": 0
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 0
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 0
+    },
+    {
+     "fn": "(anon) polish.js:22",
+     "ms": 0
+    },
+    {
+     "fn": "bodyState game.js:56",
+     "ms": 0
+    },
+    {
+     "fn": "getContext :0",
+     "ms": 0
+    },
+    {
+     "fn": "_halfBlur three-r170.js:7:310582",
+     "ms": 0
+    },
+    {
+     "fn": "_blur three-r170.js:7:310441",
+     "ms": 0
+    },
+    {
+     "fn": "_applyPMREM three-r170.js:7:310179",
+     "ms": 0
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0
+    },
+    {
+     "fn": "scrBg flight.js:905",
+     "ms": 0
+    }
+   ]
+  },
+  "map": {
+   "frames": 8,
+   "jsMsPerFrame": 1.38,
+   "gpuWaitMsPerFrame": 15.8,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 12.31
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.2
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 16.91
+    },
+    {
+     "fn": "satPos flight.js:14",
+     "ms": 0.13
+    },
+    {
+     "fn": "mapRender mission.js:112",
+     "ms": 0.06
+    },
+    {
+     "fn": "(anon) places.js:73",
+     "ms": 0.04
+    },
+    {
+     "fn": "prj mission.js:132",
+     "ms": 0.03
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.03
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.03
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:37294 «applyMatrix3(t).normalize()}applyMatrix4(t){const e=this.x,n=this.y,i=this.z,r=t.elements,s=1/(r[3]*e+r[7]*n+r»",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0.03
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 17.32
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 17.32
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 16.91
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 16.91
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.41
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 0.41
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.41
+    },
+    {
+     "fn": "mapRender places.js:73",
+     "ms": 0.3
+    },
+    {
+     "fn": "mapRender net.js:229",
+     "ms": 0.3
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 0.3
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 0.3
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 0.3
+    },
+    {
+     "fn": "mapRender mission.js:112",
+     "ms": 0.26
+    },
+    {
+     "fn": "mapRender extras.js:107",
+     "ms": 0.26
+    },
+    {
+     "fn": "mapRender world.js:436",
+     "ms": 0.26
+    },
+    {
+     "fn": "mapRender nav.js:148",
+     "ms": 0.26
+    },
+    {
+     "fn": "mapRender station.js:265",
+     "ms": 0.26
+    },
+    {
+     "fn": "satPos flight.js:14",
+     "ms": 0.13
+    },
+    {
+     "fn": "prj mission.js:132",
+     "ms": 0.06
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.06
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.06
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.06
+    },
+    {
+     "fn": "(anon) places.js:73",
+     "ms": 0.04
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.03
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "engHud nav.js:197",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.hud ui.js:49",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.hud inside.js:202",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.hud polish.js:83",
+     "ms": 0.03
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.03
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.03
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.03
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.03
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "clear three-r170.js:7:443118",
+     "ms": 0.03
+    },
+    {
+     "fn": "render three-r170.js:7:290515",
+     "ms": 0.03
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 0.03
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:37294",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep station.js:190",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep net.js:128",
+     "ms": 0.03
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0.03
+    },
+    {
+     "fn": "step flight.js:1088",
+     "ms": 0.03
+    }
+   ]
+  },
+  "moon": {
+   "frames": 8,
+   "jsMsPerFrame": 3.9,
+   "gpuWaitMsPerFrame": 1095.5,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 6.51
+    },
+    {
+     "fn": "(idle) :0",
+     "ms": 0.3
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 1096.5
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:48429 «andByScalar(this.radius),t)}applyMatrix4(t){return this.center.applyMatrix4(t),this.radius=this.radius*t.getMa»",
+     "ms": 0.5
+    },
+    {
+     "fn": "ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»",
+     "ms": 0.44
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.3
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.26
+    },
+    {
+     "fn": "setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»",
+     "ms": 0.14
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "ms": 0.14
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "ms": 0.09
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.09
+    },
+    {
+     "fn": "bindTexture :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.06
+    },
+    {
+     "fn": "compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»",
+     "ms": 0.05
+    },
+    {
+     "fn": "updateMatrix three-r170.js:7:69927 «(e),e.traverseAncestors(t))}updateMatrix(){this.matrix.compose(this.position,this.quaternion,this.scale),this.»",
+     "ms": 0.05
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.05
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.05
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.04
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 0.03
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 0.03
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 0.03
+    },
+    {
+     "fn": "update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»",
+     "ms": 0.03
+    },
+    {
+     "fn": "gravAt flight.js:24",
+     "ms": 0.03
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569 «(n.layers)&&Xt(a,e,n,o,l,c)}}function Xt(t,e,n,i,r,s){t.onBeforeRender(y,e,n,i,r,s),t.modelViewMatrix.multiply»",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.03
+    },
+    {
+     "fn": "Ao three-r170.js:7:325498 «]=r),n.setTexture3D(e||$a,r)}function Ao(t,e,n){const i=this.cache,r=n.allocateTextureUnit();i[0]!==r&&(t.unif»",
+     "ms": 0.03
+    },
+    {
+     "fn": "stationHud station.js:249",
+     "ms": 0.03
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:22730 «=t,this.z*=t,this.w*=t,this}applyMatrix4(t){const e=this.x,n=this.y,i=this.z,r=this.w,s=t.elements;return this»",
+     "ms": 0.03
+    },
+    {
+     "fn": "render three-r170.js:7:457936 «er(\"sessionend\",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error(\"THREE.»",
+     "ms": 0.03
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.03
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.03
+    },
+    {
+     "fn": "remove :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "getElementById :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateWorldMatrix three-r170.js:7:70417 «.updateMatrixWorld(t)}}updateWorldMatrix(t,e){const n=this.parent;if(!0===t&&null!==n&&n.updateWorldMatrix(!0,»",
+     "ms": 0.03
+    },
+    {
+     "fn": "taaResolve game.js:656",
+     "ms": 0.03
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372 «niformLocation(e,n.name),this)}}setValue(t,e,n,i){const r=this.map[e];void 0!==r&&r.setValue(t,n,i)}setOptiona»",
+     "ms": 0.03
+    },
+    {
+     "fn": "(anon) three-r170.js:7:65254 «FromEuler(e,!1)})),n._onChange((function(){e.setFromQuaternion(n,void 0,!1)})),Object.defineProperties(this,{p»",
+     "ms": 0.03
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.03
+    },
+    {
+     "fn": "oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»",
+     "ms": 0.03
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358 «.viewport=c),y.toneMapping=l}function Wt(t,e,n){const i=!0===e.isScene?e.overrideMaterial:null;for(let r=0,s=t»",
+     "ms": 0.03
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.03
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 1099.54
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 1099.54
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 1096.5
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 1096.5
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 3.01
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 2.99
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 2.95
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 2.6
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 2.6
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 2.6
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 2.6
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 2.54
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 1.25
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 1.25
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 1.23
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 1.23
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 0.71
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 0.64
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.57
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.56
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:48429",
+     "ms": 0.5
+    },
+    {
+     "fn": "ao three-r170.js:7:321993",
+     "ms": 0.44
+    },
+    {
+     "fn": "fo three-r170.js:7:323329",
+     "ms": 0.44
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.41
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 0.41
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.3
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 0.3
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 0.24
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.21
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.21
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.21
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040",
+     "ms": 0.2
+    },
+    {
+     "fn": "pass game.js:616",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.14
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.14
+    },
+    {
+     "fn": "updateMatrix three-r170.js:7:69927",
+     "ms": 0.11
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.11
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.11
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0.11
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.09
+    },
+    {
+     "fn": "bindTexture :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "bindTexture three-r170.js:7:379749",
+     "ms": 0.07
+    },
+    {
+     "fn": "E three-r170.js:7:390832",
+     "ms": 0.07
+    },
+    {
+     "fn": "wo three-r170.js:7:325162",
+     "ms": 0.07
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.06
+    },
+    {
+     "fn": "o three-r170.js:7:293091",
+     "ms": 0.06
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.06
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.06
+    },
+    {
+     "fn": "compose three-r170.js:7:59640",
+     "ms": 0.05
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.05
+    },
+    {
+     "fn": "taaResolve game.js:656",
+     "ms": 0.05
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.04
+    },
+    {
+     "fn": "update three-r170.js:7:135612",
+     "ms": 0.03
+    },
+    {
+     "fn": "gravAt flight.js:24",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep flight.js:376",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep station.js:190",
+     "ms": 0.03
+    },
+    {
+     "fn": "rocketStep net.js:128",
+     "ms": 0.03
+    },
+    {
+     "fn": "flightStep flight.js:484",
+     "ms": 0.03
+    },
+    {
+     "fn": "step flight.js:1088",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.03
+    },
+    {
+     "fn": "Ao three-r170.js:7:325498",
+     "ms": 0.03
+    },
+    {
+     "fn": "stationHud station.js:249",
+     "ms": 0.03
+    },
+    {
+     "fn": "applyMatrix4 three-r170.js:7:22730",
+     "ms": 0.03
+    },
+    {
+     "fn": "remove :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "misCard mission.js:270",
+     "ms": 0.03
+    },
+    {
+     "fn": "misPoll mission.js:234",
+     "ms": 0.03
+    },
+    {
+     "fn": "misPoll extras.js:110",
+     "ms": 0.03
+    }
+   ]
+  },
+  "builder": {
+   "frames": 8,
+   "jsMsPerFrame": 3,
+   "gpuWaitMsPerFrame": 53.3,
+   "special": [
+    {
+     "fn": "(program) :0",
+     "ms": 6.64
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.07
+    }
+   ],
+   "top": [
+    {
+     "fn": "readPixels :0",
+     "ms": 53.33
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.56
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.49
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.21
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "(anon) :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "getProgramCacheKey three-r170.js:7:354379 «.clear(),_t},getProgramCacheKey:function(e){const n=[];if(e.shaderID?n.push(e.shaderID):(n.push(e.customVertex»",
+     "ms": 0.13
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.11
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "ms": 0.09
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.09
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "setMaterial three-r170.js:7:378764 «!0)},setBlending:lt,setMaterial:function(e,s){2===e.side?st(t.CULL_FACE):rt(t.CULL_FACE);let a=1===e.side;s&&(»",
+     "ms": 0.07
+    },
+    {
+     "fn": "drawArrays :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.06
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.06
+    },
+    {
+     "fn": "useProgram :0",
+     "ms": 0.05
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358 «.viewport=c),y.toneMapping=l}function Wt(t,e,n){const i=!0===e.isScene?e.overrideMaterial:null;for(let r=0,s=t»",
+     "ms": 0.05
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»",
+     "ms": 0.05
+    },
+    {
+     "fn": "_promiseAwareJsonValueNoThrow :327",
+     "ms": 0.05
+    },
+    {
+     "fn": "enable :0",
+     "ms": 0.04
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»",
+     "ms": 0.03
+    },
+    {
+     "fn": "copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»",
+     "ms": 0.03
+    },
+    {
+     "fn": "render three-r170.js:7:457936 «er(\"sessionend\",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error(\"THREE.»",
+     "ms": 0.03
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateMatrices three-r170.js:7:592524 «um(){return this._frustum}updateMatrices(t){const e=this.camera,n=this.matrix;ip.setFromMatrixPosition(t.matri»",
+     "ms": 0.03
+    },
+    {
+     "fn": "moonRocks game.js:1318",
+     "ms": 0.03
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "ms": 0.03
+    },
+    {
+     "fn": "clearColor :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "setFromMatrixColumn three-r170.js:7:41277 «is.y=n,this.z=i,this}setFromMatrixColumn(t,e){return this.fromArray(t.elements,4*e)}setFromMatrix3Column(t,e){»",
+     "ms": 0.03
+    },
+    {
+     "fn": "bldRender build.js:85",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0.03
+    },
+    {
+     "fn": "uo three-r170.js:7:322560 «orm2fv(this.addr,e),oo(n,e)}}function uo(t,e){const n=this.cache;if(void 0!==e.x)n[0]===e.x&&n[1]===e.y&&n[2]=»",
+     "ms": 0.03
+    },
+    {
+     "fn": "lookAt three-r170.js:7:67208 «.copy(this.matrixWorld).invert())}lookAt(t,e,n){t.isVector3?Mr.copy(t):Mr.set(t,e,n);const i=this.parent;this.»",
+     "ms": 0.03
+    },
+    {
+     "fn": "sort three-r170.js:7:359242 «terial=null,e.group=null}},sort:function(t,e){n.length>1&&n.sort(t||El),i.length>1&&i.sort(e||Al),r.length>1&&»",
+     "ms": 0.03
+    },
+    {
+     "fn": "remove :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.03
+    },
+    {
+     "fn": "refreshMaterialUniforms three-r170.js:7:430037 «nsity)},refreshMaterialUniforms:function(t,r,s,a,o){r.isMeshBasicMaterial||r.isMeshLambertMaterial?i(t,r):r.is»",
+     "ms": 0.03
+    },
+    {
+     "fn": "applyQuaternion three-r170.js:7:37520 «*n+r[10]*i+r[14])*s,this}applyQuaternion(t){const e=this.x,n=this.y,i=this.z,r=t.x,s=t.y,a=t.z,o=t.w,l=2*(s*i-»",
+     "ms": 0.03
+    }
+   ],
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 56.29
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 56.29
+    },
+    {
+     "fn": "readPixels :0",
+     "ms": 53.33
+    },
+    {
+     "fn": "H.sync :13",
+     "ms": 53.33
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 2.91
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 2.91
+    },
+    {
+     "fn": "bldRender build.js:85",
+     "ms": 2.2
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 2.15
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 1.86
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 1.02
+    },
+    {
+     "fn": "Ht three-r170.js:7:452703",
+     "ms": 1.02
+    },
+    {
+     "fn": "Bl.render three-r170.js:7:371603",
+     "ms": 0.97
+    },
+    {
+     "fn": "Xt three-r170.js:7:454569",
+     "ms": 0.95
+    },
+    {
+     "fn": "b three-r170.js:7:370698",
+     "ms": 0.93
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303",
+     "ms": 0.91
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 0.71
+    },
+    {
+     "fn": "bindVertexArray :0",
+     "ms": 0.56
+    },
+    {
+     "fn": "setup three-r170.js:7:294033",
+     "ms": 0.56
+    },
+    {
+     "fn": "uniformMatrix4fv :0",
+     "ms": 0.49
+    },
+    {
+     "fn": "go three-r170.js:7:323532",
+     "ms": 0.49
+    },
+    {
+     "fn": "setValue three-r170.js:7:329372",
+     "ms": 0.49
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 0.46
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 0.46
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 0.46
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 0.4
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 0.4
+    },
+    {
+     "fn": "flightVisuals flight.js:602",
+     "ms": 0.38
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 0.38
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 0.38
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 0.38
+    },
+    {
+     "fn": "stepParticles flight.js:576",
+     "ms": 0.33
+    },
+    {
+     "fn": "drawElements :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "update three-r170.js:7:318366",
+     "ms": 0.17
+    },
+    {
+     "fn": "Wa.render three-r170.js:7:317626",
+     "ms": 0.17
+    },
+    {
+     "fn": "(anon) :0",
+     "ms": 0.17
+    },
+    {
+     "fn": "qt three-r170.js:7:455024",
+     "ms": 0.15
+    },
+    {
+     "fn": "getProgramCacheKey three-r170.js:7:354379",
+     "ms": 0.13
+    },
+    {
+     "fn": "updateTerrain game.js:925",
+     "ms": 0.11
+    },
+    {
+     "fn": "setMaterial three-r170.js:7:378764",
+     "ms": 0.11
+    },
+    {
+     "fn": "domBody flight.js:29",
+     "ms": 0.11
+    },
+    {
+     "fn": "upload three-r170.js:7:329510",
+     "ms": 0.1
+    },
+    {
+     "fn": "updateTree game.js:908",
+     "ms": 0.09
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "drawArrays :0",
+     "ms": 0.07
+    },
+    {
+     "fn": "render three-r170.js:7:297538",
+     "ms": 0.07
+    },
+    {
+     "fn": "warpBar nav.js:238",
+     "ms": 0.06
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685",
+     "ms": 0.06
+    },
+    {
+     "fn": "useProgram :0",
+     "ms": 0.05
+    },
+    {
+     "fn": "useProgram three-r170.js:7:378685",
+     "ms": 0.05
+    },
+    {
+     "fn": "updateLight game.js:1235",
+     "ms": 0.05
+    },
+    {
+     "fn": "_promiseAwareJsonValueNoThrow :327",
+     "ms": 0.05
+    },
+    {
+     "fn": "enable :0",
+     "ms": 0.04
+    },
+    {
+     "fn": "rt three-r170.js:7:375734",
+     "ms": 0.04
+    },
+    {
+     "fn": "update three-r170.js:7:320571",
+     "ms": 0.04
+    },
+    {
+     "fn": "clear :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "clear three-r170.js:7:443118",
+     "ms": 0.03
+    },
+    {
+     "fn": "render three-r170.js:7:290515",
+     "ms": 0.03
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705",
+     "ms": 0.03
+    },
+    {
+     "fn": "copy three-r170.js:7:47578",
+     "ms": 0.03
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136",
+     "ms": 0.03
+    },
+    {
+     "fn": "moonRocks game.js:1318",
+     "ms": 0.03
+    },
+    {
+     "fn": "updateMatrices three-r170.js:7:592524",
+     "ms": 0.03
+    },
+    {
+     "fn": "update three-r170.js:7:317082",
+     "ms": 0.03
+    },
+    {
+     "fn": "clearColor :0",
+     "ms": 0.03
+    },
+    {
+     "fn": "setClear three-r170.js:7:373180",
+     "ms": 0.03
+    },
+    {
+     "fn": "setFromMatrixColumn three-r170.js:7:41277",
+     "ms": 0.03
+    },
+    {
+     "fn": "uo three-r170.js:7:322560",
+     "ms": 0.03
+    },
+    {
+     "fn": "lookAt three-r170.js:7:67208",
+     "ms": 0.03
+    },
+    {
+     "fn": "sort three-r170.js:7:359242",
+     "ms": 0.03
+    },
+    {
+     "fn": "remove :0",
+     "ms": 0.03
+    }
+   ]
+  }
+ },
+ "errors": []
+}

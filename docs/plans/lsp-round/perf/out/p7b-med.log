@@ -1,0 +1,441 @@
+{
+ "bootMs": 6407,
+ "reloadMs": 6018,
+ "start": {
+  "first2": 296,
+  "sky": 17390,
+  "terrain": 4,
+  "frame1": 7456,
+  "settle": 1981
+ },
+ "pmrem": {
+  "normal": [
+   {
+    "jsMs": 30.6,
+    "frameMs": 1630.4,
+    "calls": 632
+   },
+   {
+    "jsMs": 17.8,
+    "frameMs": 1845.1,
+    "calls": 1091
+   },
+   {
+    "jsMs": 20.8,
+    "frameMs": 1695.2,
+    "calls": 632
+   }
+  ],
+  "withEnvUpdate": [
+   {
+    "jsMs": 35.7,
+    "frameMs": 1989,
+    "calls": 1123
+   },
+   {
+    "jsMs": 20.4,
+    "frameMs": 1855.3,
+    "calls": 664
+   },
+   {
+    "jsMs": 20.1,
+    "frameMs": 2014.9,
+    "calls": 1123
+   }
+  ],
+  "frameAfter": [
+   {
+    "jsMs": 18.7,
+    "frameMs": 1716.9,
+    "calls": 632
+   },
+   {
+    "jsMs": 17.6,
+    "frameMs": 1891.6,
+    "calls": 1091
+   },
+   {
+    "jsMs": 15.7,
+    "frameMs": 1741.6,
+    "calls": 632
+   }
+  ]
+ },
+ "events": [
+  {
+   "newPrograms": 0,
+   "programs": 106,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 1853,
+   "nextFrameMs": 2049,
+   "name": "on foot at the site (already warm)",
+   "hitchMs": -196
+  },
+  {
+   "newPrograms": 0,
+   "programs": 106,
+   "newTextures": 0,
+   "newGeometries": 38,
+   "firstFrameMs": 1990,
+   "nextFrameMs": 2682,
+   "name": "look at the hangar inside",
+   "hitchMs": -692
+  },
+  {
+   "newPrograms": 6,
+   "programs": 112,
+   "newTextures": 19,
+   "newGeometries": 106,
+   "firstFrameMs": 3637,
+   "nextFrameMs": 2611,
+   "name": "mission control",
+   "hitchMs": 1026
+  },
+  {
+   "newPrograms": 6,
+   "programs": 118,
+   "newTextures": 3,
+   "newGeometries": 543,
+   "firstFrameMs": 2726,
+   "nextFrameMs": 2639,
+   "name": "board: cabin, pilot seat",
+   "hitchMs": 87
+  },
+  {
+   "newPrograms": 2,
+   "programs": 120,
+   "newTextures": 0,
+   "newGeometries": 322,
+   "firstFrameMs": 2447,
+   "nextFrameMs": 2632,
+   "name": "chase view on the pad",
+   "hitchMs": -185
+  },
+  {
+   "newPrograms": 1,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 7,
+   "firstFrameMs": 2952,
+   "nextFrameMs": 2631,
+   "name": "engine lit (plume, smoke, flame light)",
+   "hitchMs": 321
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 2001,
+   "nextFrameMs": 2146,
+   "name": "staging (debris)",
+   "hitchMs": -145
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 173,
+   "firstFrameMs": 753,
+   "nextFrameMs": 541,
+   "name": "80 km orbit",
+   "hitchMs": 212
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 1,
+   "newGeometries": 3,
+   "firstFrameMs": 150,
+   "nextFrameMs": 40,
+   "name": "map view",
+   "hitchMs": 110
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 157,
+   "firstFrameMs": 537,
+   "nextFrameMs": 598,
+   "name": "re-entry plasma",
+   "hitchMs": -61
+  },
+  {
+   "newPrograms": 2,
+   "programs": 123,
+   "newTextures": 1,
+   "newGeometries": 381,
+   "firstFrameMs": 1217,
+   "nextFrameMs": 1194,
+   "name": "parachute",
+   "hitchMs": 23
+  },
+  {
+   "newPrograms": 2,
+   "programs": 125,
+   "newTextures": 0,
+   "newGeometries": 1,
+   "firstFrameMs": 1295,
+   "nextFrameMs": 1000,
+   "name": "explosion",
+   "hitchMs": 295
+  },
+  {
+   "newPrograms": 1,
+   "programs": 126,
+   "newTextures": 0,
+   "newGeometries": 151,
+   "firstFrameMs": 716,
+   "nextFrameMs": 224,
+   "name": "Moon orbit",
+   "hitchMs": 492
+  },
+  {
+   "newPrograms": 2,
+   "programs": 128,
+   "newTextures": 0,
+   "newGeometries": 150,
+   "firstFrameMs": 886,
+   "nextFrameMs": 698,
+   "name": "Moon walk (boulders)",
+   "hitchMs": 188
+  },
+  {
+   "newPrograms": 1,
+   "programs": 129,
+   "newTextures": 1,
+   "newGeometries": 153,
+   "firstFrameMs": 306,
+   "nextFrameMs": 259,
+   "name": "Rust orbit (dust haze)",
+   "hitchMs": 47
+  },
+  {
+   "newPrograms": 0,
+   "programs": 129,
+   "newTextures": 0,
+   "newGeometries": 114,
+   "firstFrameMs": 698,
+   "nextFrameMs": 620,
+   "name": "Ember walk (lava)",
+   "hitchMs": 78
+  },
+  {
+   "newPrograms": 1,
+   "programs": 130,
+   "newTextures": 2,
+   "newGeometries": 331,
+   "firstFrameMs": 926,
+   "nextFrameMs": 626,
+   "name": "station inside",
+   "hitchMs": 300
+  },
+  {
+   "newPrograms": 0,
+   "programs": 130,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 13,
+   "nextFrameMs": 44,
+   "name": "builder open (own renderer)",
+   "hitchMs": -31
+  }
+ ],
+ "resources": {
+  "count": 38,
+  "totalKB": 4948,
+  "byExt": {
+   "js": {
+    "n": 17,
+    "kb": 1490
+   },
+   "woff2": {
+    "n": 1,
+    "kb": 33
+   },
+   "jpg": {
+    "n": 20,
+    "kb": 3425
+   }
+  },
+  "biggest": [
+   {
+    "f": "three-r170.js",
+    "kb": 674
+   },
+   {
+    "f": "space/tex/asphalt_c.jpg",
+    "kb": 350
+   },
+   {
+    "f": "space/tex/asphalt_n.jpg",
+    "kb": 336
+   },
+   {
+    "f": "space/tex/sand_n.jpg",
+    "kb": 312
+   },
+   {
+    "f": "space/tex/snow_n.jpg",
+    "kb": 290
+   },
+   {
+    "f": "space/tex/grass_n.jpg",
+    "kb": 261
+   },
+   {
+    "f": "space/tex/rock_n.jpg",
+    "kb": 248
+   },
+   {
+    "f": "space/tex/sand_c.jpg",
+    "kb": 244
+   },
+   {
+    "f": "space/tex/grass_c.jpg",
+    "kb": 211
+   },
+   {
+    "f": "space/tex/plate_n.jpg",
+    "kb": 175
+   },
+   {
+    "f": "space/tex/rock_c.jpg",
+    "kb": 174
+   },
+   {
+    "f": "space/game.js?v=15",
+    "kb": 164
+   }
+  ]
+ }
+}
+BOOT incl
+    5987  (root) :0
+    4889  boot places.js:100
+    4889  boot flow.js:79
+    4889  (anon) polish.js:0
+    4884  boot extras.js:115
+    4863  boot mission.js:357
+    4796  boot flight.js:1095
+    4762  boot game.js:1342
+    4307  updateTerrain game.js:925
+    4251  build game.js:812
+    3094  noise3 game.js:29
+    2807  heightAt game.js:119
+    2791  fbm game.js:36
+    1636  hsh game.js:28
+     998  colorAt game.js:151
+     584  lerp game.js:24
+     574  ridged game.js:37
+     442  buildSite world.js:388
+     414  (program) :0
+     393  (anon) game.js:0
+     302  (anon) game.js:416
+     200  wor game.js:419
+     185  hangarInside world.js:37
+     158  (anon) three-r170.js:7
+     120  signTex game.js:980
+     118  fillRect :0
+     114  (garbage collector) :0
+     100  traverse three-r170.js:7
+      95  (anon) world.js:43
+      92  flora world.js:331
+      92  vnp game.js:423
+      86  compile three-r170.js:7
+      83  Lt three-r170.js:7
+      81  qt three-r170.js:7
+      78  buildSite game.js:937
+      75  h game.js:424
+      75  (anon) game.js:787
+      69  lin game.js:150
+      68  warmShaders mission.js:339
+      63  (anon) game.js:233
+      63  o three-r170.js:7
+      62  getImageData :0
+      59  groundY game.js:966
+      58  (idle) :0
+      54  cubeDir game.js:805
+BOOT self
+    1636  hsh game.js:28
+    1052  noise3 game.js:29
+     584  lerp game.js:24
+     414  (program) :0
+     301  build game.js:812
+     264  fbm game.js:36
+     200  wor game.js:419
+     118  fillRect :0
+     114  (garbage collector) :0
+      73  (anon) game.js:787
+      72  heightAt game.js:119
+      69  lin game.js:150
+      62  getImageData :0
+      59  colorAt game.js:151
+      58  (idle) :0
+      54  ridged game.js:37
+      39  siteDist game.js:118
+      35  ms three-r170.js:7
+      33  updateTerrain game.js:925
+      31  cubeDir game.js:805
+      30  microCraters game.js:111
+      28  tankNormal flight.js:235
+      26  sstep game.js:25
+      25  h game.js:424
+      22  getParameters three-r170.js:7
+PMREM env frame incl
+     19.6  evaluate :305
+     19.6  (anon) :1
+     18.7  frame game.js:1281
+     18.7  H.flush :6
+     18.7  H.tick :9
+     10.6  render three-r170.js:7:457936
+     10.6  RND.render :17
+        8  render game.js:618
+        8  render mission.js:190
+        8  render build.js:325
+        8  render inside.js:207
+      7.2  FLIGHT.visuals nav.js:250
+      7.2  FLIGHT.visuals station.js:305
+      7.2  FLIGHT.visuals places.js:99
+      7.2  FLIGHT.visuals net.js:324
+      7.2  FLIGHT.visuals inside.js:199
+      7.2  FLIGHT.visuals flow.js:89
+      7.2  FLIGHT.visuals models.js:189
+      7.2  FLIGHT.visuals polish.js:82
+        7  visuals flight.js:1090
+        7  FLIGHT.visuals mission.js:354
+        7  FLIGHT.visuals extras.js:113
+        7  FLIGHT.visuals world.js:412
+        7  FLIGHT.visuals world.js:434
+      5.8  renderBufferDirect three-r170.js:7:444215
+      5.8  Wt three-r170.js:7:454358
+frame AFTER env incl
+     14.6  evaluate :305
+     14.6  (anon) :1
+     13.5  frame game.js:1281
+     13.5  H.flush :6
+     13.5  H.tick :9
+      7.2  FLIGHT.visuals station.js:305
+      7.2  FLIGHT.visuals places.js:99
+      7.2  FLIGHT.visuals net.js:324
+      7.2  FLIGHT.visuals inside.js:199
+      7.2  FLIGHT.visuals flow.js:89
+      7.2  FLIGHT.visuals models.js:189
+      7.2  FLIGHT.visuals polish.js:82
+        7  visuals flight.js:1090
+        7  FLIGHT.visuals mission.js:354
+        7  FLIGHT.visuals extras.js:113
+        7  FLIGHT.visuals world.js:412
+        7  FLIGHT.visuals world.js:434
+        7  FLIGHT.visuals nav.js:250
+        6  render game.js:618
+        6  render mission.js:190
+        6  render build.js:325
+        6  render inside.js:207
+      5.6  render three-r170.js:7:457936
+      5.6  RND.render :17
+      4.6  moonBake flight.js:1028
+      4.6  moonFar flight.js:1044
+errors []

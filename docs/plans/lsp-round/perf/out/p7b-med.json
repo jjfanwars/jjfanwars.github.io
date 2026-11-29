@@ -1,0 +1,1193 @@
+{
+ "gfx": "med",
+ "bootMs": 6407,
+ "reloadMs": 6018,
+ "boot": {
+  "totalMs": 5987,
+  "incl": [
+   {
+    "fn": "(root) :0",
+    "ms": 5987
+   },
+   {
+    "fn": "boot places.js:100",
+    "ms": 4889
+   },
+   {
+    "fn": "boot flow.js:79",
+    "ms": 4889
+   },
+   {
+    "fn": "(anon) polish.js:0",
+    "ms": 4889
+   },
+   {
+    "fn": "boot extras.js:115",
+    "ms": 4884
+   },
+   {
+    "fn": "boot mission.js:357",
+    "ms": 4863
+   },
+   {
+    "fn": "boot flight.js:1095",
+    "ms": 4796
+   },
+   {
+    "fn": "boot game.js:1342",
+    "ms": 4762
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "ms": 4307
+   },
+   {
+    "fn": "build game.js:812",
+    "ms": 4251
+   },
+   {
+    "fn": "noise3 game.js:29",
+    "ms": 3094
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "ms": 2807
+   },
+   {
+    "fn": "fbm game.js:36",
+    "ms": 2791
+   },
+   {
+    "fn": "hsh game.js:28",
+    "ms": 1636
+   },
+   {
+    "fn": "colorAt game.js:151",
+    "ms": 998
+   },
+   {
+    "fn": "lerp game.js:24",
+    "ms": 584
+   },
+   {
+    "fn": "ridged game.js:37",
+    "ms": 574
+   },
+   {
+    "fn": "buildSite world.js:388",
+    "ms": 442
+   },
+   {
+    "fn": "(program) :0",
+    "ms": 414
+   },
+   {
+    "fn": "(anon) game.js:0",
+    "ms": 393
+   },
+   {
+    "fn": "(anon) game.js:416",
+    "ms": 302
+   },
+   {
+    "fn": "wor game.js:419",
+    "ms": 200
+   },
+   {
+    "fn": "hangarInside world.js:37",
+    "ms": 185
+   },
+   {
+    "fn": "(anon) three-r170.js:7",
+    "ms": 158
+   },
+   {
+    "fn": "signTex game.js:980",
+    "ms": 120
+   },
+   {
+    "fn": "fillRect :0",
+    "ms": 118
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "ms": 114
+   },
+   {
+    "fn": "traverse three-r170.js:7",
+    "ms": 100
+   },
+   {
+    "fn": "(anon) world.js:43",
+    "ms": 95
+   },
+   {
+    "fn": "flora world.js:331",
+    "ms": 92
+   },
+   {
+    "fn": "vnp game.js:423",
+    "ms": 92
+   },
+   {
+    "fn": "compile three-r170.js:7",
+    "ms": 86
+   },
+   {
+    "fn": "Lt three-r170.js:7",
+    "ms": 83
+   },
+   {
+    "fn": "qt three-r170.js:7",
+    "ms": 81
+   },
+   {
+    "fn": "buildSite game.js:937",
+    "ms": 78
+   },
+   {
+    "fn": "h game.js:424",
+    "ms": 75
+   },
+   {
+    "fn": "(anon) game.js:787",
+    "ms": 75
+   },
+   {
+    "fn": "lin game.js:150",
+    "ms": 69
+   },
+   {
+    "fn": "warmShaders mission.js:339",
+    "ms": 68
+   },
+   {
+    "fn": "(anon) game.js:233",
+    "ms": 63
+   },
+   {
+    "fn": "o three-r170.js:7",
+    "ms": 63
+   },
+   {
+    "fn": "getImageData :0",
+    "ms": 62
+   },
+   {
+    "fn": "groundY game.js:966",
+    "ms": 59
+   },
+   {
+    "fn": "(idle) :0",
+    "ms": 58
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "ms": 54
+   },
+   {
+    "fn": "show world.js:121",
+    "ms": 51
+   },
+   {
+    "fn": "setIndex three-r170.js:7",
+    "ms": 50
+   },
+   {
+    "fn": "partMeshes flight.js:257",
+    "ms": 50
+   },
+   {
+    "fn": "normalize three-r170.js:7",
+    "ms": 47
+   },
+   {
+    "fn": "tankMat flight.js:218",
+    "ms": 43
+   },
+   {
+    "fn": "siteDist game.js:118",
+    "ms": 41
+   },
+   {
+    "fn": "acquireProgram three-r170.js:7",
+    "ms": 41
+   },
+   {
+    "fn": "yl three-r170.js:7",
+    "ms": 40
+   },
+   {
+    "fn": "microCraters game.js:111",
+    "ms": 39
+   },
+   {
+    "fn": "ms three-r170.js:7",
+    "ms": 36
+   },
+   {
+    "fn": "sstep game.js:25",
+    "ms": 34
+   },
+   {
+    "fn": "buildStage flight.js:305",
+    "ms": 33
+   },
+   {
+    "fn": "(anon) flight.js:324",
+    "ms": 33
+   },
+   {
+    "fn": "resetRocket flight.js:323",
+    "ms": 33
+   },
+   {
+    "fn": "resetRocket nav.js:185",
+    "ms": 33
+   }
+  ],
+  "self": [
+   {
+    "fn": "hsh game.js:28",
+    "ms": 1636
+   },
+   {
+    "fn": "noise3 game.js:29",
+    "ms": 1052
+   },
+   {
+    "fn": "lerp game.js:24",
+    "ms": 584
+   },
+   {
+    "fn": "(program) :0",
+    "ms": 414
+   },
+   {
+    "fn": "build game.js:812",
+    "ms": 301
+   },
+   {
+    "fn": "fbm game.js:36",
+    "ms": 264
+   },
+   {
+    "fn": "wor game.js:419",
+    "ms": 200
+   },
+   {
+    "fn": "fillRect :0",
+    "ms": 118
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "ms": 114
+   },
+   {
+    "fn": "(anon) game.js:787",
+    "ms": 73
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "ms": 72
+   },
+   {
+    "fn": "lin game.js:150",
+    "ms": 69
+   },
+   {
+    "fn": "getImageData :0",
+    "ms": 62
+   },
+   {
+    "fn": "colorAt game.js:151",
+    "ms": 59
+   },
+   {
+    "fn": "(idle) :0",
+    "ms": 58
+   },
+   {
+    "fn": "ridged game.js:37",
+    "ms": 54
+   },
+   {
+    "fn": "siteDist game.js:118",
+    "ms": 39
+   },
+   {
+    "fn": "ms three-r170.js:7",
+    "ms": 35
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "ms": 33
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "ms": 31
+   },
+   {
+    "fn": "microCraters game.js:111",
+    "ms": 30
+   },
+   {
+    "fn": "tankNormal flight.js:235",
+    "ms": 28
+   },
+   {
+    "fn": "sstep game.js:25",
+    "ms": 26
+   },
+   {
+    "fn": "h game.js:424",
+    "ms": 25
+   },
+   {
+    "fn": "getParameters three-r170.js:7",
+    "ms": 22
+   },
+   {
+    "fn": "_s three-r170.js:7",
+    "ms": 20
+   },
+   {
+    "fn": "divideScalar three-r170.js:7",
+    "ms": 19
+   },
+   {
+    "fn": "craterH game.js:82",
+    "ms": 18
+   },
+   {
+    "fn": "id three-r170.js:7",
+    "ms": 18
+   },
+   {
+    "fn": "hl three-r170.js:7",
+    "ms": 17
+   }
+  ]
+ },
+ "resources": {
+  "count": 38,
+  "totalKB": 4948,
+  "byExt": {
+   "js": {
+    "n": 17,
+    "kb": 1490
+   },
+   "woff2": {
+    "n": 1,
+    "kb": 33
+   },
+   "jpg": {
+    "n": 20,
+    "kb": 3425
+   }
+  },
+  "biggest": [
+   {
+    "f": "three-r170.js",
+    "kb": 674
+   },
+   {
+    "f": "space/tex/asphalt_c.jpg",
+    "kb": 350
+   },
+   {
+    "f": "space/tex/asphalt_n.jpg",
+    "kb": 336
+   },
+   {
+    "f": "space/tex/sand_n.jpg",
+    "kb": 312
+   },
+   {
+    "f": "space/tex/snow_n.jpg",
+    "kb": 290
+   },
+   {
+    "f": "space/tex/grass_n.jpg",
+    "kb": 261
+   },
+   {
+    "f": "space/tex/rock_n.jpg",
+    "kb": 248
+   },
+   {
+    "f": "space/tex/sand_c.jpg",
+    "kb": 244
+   },
+   {
+    "f": "space/tex/grass_c.jpg",
+    "kb": 211
+   },
+   {
+    "f": "space/tex/plate_n.jpg",
+    "kb": 175
+   },
+   {
+    "f": "space/tex/rock_c.jpg",
+    "kb": 174
+   },
+   {
+    "f": "space/game.js?v=15",
+    "kb": 164
+   }
+  ]
+ },
+ "start": {
+  "first2": 296,
+  "sky": 17390,
+  "terrain": 4,
+  "frame1": 7456,
+  "settle": 1981
+ },
+ "pmrem": {
+  "normal": [
+   {
+    "jsMs": 30.6,
+    "frameMs": 1630.4,
+    "calls": 632
+   },
+   {
+    "jsMs": 17.8,
+    "frameMs": 1845.1,
+    "calls": 1091
+   },
+   {
+    "jsMs": 20.8,
+    "frameMs": 1695.2,
+    "calls": 632
+   }
+  ],
+  "withEnvUpdate": [
+   {
+    "jsMs": 35.7,
+    "frameMs": 1989,
+    "calls": 1123
+   },
+   {
+    "jsMs": 20.4,
+    "frameMs": 1855.3,
+    "calls": 664
+   },
+   {
+    "jsMs": 20.1,
+    "frameMs": 2014.9,
+    "calls": 1123
+   }
+  ],
+  "frameAfter": [
+   {
+    "jsMs": 18.7,
+    "frameMs": 1716.9,
+    "calls": 632
+   },
+   {
+    "jsMs": 17.6,
+    "frameMs": 1891.6,
+    "calls": 1091
+   },
+   {
+    "jsMs": 15.7,
+    "frameMs": 1741.6,
+    "calls": 632
+   }
+  ]
+ },
+ "pmremProfile": {
+  "env": {
+   "totalMs": 2152.9,
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 19.6
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 19.6
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 18.7
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 18.7
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 18.7
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 10.6
+    },
+    {
+     "fn": "RND.render :17",
+     "ms": 10.6
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 8
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 8
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 8
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 8
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 7.2
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 7
+    },
+    {
+     "fn": "renderBufferDirect three-r170.js:7:444215",
+     "ms": 5.8
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358",
+     "ms": 5.8
+    }
+   ],
+   "top": [
+    {
+     "fn": "hsh game.js:28",
+     "selfMs": 2.4
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "selfMs": 1.3
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "selfMs": 1.1
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "selfMs": 1.1
+    },
+    {
+     "fn": "readPixels :0",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "fbm game.js:36",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "getProgramInfoLog :0",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "qt three-r170.js:7:455024 «t.onAfterRender(y,e,n,i,r,s)}function qt(t,e,n){!0!==e.isScene&&(e=q);const i=tt.get(t),r=v.state.lights,s=v.s»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "selfMs": 0.7
+    }
+   ]
+  },
+  "after": {
+   "totalMs": 1828.2,
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 14.6
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 14.6
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 13.5
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 13.5
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 13.5
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 7.2
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 7.2
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 7
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 7
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 6
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 6
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 6
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 6
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 5.6
+    },
+    {
+     "fn": "RND.render :17",
+     "ms": 5.6
+    },
+    {
+     "fn": "moonBake flight.js:1028",
+     "ms": 4.6
+    },
+    {
+     "fn": "moonFar flight.js:1044",
+     "ms": 4.6
+    }
+   ],
+   "top": [
+    {
+     "fn": "colorAt game.js:151",
+     "selfMs": 2.2
+    },
+    {
+     "fn": "hsh game.js:28",
+     "selfMs": 2
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "selfMs": 1.6
+    },
+    {
+     "fn": "readPixels :0",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "Wt three-r170.js:7:454358 «.viewport=c),y.toneMapping=l}function Wt(t,e,n){const i=!0===e.isScene?e.overrideMaterial:null;for(let r=0,s=t»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "selfMs": 0.4
+    },
+    {
+     "fn": "lerp game.js:24",
+     "selfMs": 0.4
+    },
+    {
+     "fn": "fbm game.js:36",
+     "selfMs": 0.4
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "selfMs": 0.4
+    },
+    {
+     "fn": "microCraters game.js:111",
+     "selfMs": 0.4
+    },
+    {
+     "fn": "update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»",
+     "selfMs": 0.4
+    }
+   ]
+  },
+  "normal": {
+   "totalMs": 1845.7,
+   "incl": [
+    {
+     "fn": "evaluate :305",
+     "ms": 19
+    },
+    {
+     "fn": "(anon) :1",
+     "ms": 19
+    },
+    {
+     "fn": "frame game.js:1281",
+     "ms": 17.8
+    },
+    {
+     "fn": "H.flush :6",
+     "ms": 17.8
+    },
+    {
+     "fn": "H.tick :9",
+     "ms": 17.8
+    },
+    {
+     "fn": "render game.js:618",
+     "ms": 9.2
+    },
+    {
+     "fn": "render mission.js:190",
+     "ms": 9.2
+    },
+    {
+     "fn": "render build.js:325",
+     "ms": 9.2
+    },
+    {
+     "fn": "render inside.js:207",
+     "ms": 9.2
+    },
+    {
+     "fn": "RND.render :17",
+     "ms": 9
+    },
+    {
+     "fn": "render three-r170.js:7:457936",
+     "ms": 8.8
+    },
+    {
+     "fn": "FLIGHT.visuals nav.js:250",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals station.js:305",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals places.js:99",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals net.js:324",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals inside.js:199",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals flow.js:89",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals models.js:189",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals polish.js:82",
+     "ms": 8.2
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:434",
+     "ms": 8
+    },
+    {
+     "fn": "visuals flight.js:1090",
+     "ms": 6.6
+    },
+    {
+     "fn": "FLIGHT.visuals mission.js:354",
+     "ms": 6.6
+    },
+    {
+     "fn": "FLIGHT.visuals extras.js:113",
+     "ms": 6.6
+    },
+    {
+     "fn": "FLIGHT.visuals world.js:412",
+     "ms": 6.6
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "ms": 5.5
+    },
+    {
+     "fn": "fbm game.js:36",
+     "ms": 4.9
+    }
+   ],
+   "top": [
+    {
+     "fn": "hsh game.js:28",
+     "selfMs": 2.9
+    },
+    {
+     "fn": "(garbage collector) :0",
+     "selfMs": 2.3
+    },
+    {
+     "fn": "noise3 game.js:29",
+     "selfMs": 1.5
+    },
+    {
+     "fn": "colorAt game.js:151",
+     "selfMs": 1.3
+    },
+    {
+     "fn": "readPixels :0",
+     "selfMs": 1.2
+    },
+    {
+     "fn": "intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»",
+     "selfMs": 1.1
+    },
+    {
+     "fn": "lerp game.js:24",
+     "selfMs": 1.1
+    },
+    {
+     "fn": "update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»",
+     "selfMs": 1
+    },
+    {
+     "fn": "updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "(anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»",
+     "selfMs": 0.9
+    },
+    {
+     "fn": "fbm game.js:36",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»",
+     "selfMs": 0.7
+    },
+    {
+     "fn": "multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»",
+     "selfMs": 0.6
+    },
+    {
+     "fn": "(anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»",
+     "selfMs": 0.5
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "newPrograms": 0,
+   "programs": 106,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 1853,
+   "nextFrameMs": 2049,
+   "name": "on foot at the site (already warm)",
+   "hitchMs": -196
+  },
+  {
+   "newPrograms": 0,
+   "programs": 106,
+   "newTextures": 0,
+   "newGeometries": 38,
+   "firstFrameMs": 1990,
+   "nextFrameMs": 2682,
+   "name": "look at the hangar inside",
+   "hitchMs": -692
+  },
+  {
+   "newPrograms": 6,
+   "programs": 112,
+   "newTextures": 19,
+   "newGeometries": 106,
+   "firstFrameMs": 3637,
+   "nextFrameMs": 2611,
+   "name": "mission control",
+   "hitchMs": 1026
+  },
+  {
+   "newPrograms": 6,
+   "programs": 118,
+   "newTextures": 3,
+   "newGeometries": 543,
+   "firstFrameMs": 2726,
+   "nextFrameMs": 2639,
+   "name": "board: cabin, pilot seat",
+   "hitchMs": 87
+  },
+  {
+   "newPrograms": 2,
+   "programs": 120,
+   "newTextures": 0,
+   "newGeometries": 322,
+   "firstFrameMs": 2447,
+   "nextFrameMs": 2632,
+   "name": "chase view on the pad",
+   "hitchMs": -185
+  },
+  {
+   "newPrograms": 1,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 7,
+   "firstFrameMs": 2952,
+   "nextFrameMs": 2631,
+   "name": "engine lit (plume, smoke, flame light)",
+   "hitchMs": 321
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 2001,
+   "nextFrameMs": 2146,
+   "name": "staging (debris)",
+   "hitchMs": -145
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 173,
+   "firstFrameMs": 753,
+   "nextFrameMs": 541,
+   "name": "80 km orbit",
+   "hitchMs": 212
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 1,
+   "newGeometries": 3,
+   "firstFrameMs": 150,
+   "nextFrameMs": 40,
+   "name": "map view",
+   "hitchMs": 110
+  },
+  {
+   "newPrograms": 0,
+   "programs": 121,
+   "newTextures": 0,
+   "newGeometries": 157,
+   "firstFrameMs": 537,
+   "nextFrameMs": 598,
+   "name": "re-entry plasma",
+   "hitchMs": -61
+  },
+  {
+   "newPrograms": 2,
+   "programs": 123,
+   "newTextures": 1,
+   "newGeometries": 381,
+   "firstFrameMs": 1217,
+   "nextFrameMs": 1194,
+   "name": "parachute",
+   "hitchMs": 23
+  },
+  {
+   "newPrograms": 2,
+   "programs": 125,
+   "newTextures": 0,
+   "newGeometries": 1,
+   "firstFrameMs": 1295,
+   "nextFrameMs": 1000,
+   "name": "explosion",
+   "hitchMs": 295
+  },
+  {
+   "newPrograms": 1,
+   "programs": 126,
+   "newTextures": 0,
+   "newGeometries": 151,
+   "firstFrameMs": 716,
+   "nextFrameMs": 224,
+   "name": "Moon orbit",
+   "hitchMs": 492
+  },
+  {
+   "newPrograms": 2,
+   "programs": 128,
+   "newTextures": 0,
+   "newGeometries": 150,
+   "firstFrameMs": 886,
+   "nextFrameMs": 698,
+   "name": "Moon walk (boulders)",
+   "hitchMs": 188
+  },
+  {
+   "newPrograms": 1,
+   "programs": 129,
+   "newTextures": 1,
+   "newGeometries": 153,
+   "firstFrameMs": 306,
+   "nextFrameMs": 259,
+   "name": "Rust orbit (dust haze)",
+   "hitchMs": 47
+  },
+  {
+   "newPrograms": 0,
+   "programs": 129,
+   "newTextures": 0,
+   "newGeometries": 114,
+   "firstFrameMs": 698,
+   "nextFrameMs": 620,
+   "name": "Ember walk (lava)",
+   "hitchMs": 78
+  },
+  {
+   "newPrograms": 1,
+   "programs": 130,
+   "newTextures": 2,
+   "newGeometries": 331,
+   "firstFrameMs": 926,
+   "nextFrameMs": 626,
+   "name": "station inside",
+   "hitchMs": 300
+  },
+  {
+   "newPrograms": 0,
+   "programs": 130,
+   "newTextures": 0,
+   "newGeometries": 0,
+   "firstFrameMs": 13,
+   "nextFrameMs": 44,
+   "name": "builder open (own renderer)",
+   "hitchMs": -31
+  }
+ ],
+ "errors": [],
+ "mem": {
+  "chromeMB": 1828,
+  "gpuMB": 953,
+  "rendererMB": 624,
+  "procs": 6,
+  "freeMB": 13985
+ }
+}

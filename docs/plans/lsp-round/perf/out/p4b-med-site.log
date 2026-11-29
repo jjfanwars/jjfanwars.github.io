@@ -1,0 +1,45 @@
+[29s] setup {"terrChunks":{"n":1326,"v":872,"w":706,"wv":405}}
+[36s] base {"shadow@1024x1024":101.3,"main@800x450":1374,"cloud@400x225":5.4,"cloudBlur@400x225":7.1,"atmo@800x450":87,"lum@16x8":0.6,"avg@1x1":0.3,"bright@200x112":0.7,"blur@200x112":2.2,"down@50x28":0.3,"blur@50x28":1.1,"comp@800x450":26.9,"taa@800x450":31.5,"sharp@800x450":9.6,"TOTAL":1648,"calls":1091,"tris":2194449}
+[50s] T terrain+water: sunTrans() 6-step march -> constant (LUT upper bound) [ret undefined hits 2] -> {"shadow@1024x1024":26.1,"main@800x450":326.4,"atmo@800x450":40,"comp@800x450":8.7,"taa@800x450":20.9,"TOTAL":434.8}
+[66s] T terrain+water: cloud shadow lookup off [ret undefined hits 2] -> {"shadow@1024x1024":95.6,"main@800x450":330,"atmo@800x450":27.1,"comp@800x450":11.6,"taa@800x450":13.8,"TOTAL":487.7}
+[81s] T terrain: per-pixel relief (tDetail + bump) off [ret undefined hits 1] -> {"shadow@1024x1024":47.3,"main@800x450":344.9,"atmo@800x450":36.1,"comp@800x450":12.5,"taa@800x450":12.1,"TOTAL":465.4}
+[98s] T terrain: far field noise (2 x vn) off [ret undefined hits 1] -> {"shadow@1024x1024":32,"main@800x450":424,"atmo@800x450":34.1,"comp@800x450":11.1,"taa@800x450":7.1,"TOTAL":516.9}
+[112s] T terrain: near textures (8 colour + 4 normal taps) off [ret undefined hits 1] -> {"shadow@1024x1024":47,"main@800x450":-226.2,"atmo@800x450":68.8,"comp@800x450":25.3,"taa@800x450":27.6,"sharp@800x450":8.5,"TOTAL":-40.3}
+page.evaluate: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader --ignore-gpu-blocklist --no-proxy-server --autoplay-policy=no-user-gesture-required --mute-audio --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --user-data-dir=/tmp/playwright_chromiumdev_profile-E1xiqP --remote-debugging-pipe --no-startup-window
+<launched> pid=1818
+[pid=1818][err] [1129/090553.426999:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=1818][err] [1129/090553.427051:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=1818][err] [1129/090553.427934:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=1818][err] [1129/090553.427986:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[pid=1818][err] [1129/090553.428245:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=1818][err] [1129/090553.428317:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+[pid=1818][err] [1129/090553.428325:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=1818][err] [1129/090553.428391:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=1818][err] [1129/090553.435063:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[pid=1818][err] [1129/090553.435118:WARNING:device/bluetooth/dbus/bluez_dbus_manager.cc:209] Floss manager service not available, cannot set Floss enable/disable.
+[pid=1818][err] [1129/090553.437558:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[pid=1818][err] [1129/090553.437879:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+[pid=1818][err] [1129/090553.448654:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1652] drmGetDevices2() has not found any devices
+[pid=1818][err] [1129/090553.450710:WARNING:sandbox/policy/linux/sandbox_linux.cc:405] InitializeSandbox() called with multiple threads in process gpu-process.
+[pid=1818][err] [1129/090553.922930:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=1818][err] [1129/090553.953243:INFO:CONSOLE:322] "[.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:43143/space/index.html?noprops (322)
+[pid=1818][err] [1129/090554.038326:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:43143/three-r170.js (7)
+[pid=1818][err] [1129/090554.038699:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:43143/three-r170.js (7)
+[pid=1818][err] [1129/090554.039076:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:43143/three-r170.js (7)
+[pid=1818][err] [1129/090554.042321:INFO:CONSOLE:7] "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.", source: http://127.0.0.1:43143/three-r170.js (7)
+[pid=1818][err] [1129/090558.915265:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=1818][err] [1129/090558.974204:INFO:CONSOLE:337] "[.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:43143/space/index.html?noprops (337)
+[pid=1818][err] [1129/090559.829505:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[pid=1818][err] [1129/090617.005536:INFO:CONSOLE:0] "[.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels", source: http://127.0.0.1:43143/space/index.html?noprops (0)
+[pid=1818][err] [1129/090619.246948:ERROR:gpu/command_buffer/service/gl_utils.cc:431] [.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[pid=1818][err] [1129/090623.810165:INFO:CONSOLE:0] "[.WebGL-0x2ba400e99800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)", source: http://127.0.0.1:43143/space/index.html?noprops (0)
+[pid=1818] <gracefully close start>
+[pid=1818] <forcefully close>
+[pid=1818] <kill>
+[pid=1818] <will force kill>
+    at /tmp/claude-0/-home-user-jjfanwars-github-io/ffe53e6e-4e07-5d19-b54f-9ed2a8d6e2fa/scratchpad/lsp/perf/p4-ablate.js:79:15 {
+  log: []
+}

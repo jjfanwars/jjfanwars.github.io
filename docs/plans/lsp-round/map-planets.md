@@ -231,7 +231,7 @@ No light from Home on a moon's night side, no eclipse shading of any kind, no au
 - **Rust, Frost, Ember and Pebble have nothing like it.** From far they are their 6 root chunks (vertex colours on a 33x33 grid per face) and from 2-3 radii out they are 21-36 chunks: soft blobs (`shots/rust-01-disc.jpg`, `frost-01-disc.jpg`, `ember-01-disc.jpg`).
 
 ### 6.2 Map view (`MAPV`, mission.js:58-190)
-- Own scene in km. `MAPV.pl` = Home sphere with the baked map texture and a blue rim; `MAPV.mo` = Moon, textured from `MI`'s colour map once baked; `MAPV.sm[k]` = one sphere per satellite built at load from `SATS` with **only the flat `b.col`** (86). `shots/map-03-rust.jpg`: a plain orange ball.
+- Own scene in km. `MAPV.pl` = Home sphere with the baked map texture and a blue rim; `MAPV.mo` = Moon, textured from `MI`'s colour map once baked; `MAPV.sm[k]` = one sphere per satellite built at load from `SATS` with **only the flat `b.col`** (mission.js:83; the Moon's texture is attached at 119). `shots/map-03-rust.jpg`: a plain orange ball.
 - `MAPV.ghost` (wire sphere at the encounter), `MAPV.halo` (Home's air), stars, a 2D canvas on top for orbits, SOI rings ("Moon's pull"), the "Edge of the air" ring (Home only), the predicted path, labels.
 - Focus: 0 ship, 1 Home, 2.. satellites (`MAPF`, `mapFocusBody`, 99-100). Tab picks the next world and sets the navigation target `NAVT.b`.
 - `mapRender` is wrapped by extras.js:107 (mystery marker), places.js:73 (landmark), nav.js:148 (nodes), station.js:265, net.js:229, world.js:436 (Space Centre label).
@@ -272,7 +272,7 @@ No light from Home on a moon's night side, no eclipse shading of any kind, no au
 | Landing aid | `landCalc` 512, `radarAlt` 519, `altAbove` 521, `vertSpeed` 517 | yes |
 | Orbit maths | `orbitOf(b)` 740, `orbitEl(b, pos, vel, t)` 744 | yes |
 | Warp cap | `warpCap` 706: ×4 while burning, in air (`R.p > 0`), or under 12 km | yes |
-| "In orbit" tests | flight.js:760, mission.js:171, station.js:141 / 217 / 229, extras.js:12: `b === PLANET ? PLANET.atmo : 2000 or 3000` | pattern to replace with `b.atmo || 2000` |
+| "In orbit" tests | flight.js:471, 760, 910, mission.js:160, 173, station.js:141 / 217 / 229, nav.js:57, 214, 217 (Home only by design), extras.js:12: `b === PLANET ? PLANET.atmo : 2000 or 3000` | pattern to replace with `b.atmo || 2000` |
 | Walking | `stepPlayer` game.js:1181: gravity `b.GM / r²`, jump 4.6 m/s on Home, 3.2 elsewhere, `groundR` | yes |
 | Moon dust | `dustStep` mission.js:322: any non-Home body, engine on under 40 m | yes |
 | Sounds | models.js:173-186: wind only on Home, "space" drone above `R.body.atmo`, snow steps on Frost | by name |
@@ -281,7 +281,7 @@ No light from Home on a moon's night side, no eclipse shading of any kind, no au
 
 ## 9. Prediction, navigation, saves
 
-- `predict(P_, pos, vel, t0)` (mission.js:14-41): leapfrog with `gravAt`, no drag, up to `PN_MAX` 6000 points. One frame index per point (`f`: 0 Home, k+1 satellite k; `Uint8Array`). **One level only**: from Home's frame it can enter a satellite's SOI; from a satellite's frame it can only go back to Home. Stops after one full turn in the current frame, 9 days, an impact, or `rp > 8e7` m from Home. Records `enc`, `exit`, `imp` (each with `.b`), `air` (**Home only**, line 28), `close` (closest approach to the target), `moonPe`, `homePe`.
+- `predict(P_, pos, vel, t0)` (mission.js:14-41): leapfrog with `gravAt`, no drag, up to `PN_MAX` 6000 points. One frame index per point (`f`: 0 Home, k+1 satellite k; `Uint8Array`). **One level only**: from Home's frame it can enter a satellite's SOI; from a satellite's frame it can only go back to Home. Stops after one full turn in the current frame, 9 days, an impact, or `rp > 8e7` m from Home. Records `enc`, `exit`, `imp` (each with `.b`), `air` (**Home only**, line 30), `close` (closest approach to the target), `moonPe`, `homePe`.
 - `_rs = new Float64Array(8)` (mission.js:12): **at most 8 satellites**.
 - `mkPred()` sizes `anc` from `BODIES.length` at load (mission.js:10).
 - nav.js: `stateFrom` (16-21) coasts with the same physics; `nodeBasis` (24) uses `domAt`; `circAt` (49-54) works at any body; **`transferTo(T)` (55-68) only plans from an orbit round Home to a direct satellite** (Hohmann start from `satPhase`, then a search over time, prograde and normal Δv scored on the predicted pass height). `satPhase` (mission.js:47) has a special lead angle for the Moon (186° instead of 180°). `homeWindow` (52) is Moon only. `guideAuto` (nav.js:210-217) is Home only.
@@ -317,7 +317,7 @@ Every one of these is needed; missing any gives a crash or a silent fallback to 
 9. Keep SOIs apart (`domBody` takes the first hit) and stay within 8 satellites. Keep it inside 60,000 km of anywhere you want to see it from, or raise `FAR`. Prediction stops 80,000 km from Home and after 9 days.
 
 ### 11.2 Air on a satellite
-Physics is Home-only in about 15 places (section 8, rows marked Home only) and `predict` line 28. Visuals: `hazeM` is hard-wired to Rust through uniforms that are easy to re-target. `updateLight` gives no ambient light, no star fading and no exposure change in another world's air. Side effect to undo: `b.atmo > 0` turns off the photoscanned boulders (models.js:134). Details in proposal 4.
+Physics is Home-only in about 15 places (section 8, rows marked Home only) and `predict` line 30. Visuals: `hazeM` is hard-wired to Rust through uniforms that are easy to re-target. `updateLight` gives no ambient light, no star fading and no exposure change in another world's air. Side effect to undo: `b.atmo > 0` turns off the photoscanned boulders (models.js:134). Details in proposal 4.
 
 ### 11.3 Rings
 Nothing exists. A ring is one transparent mesh; the pipeline copes (transparent, no depth write: the air pass and TAA then treat its pixels as sky). Custom shaders need the `logdepthbuf` chunks, as `MI`'s shader shows (flight.js:1010-1017). Details in proposal 2.
@@ -427,7 +427,7 @@ What the player gets: Rust, Frost and Ember look like places in the map and thro
 What the player gets: a new kind of landing. Rust gets thin real air: aerobraking on arrival, a capsule can land on its parachute alone (about 6 m/s with `p0` .12 in 1.1 m/s² gravity), dust-pink sky on every graphics level. It is also the groundwork for any later thick-air world.
 - Data: `RUST.atmo = 35000, p0: .12, pH: 6000` and `RUST.haze = {H, top, ext, alb}`.
 - flight.js: `airAt(alt, b = PLANET)`; a helper `airBody(p)` = the dominant body if it has air, else Home; `rocketStep` 379, 383 (clamp the Isp blend), 391, 431; `debrisStep` 477-478; `relVel` 475; `guideDir` 467 and `guideOn` 471 from `b.atmo`; 570, 580, 623, 629; the "in orbit" thresholds (section 8).
-- mission.js: `heatStep` 304; `predict` 28 (air entry for the frame body, with `.b`); 171. Also station.js:141/217/229, extras.js:12, models.js:134 (keep boulders), 173-176 (wind).
+- mission.js: `heatStep` 304; `predict` 30 (air entry for the frame body, with `.b`); 160, 173, 182. Also flight.js:910, station.js:141/217/229, extras.js:12, models.js:134 (keep boulders), 173-176 (wind).
 - Visuals: make `hazeM` per body (set its five uniforms from the nearest body with `haze` in `render`, 634). In `updateLight` add sky ambient, star fading and exposure for a camera inside that air. For Low, add a cheap analytic tint for the haze body inside `atmoM` (which always runs) so the sky is not black.
 - Risk: medium. With Home as the air body the numbers must be bit-for-bit what they are now: run the regression set in section 13.
 
@@ -471,7 +471,7 @@ P1, P2, P3, P5, P6 and P7 with one engineer; add P4 with a second. P8 only if th
 
 1. **Tab to the Moon in the map throws** (confirmed in the harness): `mission.js:104` calls `fb.desc.split(':')` and `MOON` has no `desc`. The target is set but the hint never shows and the rest of that key handler is skipped. Fix: give `MOON` a `desc`.
 2. **Worlds more than 60,000 km from the camera are not drawn** (confirmed): `FAR = 6e7`. Frost and Ember were 71,480 km apart at t = 0.
-3. Map path colour is wrong inside Rust's pull and undefined inside Frost's, Ember's and Pebble's (`cols[f]`, mission.js:151-153). Read from the code, not seen.
+3. Map path colour is wrong inside Rust's pull and undefined inside Frost's, Ember's and Pebble's (`cols` defined at mission.js:148, used as `cols[f]` at 151). Read from the code, not seen.
 4. The summit cairn is inside the cloud layer and can be fogged in.
 5. The hemisphere light's "up" is Home-relative, so on a moon's near side sky and ground colours are swapped (invisible today at intensity .001; matters for P5).
 6. Stars stay at full brightness in Rust's daytime sky.
@@ -479,6 +479,8 @@ P1, P2, P3, P5, P6 and P7 with one engineer; add P4 with a second. P8 only if th
 ---
 
 ## 16. Not verified
+
+Second pass (same day): re-read against the code and nine of the pictures. The body table, `bodyState`, `FAR`, the `heightAt` dispatch, the material loop, `airAt`, `gravAt` / `domBody`, `predict`, `Node.build`'s margin, `updateTerrain`'s "at least one" loop, `MI` and the Tab bug all match. Six line citations in mission.js were off by a few lines and are corrected above (map spheres 83, air entry 30, in-orbit test 173, path colours 148/151). The art critique matched every picture checked.
 
 - Any GPU frame time. Software GL here says nothing about a laptop GPU; the cost notes above are structural.
 - The photoscanned boulders (`?noprops` was on for every picture).

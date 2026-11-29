@@ -1,0 +1,81 @@
+{
+ "gfx": "low",
+ "scene": "site",
+ "rows": [],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 8,
+  "cloudSteps": 64,
+  "clOn": 0,
+  "lite": false,
+  "taa": false
+ },
+ "passes": {
+  "frame": {
+   "cpu": 5490,
+   "min": 5265,
+   "max": 5495,
+   "wall": 1450
+  },
+  "main": {
+   "cpu": 4840,
+   "min": 4795,
+   "max": 5075,
+   "wall": 1284
+  },
+  "mainPlusShadow": {
+   "cpu": 5115,
+   "min": 4905,
+   "max": 5215,
+   "wall": 1346
+  },
+  "atmo": {
+   "cpu": 295,
+   "min": 293,
+   "max": 298,
+   "wall": 80
+  },
+  "fxaa": {
+   "cpu": 41,
+   "min": 41,
+   "max": 43,
+   "wall": 12
+  },
+  "comp": {
+   "cpu": 102,
+   "min": 101,
+   "max": 108,
+   "wall": 26
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 10,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 0,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 43,
+   "min": 42,
+   "max": 43,
+   "wall": 13
+  }
+ },
+ "errors": []
+}

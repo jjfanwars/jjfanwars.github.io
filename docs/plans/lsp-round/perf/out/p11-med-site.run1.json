@@ -1,0 +1,169 @@
+{
+ "gfx": "med",
+ "scene": "site",
+ "rows": [
+  {
+   "name": "M hide terrain (and its water)",
+   "ret": 872,
+   "hits": null,
+   "cpu": {
+    "main": "2000 (1900-2135)",
+    "mainSh": "2130 (2130-2265)"
+   },
+   "delta": {
+    "main": -3595,
+    "mainSh": -4035
+   }
+  },
+  {
+   "name": "M hide water only",
+   "ret": 706,
+   "hits": null,
+   "cpu": {
+    "main": "5600 (5350-5660)",
+    "mainSh": "6450 (6020-6470)"
+   },
+   "delta": {
+    "main": 5,
+    "mainSh": 285
+   }
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "passes": {
+  "frame": {
+   "cpu": 6050,
+   "min": 5995,
+   "max": 6145,
+   "wall": 2767
+  },
+  "main": {
+   "cpu": 4935,
+   "min": 4750,
+   "max": 5110,
+   "wall": 2370
+  },
+  "mainPlusShadow": {
+   "cpu": 5250,
+   "min": 5170,
+   "max": 5465,
+   "wall": 3058
+  },
+  "atmo": {
+   "cpu": 335,
+   "min": 333,
+   "max": 336,
+   "wall": 259
+  },
+  "cloud": {
+   "cpu": 17,
+   "min": 17,
+   "max": 18,
+   "wall": 13
+  },
+  "cloudBlur x2": {
+   "cpu": 22,
+   "min": 21,
+   "max": 23,
+   "wall": 12
+  },
+  "taa": {
+   "cpu": 0,
+   "min": 0,
+   "max": 0,
+   "wall": 0
+  },
+  "sharp": {
+   "cpu": 37,
+   "min": 36,
+   "max": 38,
+   "wall": 31
+  },
+  "ssao": {
+   "cpu": 35,
+   "min": 33,
+   "max": 37,
+   "wall": 26
+  },
+  "rays (+4 blurs not counted)": {
+   "cpu": 18,
+   "min": 18,
+   "max": 19,
+   "wall": 14
+  },
+  "comp": {
+   "cpu": 110,
+   "min": 108,
+   "max": 112,
+   "wall": 32
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 10,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 1,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 42,
+   "min": 42,
+   "max": 43,
+   "wall": 14
+  }
+ },
+ "base": {
+  "main": {
+   "cpu": 5595,
+   "min": 5490,
+   "max": 5780,
+   "wall": 1473
+  },
+  "mainSh": {
+   "cpu": 6165,
+   "min": 5805,
+   "max": 6215,
+   "wall": 1626
+  },
+  "atmo": {
+   "cpu": 336,
+   "min": 331,
+   "max": 339,
+   "wall": 90
+  },
+  "cloud": {
+   "cpu": 18,
+   "min": 18,
+   "max": 19,
+   "wall": 5
+  },
+  "comp": {
+   "cpu": 109,
+   "min": 106,
+   "max": 114,
+   "wall": 29
+  }
+ }
+}

@@ -1,0 +1,12 @@
+[0s] gpu pid 9573
+[33s] setup {"terrChunks":{"n":1326,"v":872,"w":706,"wv":405}} {"w":800,"h":450,"cl":"400x225","sh":1024,"atmoSteps":10,"cloudSteps":40,"clOn":1,"lite":true,"taa":true}
+[46s] A atmo: sun-ward march 4 steps -> 1 step (about what one LUT tap would cost instead) [ret true hits null] atmo: base cpu 340/339 wall 92/90 -> abl cpu 284 wall 75 => cpu -16.3% wall -17.6% (drift -0.3%)
+[69s] G terrain: texture taps only for materials that have weight here (> 1%): the proposed tap diet, same picture [ret undefined hits 1] main: base cpu 5695/5805 wall 1506/1552 -> abl cpu 4250 wall 1121 => cpu -26.1% wall -26.7% (drift 1.9%)
+[88s] G terrain: normal-map taps off only (colour taps kept) [ret undefined hits 1] main: base cpu 5805/5390 wall 1552/1430 -> abl cpu 5365 wall 1410 => cpu -4.2% wall -5.4% (drift -7.1%)
+[104s] G terrain: colour taps off only (normal maps kept) [ret undefined hits 1] main: base cpu 5390/5310 wall 1430/1400 -> abl cpu 3650 wall 963 => cpu -31.8% wall -31.9% (drift -1.5%)
+[122s] G terrain: the 64 m second-scale colour tap dropped (4 taps fewer) [ret undefined hits 1] main: base cpu 5310/5720 wall 1400/1514 -> abl cpu 4785 wall 1263 => cpu -13.2% wall -13.3% (drift 7.7%)
+[135s] F terrain: fragment shader cut to vertex colour (vertex shader, varyings, triangles and log depth all kept): the pure per-pixel share [ret undefined hits 1] main: base cpu 5720/5460 wall 1514/1435 -> abl cpu 2105 wall 567 => cpu -62.3% wall -61.5% (drift -4.5%)
+[154s] F water: fragment shader cut to a constant (the rest kept) [ret undefined hits 1] main: base cpu 5460/5515 wall 1435/1442 -> abl cpu 5825 wall 1547 => cpu 6.2% wall 7.5% (drift 1%)
+[172s] F flora: basic material (triangles kept): how much of the trees is shading, how much is triangle throughput [ret 223 hits null] main: base cpu 5515/5295 wall 1442/1384 -> abl cpu 5500 wall 1446 => cpu 1.8% wall 2.3% (drift -4%)
+[185s] F everything lit -> one cheap unlit material per mesh (triangles kept): the whole per-pixel + per-vertex shading share of the main pass [ret 1941 hits null] main: base cpu 5295/5525 wall 1384/1458 -> abl cpu 1400 wall 401 => cpu -74.1% wall -71.8% (drift 4.3%)
+errors []

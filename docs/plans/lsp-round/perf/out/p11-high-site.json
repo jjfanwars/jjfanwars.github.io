@@ -1,0 +1,111 @@
+{
+ "gfx": "high",
+ "scene": "site",
+ "rows": [],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "480x270",
+  "sh": 2048,
+  "atmoSteps": 14,
+  "cloudSteps": 64,
+  "clOn": 1,
+  "lite": false,
+  "taa": true
+ },
+ "passes": {
+  "frame": {
+   "cpu": 7745,
+   "min": 7615,
+   "max": 7895,
+   "wall": 2069
+  },
+  "main": {
+   "cpu": 5870,
+   "min": 5665,
+   "max": 5900,
+   "wall": 1571
+  },
+  "mainPlusShadow": {
+   "cpu": 6130,
+   "min": 5960,
+   "max": 6140,
+   "wall": 1611
+  },
+  "atmo": {
+   "cpu": 412,
+   "min": 408,
+   "max": 413,
+   "wall": 111
+  },
+  "cloud": {
+   "cpu": 26,
+   "min": 26,
+   "max": 27,
+   "wall": 7
+  },
+  "cloudBlur x2": {
+   "cpu": 34,
+   "min": 34,
+   "max": 35,
+   "wall": 10
+  },
+  "taa": {
+   "cpu": 121,
+   "min": 120,
+   "max": 122,
+   "wall": 35
+  },
+  "sharp": {
+   "cpu": 36,
+   "min": 36,
+   "max": 36,
+   "wall": 9
+  },
+  "ssao": {
+   "cpu": 33,
+   "min": 33,
+   "max": 33,
+   "wall": 9
+  },
+  "rays (+4 blurs not counted)": {
+   "cpu": 18,
+   "min": 18,
+   "max": 21,
+   "wall": 5
+  },
+  "comp": {
+   "cpu": 110,
+   "min": 108,
+   "max": 117,
+   "wall": 29
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 10,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 1,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 42,
+   "min": 42,
+   "max": 43,
+   "wall": 15
+  }
+ },
+ "errors": []
+}

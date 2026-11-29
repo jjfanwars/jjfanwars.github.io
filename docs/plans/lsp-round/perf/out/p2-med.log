@@ -1,0 +1,776 @@
+
+## menu: JS 21.64 ms/frame over 5 frames (GPU wait 3396.9 ms) special [{"fn":"(program) :0","ms":12.46},{"fn":"(idle) :0","ms":0.36},{"fn":"(garbage collector) :0","ms":0.24}]
+  inclusive:
+   3418.64  evaluate :305
+   3418.64  (anon) :1
+   3397.18  readPixels :0
+   3397.18  H.sync :13
+     21.18  frame game.js:1281
+     21.18  H.flush :6
+     21.18  H.tick :9
+     12.44  render game.js:618
+     12.44  render mission.js:190
+     12.44  render build.js:325
+     12.44  render inside.js:207
+      12.2  render three-r170.js:7:457936
+      8.04  FLIGHT.visuals extras.js:113
+      8.04  FLIGHT.visuals world.js:412
+      8.04  FLIGHT.visuals world.js:434
+      8.04  FLIGHT.visuals nav.js:250
+      8.04  FLIGHT.visuals station.js:305
+      8.04  FLIGHT.visuals places.js:99
+      8.04  FLIGHT.visuals net.js:324
+      8.04  FLIGHT.visuals inside.js:199
+      8.04  FLIGHT.visuals flow.js:89
+      8.04  FLIGHT.visuals models.js:189
+      8.04  FLIGHT.visuals polish.js:82
+         8  FLIGHT.visuals mission.js:354
+      7.96  visuals flight.js:1090
+      6.32  renderBufferDirect three-r170.js:7:444215
+      5.94  Ht three-r170.js:7:452703
+      5.88  Wt three-r170.js:7:454358
+       5.8  Xt three-r170.js:7:454569
+      4.94  moonFar flight.js:1044
+       4.9  moonBake flight.js:1028
+      4.02  colorAt game.js:151
+      3.52  fbm game.js:36
+       3.5  noise3 game.js:29
+      3.44  (anon) three-r170.js:7:444303
+      3.02  updateScreens flight.js:960
+      2.84  heightAt game.js:119
+       2.3  mapBuild world.js:422
+      2.24  Vt three-r170.js:7:451685
+      2.02  setup three-r170.js:7:294033
+  self:
+   3397.18  readPixels :0
+       2.9  noise3 game.js:29
+      2.06  colorAt game.js:151
+      0.86  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+       0.8  getProgramInfoLog :0
+      0.78  microCraters game.js:111
+      0.78  mapBuild world.js:422
+      0.76  bindVertexArray :0
+      0.72  (anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»
+       0.7  hsh game.js:28
+      0.58  compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»
+      0.56  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      0.48  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.48  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.44  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.42  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.42  fbm game.js:36
+       0.4  multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»
+       0.4  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+      0.36  b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»
+      0.34  setup three-r170.js:7:361255 «,s=new sr,a=new sr;return{setup:function(r){let s=0,a=0,o=0;for(let t=0;t<9;t++)i.probe[t].set(0,0,0);let l=0,»
+      0.28  setFromMatrix4 three-r170.js:7:10454 «atrix3Column(this,2),this}setFromMatrix4(t){const e=t.elements;return this.set(e[0],e[4],e[8],e[1],e[5],e[9],e»
+      0.26  updateTree game.js:908
+      0.24  (garbage collector) :0
+      0.22  intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»
+      0.18  go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»
+      0.18  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+      0.18  setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»
+
+## site: JS 17.85 ms/frame over 8 frames (GPU wait 1782 ms) special [{"fn":"(program) :0","ms":4.6},{"fn":"(garbage collector) :0","ms":2.51},{"fn":"(idle) :0","ms":0.74}]
+  inclusive:
+   1797.38  evaluate :305
+   1797.38  (anon) :1
+   1782.01  readPixels :0
+   1782.01  H.sync :13
+     15.29  H.flush :6
+     15.29  H.tick :9
+     15.26  frame game.js:1281
+      7.64  render mission.js:190
+      7.64  render build.js:325
+      7.64  render inside.js:207
+      7.63  render game.js:618
+      7.51  render three-r170.js:7:457936
+      7.35  FLIGHT.visuals nav.js:250
+      7.35  FLIGHT.visuals station.js:305
+      7.35  FLIGHT.visuals places.js:99
+      7.35  FLIGHT.visuals net.js:324
+      7.35  FLIGHT.visuals inside.js:199
+      7.35  FLIGHT.visuals flow.js:89
+      7.35  FLIGHT.visuals models.js:189
+      7.35  FLIGHT.visuals polish.js:82
+      7.15  FLIGHT.visuals world.js:434
+      6.59  FLIGHT.visuals mission.js:354
+      6.59  FLIGHT.visuals extras.js:113
+      6.59  FLIGHT.visuals world.js:412
+      6.53  visuals flight.js:1090
+      4.54  moonBake flight.js:1028
+      4.54  moonFar flight.js:1044
+       4.1  heightAt game.js:119
+      3.04  renderBufferDirect three-r170.js:7:444215
+      3.01  Wt three-r170.js:7:454358
+      3.01  Ht three-r170.js:7:452703
+      2.86  Xt three-r170.js:7:454569
+      2.84  noise3 game.js:29
+      2.65  fbm game.js:36
+      2.51  (garbage collector) :0
+       2.4  colorAt game.js:151
+      2.26  mapBuild world.js:422
+      2.09  Vt three-r170.js:7:451685
+      1.99  updateScreens flight.js:960
+       1.6  (anon) three-r170.js:7:444303
+  self:
+   1782.01  readPixels :0
+      2.51  (garbage collector) :0
+      1.77  noise3 game.js:29
+      1.57  colorAt game.js:151
+      1.43  microCraters game.js:111
+      1.15  hsh game.js:28
+      1.13  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      0.55  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.44  copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»
+      0.44  fbm game.js:36
+      0.41  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+      0.31  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.31  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+       0.3  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+      0.28  multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»
+      0.25  (anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»
+      0.25  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.24  (anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»
+      0.24  getProgramCacheKey three-r170.js:7:354379 «.clear(),_t},getProgramCacheKey:function(e){const n=[];if(e.shaderID?n.push(e.shaderID):(n.push(e.customVertex»
+      0.19  bindVertexArray :0
+      0.19  map flight.js:936
+      0.17  uniformMatrix4fv :0
+      0.17  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.16  warpBar nav.js:238
+      0.15  upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»
+      0.15  oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»
+      0.14  moonBake flight.js:1028
+      0.14  mapBuild world.js:422
+
+## paused: JS 16.8 ms/frame over 5 frames (GPU wait 1793.7 ms) special [{"fn":"(program) :0","ms":7.54},{"fn":"(garbage collector) :0","ms":1.9},{"fn":"(idle) :0","ms":0.24}]
+  inclusive:
+   1808.74  evaluate :305
+   1808.74  (anon) :1
+   1793.82  readPixels :0
+   1793.82  H.sync :13
+     14.88  H.tick :9
+     14.78  frame game.js:1281
+     14.78  H.flush :6
+      7.74  render game.js:618
+      7.74  render mission.js:190
+      7.74  render build.js:325
+      7.74  render inside.js:207
+      7.64  render three-r170.js:7:457936
+      6.74  FLIGHT.visuals places.js:99
+      6.74  FLIGHT.visuals net.js:324
+      6.74  FLIGHT.visuals inside.js:199
+      6.74  FLIGHT.visuals flow.js:89
+      6.74  FLIGHT.visuals models.js:189
+      6.74  FLIGHT.visuals polish.js:82
+      6.64  FLIGHT.visuals nav.js:250
+      6.64  FLIGHT.visuals station.js:305
+      6.56  FLIGHT.visuals world.js:434
+      5.98  FLIGHT.visuals world.js:412
+       5.9  visuals flight.js:1090
+       5.9  FLIGHT.visuals mission.js:354
+       5.9  FLIGHT.visuals extras.js:113
+      4.18  moonBake flight.js:1028
+      4.18  moonFar flight.js:1044
+      4.08  heightAt game.js:119
+       3.8  renderBufferDirect three-r170.js:7:444215
+      3.62  Ht three-r170.js:7:452703
+       3.6  Wt three-r170.js:7:454358
+      3.56  Xt three-r170.js:7:454569
+      3.26  noise3 game.js:29
+      3.26  fbm game.js:36
+      2.28  mapBuild world.js:422
+      2.12  colorAt game.js:151
+       1.9  (garbage collector) :0
+      1.88  Vt three-r170.js:7:451685
+      1.72  updateScreens flight.js:960
+      1.66  (anon) three-r170.js:7:444303
+  self:
+   1793.82  readPixels :0
+      2.42  noise3 game.js:29
+       1.9  (garbage collector) :0
+      1.24  colorAt game.js:151
+      0.96  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      0.92  microCraters game.js:111
+       0.9  hsh game.js:28
+      0.52  fbm game.js:36
+      0.52  (anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»
+       0.5  bindVertexArray :0
+      0.46  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+       0.4  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.38  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+      0.38  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+      0.36  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+       0.3  copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»
+      0.26  intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»
+      0.24  (anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»
+      0.24  setFromMatrix4 three-r170.js:7:10454 «atrix3Column(this,2),this}setFromMatrix4(t){const e=t.elements;return this.set(e[0],e[4],e[8],e[1],e[5],e[9],e»
+      0.22  heightAt game.js:119
+      0.18  multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»
+      0.18  i three-r170.js:7:428187 «trix(),e.value.copy(t.matrix)}function i(t,i){t.opacity.value=i.opacity,i.color&&t.diffuse.value.copy(i.color)»
+      0.14  go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»
+      0.14  upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»
+      0.14  mapBuild world.js:422
+      0.14  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.12  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.12  oo three-r170.js:7:322106 «[n]!==e[n])return!1;return!0}function oo(t,e){for(let n=0,i=e.length;n<i;n++)t[n]=e[n]}function lo(t,e){let n=»
+
+## hangar: JS 17.68 ms/frame over 8 frames (GPU wait 1855.5 ms) special [{"fn":"(program) :0","ms":6.25},{"fn":"(garbage collector) :0","ms":1.16},{"fn":"(idle) :0","ms":0.09}]
+  inclusive:
+   1872.08  evaluate :305
+   1872.08  (anon) :1
+   1855.64  readPixels :0
+   1855.64  H.sync :13
+     16.44  H.tick :9
+      16.3  frame game.js:1281
+      16.3  H.flush :6
+      8.43  render mission.js:190
+      8.43  render build.js:325
+      8.43  render inside.js:207
+      8.38  render game.js:618
+      8.25  render three-r170.js:7:457936
+      7.38  FLIGHT.visuals places.js:99
+      7.38  FLIGHT.visuals net.js:324
+      7.38  FLIGHT.visuals inside.js:199
+      7.38  FLIGHT.visuals flow.js:89
+      7.38  FLIGHT.visuals models.js:189
+      7.38  FLIGHT.visuals polish.js:82
+      7.35  FLIGHT.visuals nav.js:250
+      7.35  FLIGHT.visuals station.js:305
+      7.24  FLIGHT.visuals world.js:434
+      6.89  FLIGHT.visuals extras.js:113
+      6.89  FLIGHT.visuals world.js:412
+      6.86  FLIGHT.visuals mission.js:354
+       6.8  visuals flight.js:1090
+      4.55  moonBake flight.js:1028
+      4.55  moonFar flight.js:1044
+       4.1  heightAt game.js:119
+      3.86  fbm game.js:36
+      3.42  renderBufferDirect three-r170.js:7:444215
+      3.36  noise3 game.js:29
+      3.11  Wt three-r170.js:7:454358
+      3.11  Ht three-r170.js:7:452703
+      3.06  Xt three-r170.js:7:454569
+       2.7  colorAt game.js:151
+      2.61  mapBuild world.js:422
+      2.25  updateScreens flight.js:960
+      2.21  Vt three-r170.js:7:451685
+      1.77  (anon) three-r170.js:7:444303
+      1.34  update three-r170.js:7:320571
+  self:
+   1855.64  readPixels :0
+      2.42  noise3 game.js:29
+      1.21  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      1.16  (garbage collector) :0
+      1.09  microCraters game.js:111
+      1.05  colorAt game.js:151
+      1.02  hsh game.js:28
+      0.91  fbm game.js:36
+      0.72  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+      0.66  (anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»
+      0.41  render three-r170.js:7:457936 «er("sessionend",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error("THREE.»
+       0.4  ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»
+       0.4  copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»
+      0.36  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+       0.3  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+      0.28  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.25  bindVertexArray :0
+      0.25  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.25  heightAt game.js:119
+      0.25  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.23  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.23  updateTree game.js:908
+       0.2  (anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»
+      0.19  mapBuild world.js:422
+      0.17  intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»
+      0.16  moonBake flight.js:1028
+      0.14  b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»
+      0.14  setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»
+
+## fly2km: JS 8.53 ms/frame over 8 frames (GPU wait 696 ms) special [{"fn":"(program) :0","ms":7.26},{"fn":"(idle) :0","ms":0.2}]
+  inclusive:
+    704.67  (anon) :1
+    704.64  evaluate :305
+    696.06  H.sync :13
+    696.06  readPixels :0
+      8.53  frame game.js:1281
+      8.53  H.flush :6
+      8.53  H.tick :9
+       8.2  render mission.js:190
+       8.2  render build.js:325
+       8.2  render inside.js:207
+      8.18  render game.js:618
+      8.15  render three-r170.js:7:457936
+      3.51  renderBufferDirect three-r170.js:7:444215
+      3.49  Xt three-r170.js:7:454569
+      3.49  Wt three-r170.js:7:454358
+      3.49  Ht three-r170.js:7:452703
+      2.51  Vt three-r170.js:7:451685
+         2  (anon) three-r170.js:7:444303
+      1.59  updateMatrixWorld three-r170.js:7:70040
+      1.29  setup three-r170.js:7:294033
+      1.11  update three-r170.js:7:320571
+      0.93  update three-r170.js:7:317082
+      0.65  upload three-r170.js:7:329510
+      0.61  intersectsObject three-r170.js:7:134136
+      0.59  bindVertexArray :0
+      0.59  o three-r170.js:7:293091
+       0.5  setValue three-r170.js:7:329372
+      0.44  copy three-r170.js:7:47578
+      0.39  update three-r170.js:7:135612
+      0.38  go three-r170.js:7:323532
+      0.35  b three-r170.js:7:370698
+      0.35  Bl.render three-r170.js:7:371603
+      0.31  wo three-r170.js:7:325162
+       0.3  pass game.js:616
+      0.29  E three-r170.js:7:390832
+      0.28  copy three-r170.js:7:36239
+      0.25  refreshMaterialUniforms three-r170.js:7:430037
+      0.24  L three-r170.js:7:393661
+      0.23  uniformMatrix4fv :0
+      0.23  FLIGHT.visuals net.js:324
+  self:
+    696.06  readPixels :0
+      1.54  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+       0.6  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+      0.59  bindVertexArray :0
+      0.59  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+      0.36  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.36  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.28  copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»
+      0.23  uniformMatrix4fv :0
+      0.21  texSubImage2D :0
+      0.21  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+      0.21  (anon) three-r170.js:7:294300 «l,r);s!==_&&(s=_,o(s.object)),v=function(t,e,n,i){const r=s.attributes,a=e.attributes;let o=0;const l=n.getAtt»
+       0.2  (anon) three-r170.js:7:295161 «ENT_ARRAY_BUFFER),(v||a)&&(a=!1,function(n,i,r,s){h();const a=s.attributes,o=r.getAttributes(),l=i.defaultAttr»
+       0.2  (anon) three-r170.js:7:294070 «ion(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;let a=i[e.id];void 0===a&&(a={},i[e.i»
+      0.19  setValue three-r170.js:7:329372 «niformLocation(e,n.name),this)}}setValue(t,e,n,i){const r=this.map[e];void 0!==r&&r.setValue(t,n,i)}setOptiona»
+      0.19  multiplyMatrices three-r170.js:7:56052 «ultiplyMatrices(t,this)}multiplyMatrices(t,e){const n=t.elements,i=e.elements,r=this.elements,s=n[0],a=n[4],o=»
+      0.17  intersectsObject three-r170.js:7:134136 «normalize()}return this}intersectsObject(t){if(void 0!==t.boundingSphere)null===t.boundingSphere&&t.computeBou»
+      0.17  upload three-r170.js:7:329510 «!==i&&this.setValue(t,n,i)}static upload(t,e,n,i){for(let r=0,s=e.length;r!==s;++r){const s=e[r],a=n[s.id];!1!»
+      0.15  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.14  refreshMaterialUniforms three-r170.js:7:430037 «nsity)},refreshMaterialUniforms:function(t,r,s,a,o){r.isMeshBasicMaterial||r.isMeshLambertMaterial?i(t,r):r.is»
+      0.14  copy three-r170.js:7:21972 «ructor(this.x,this.y,this.z,this.w)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this.w=void 0!==t.w?t.w:1,»
+      0.11  b three-r170.js:7:370698 «rties.get(s).light=i}return s}function b(n,r,s,a,o){if(!1===n.visible)return;if(n.layers.test(r.layers)&&(n.is»
+       0.1  El three-r170.js:7:358030 «e:function(){t=new WeakMap}}}function El(t,e){return t.groupOrder!==e.groupOrder?t.groupOrder-e.groupOrder:t.r»
+      0.09  ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»
+      0.09  copy three-r170.js:7:83796 «s.constructor(this.r,this.g,this.b)}copy(t){return this.r=t.r,this.g=t.g,this.b=t.b,this}copySRGBToLinear(t){r»
+      0.06  go three-r170.js:7:323532 «fv(this.addr,!1,io),oo(n,i)}}function go(t,e){const n=this.cache,i=e.elements;if(void 0===i){if(ao(n,e))return»
+      0.06  depthMask :0
+      0.06  setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»
+
+## flyLogic: JS 0.63 ms/frame over 300 frames (GPU wait 0 ms) special [{"fn":"(program) :0","ms":0.19},{"fn":"(idle) :0","ms":0.02},{"fn":"(garbage collector) :0","ms":0.01}]
+  inclusive:
+      0.63  evaluate :305
+      0.63  (anon) :1
+      0.62  H.tick :9
+      0.62  H.flush :6
+      0.62  frame game.js:1281
+      0.41  FLIGHT.visuals models.js:189
+      0.41  FLIGHT.visuals inside.js:199
+      0.41  FLIGHT.visuals net.js:324
+      0.36  FLIGHT.visuals world.js:412
+      0.36  FLIGHT.visuals world.js:434
+      0.36  FLIGHT.visuals extras.js:113
+      0.36  FLIGHT.visuals mission.js:354
+      0.34  flightVisuals flight.js:602
+      0.32  stepParticles flight.js:576
+      0.14  domBody flight.js:29
+      0.09  FLIGHT.hud polish.js:83
+      0.05  updateTerrain game.js:925
+      0.05  updateTree game.js:908
+      0.04  _pcmp flight.js:575
+      0.04  attDial nav.js:205
+      0.04  attDial polish.js:11
+      0.04  FLIGHT.hud ui.js:49
+      0.04  FLIGHT.hud inside.js:202
+      0.04  warpBar nav.js:238
+      0.03  updateLight game.js:1235
+      0.02  fromScene three-r170.js:7:303930
+      0.02  updateEnv game.js:341
+      0.02  hud flight.js:1091
+      0.02  _sceneToCubeUV three-r170.js:7:308974
+      0.02  renderBufferDirect three-r170.js:7:444215
+      0.02  Xt three-r170.js:7:454569
+      0.02  Wt three-r170.js:7:454358
+      0.02  Ht three-r170.js:7:452703
+      0.02  render three-r170.js:7:457936
+      0.01  flightHud flight.js:757
+      0.01  engHud nav.js:197
+      0.01  (garbage collector) :0
+      0.01  b three-r170.js:7:344959
+      0.01  updateScreens flight.js:960
+      0.01  camera flight.js:1089
+  self:
+      0.14  domBody flight.js:29
+      0.14  stepParticles flight.js:576
+      0.05  updateTree game.js:908
+      0.04  _pcmp flight.js:575
+      0.04  attDial polish.js:11
+      0.03  warpBar nav.js:238
+      0.02  flightVisuals flight.js:602
+      0.01  frame game.js:1281
+      0.01  (garbage collector) :0
+      0.01  engHud nav.js:197
+      0.01  getElementById :0
+      0.01  getProgramInfoLog :0
+      0.01  flightHud flight.js:757
+      0.01  add :0
+      0.01  fillText :0
+         0  setTxt flight.js:755
+         0  setFromRotationMatrix three-r170.js:7:62497 «ngeCallback(),this}setFromRotationMatrix(t,e=this._order,n=!0){const i=t.elements,r=i[0],s=i[4],a=i[8],o=i[1],»
+         0  hud flight.js:1091
+         0  rocketStep flight.js:376
+         0  camera flight.js:1089
+         0  worldCull world.js:396
+         0  scrBg flight.js:905
+         0  readPixels :0
+         0  querySelectorAll :0
+         0  flightCamera flight.js:640
+         0  getShaderInfoLog :0
+         0  stkDraw ui.js:8
+         0  updateTerrain game.js:925
+
+## orbit: JS 6.53 ms/frame over 8 frames (GPU wait 445.8 ms) special [{"fn":"(program) :0","ms":7.6},{"fn":"(idle) :0","ms":0.03}]
+  inclusive:
+    452.69  evaluate :305
+    452.69  (anon) :1
+    446.31  readPixels :0
+    446.31  H.sync :13
+      6.35  frame game.js:1281
+      6.35  H.flush :6
+      6.35  H.tick :9
+      5.64  render game.js:618
+      5.64  render mission.js:190
+      5.64  render build.js:325
+      5.64  render inside.js:207
+      5.44  render three-r170.js:7:457936
+      3.26  Ht three-r170.js:7:452703
+      3.13  Xt three-r170.js:7:454569
+      3.13  Wt three-r170.js:7:454358
+      2.69  renderBufferDirect three-r170.js:7:444215
+       1.9  (anon) three-r170.js:7:444303
+       1.2  pass game.js:616
+      1.06  update three-r170.js:7:320571
+      1.01  Bl.render three-r170.js:7:371603
+      0.99  b three-r170.js:7:370698
+      0.95  update three-r170.js:7:317082
+      0.78  upload three-r170.js:7:329510
+      0.66  Vt three-r170.js:7:451685
+      0.57  go three-r170.js:7:323532
+      0.55  taaResolve game.js:656
+      0.53  setValue three-r170.js:7:329372
+      0.49  setup three-r170.js:7:294033
+      0.49  uniformMatrix4fv :0
+      0.44  bindVertexArray :0
+      0.44  o three-r170.js:7:293091
+      0.33  updateMatrixWorld three-r170.js:7:70040
+       0.3  co three-r170.js:7:322295
+      0.29  intersectsObject three-r170.js:7:134136
+      0.28  uniform1f :0
+      0.25  FLIGHT.visuals net.js:324
+      0.25  FLIGHT.visuals inside.js:199
+      0.25  FLIGHT.visuals models.js:189
+      0.23  FLIGHT.visuals world.js:412
+      0.23  FLIGHT.visuals world.js:434
+  self:
+    446.31  readPixels :0
+      0.84  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+      0.51  Xt three-r170.js:7:454569 «(n.layers)&&Xt(a,e,n,o,l,c)}}function Xt(t,e,n,i,r,s){t.onBeforeRender(y,e,n,i,r,s),t.modelViewMatrix.multiply»
+      0.49  uniformMatrix4fv :0
+      0.44  bindVertexArray :0
+      0.28  uniform1f :0
+      0.23  useProgram :0
+      0.16  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      0.15  copy three-r170.js:7:36239 «s.constructor(this.x,this.y,this.z)}copy(t){return this.x=t.x,this.y=t.y,this.z=t.z,this}add(t){return this.x+»
+      0.14  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.14  clear :0
+      0.14  compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»
+      0.14  uo three-r170.js:7:322560 «orm2fv(this.addr,e),oo(n,e)}}function uo(t,e){const n=this.cache;if(void 0!==e.x)n[0]===e.x&&n[1]===e.y&&n[2]=»
+      0.13  frame game.js:1281
+      0.13  update three-r170.js:7:320571 «(e.instanceColor)}return{update:function(a){const o=i.render.frame,l=a.geometry,c=e.get(a,l);if(r.get(c)!==o&&»
+      0.11  disable :0
+      0.11  domBody flight.js:29
+      0.11  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.11  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+       0.1  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.09  qt three-r170.js:7:455024 «t.onAfterRender(y,e,n,i,r,s)}function qt(t,e,n){!0!==e.isScene&&(e=q);const i=tt.get(t),r=v.state.lights,s=v.s»
+      0.09  setupLightsView three-r170.js:7:365929 «n(){e.setup(n)},setupLightsView:function(t){e.setupView(n,t)},pushLight:function(t){n.push(t)},pushShadow:func»
+      0.09  drawElements :0
+      0.09  scissor :0
+      0.07  attDial polish.js:11
+      0.07  uniformMatrix3fv :0
+      0.07  get alphaTest three-r170.js:7:87609 «ersion=0,this._alphaTest=0}get alphaTest(){return this._alphaTest}set alphaTest(t){this._alphaTest>0!=t>0&&thi»
+      0.07  bindFramebuffer :0
+
+## orbitLogic: JS 0.46 ms/frame over 300 frames (GPU wait 0 ms) special [{"fn":"(program) :0","ms":0.19},{"fn":"(idle) :0","ms":0.02},{"fn":"(garbage collector) :0","ms":0.01}]
+  inclusive:
+      0.46  evaluate :305
+      0.46  (anon) :1
+      0.46  H.flush :6
+      0.46  H.tick :9
+      0.45  frame game.js:1281
+      0.34  FLIGHT.visuals net.js:324
+      0.34  FLIGHT.visuals inside.js:199
+      0.34  FLIGHT.visuals models.js:189
+      0.32  FLIGHT.visuals world.js:412
+      0.32  FLIGHT.visuals world.js:434
+      0.32  FLIGHT.visuals extras.js:113
+      0.32  FLIGHT.visuals mission.js:354
+       0.3  visuals flight.js:1090
+      0.28  flightVisuals flight.js:602
+      0.27  stepParticles flight.js:576
+      0.13  domBody flight.js:29
+      0.04  FLIGHT.hud polish.js:83
+      0.03  updateLight game.js:1235
+      0.03  FLIGHT.hud ui.js:49
+      0.03  FLIGHT.hud inside.js:202
+      0.03  _pcmp flight.js:575
+      0.02  fromScene three-r170.js:7:303930
+      0.02  updateEnv game.js:341
+      0.02  _sceneToCubeUV three-r170.js:7:308974
+      0.02  updateTerrain game.js:925
+      0.02  misPoll mission.js:234
+      0.02  misPoll extras.js:110
+      0.02  step flight.js:1088
+      0.02  updateTree game.js:908
+      0.02  render three-r170.js:7:457936
+      0.01  renderBufferDirect three-r170.js:7:444215
+      0.01  Xt three-r170.js:7:454569
+      0.01  Wt three-r170.js:7:454358
+      0.01  Ht three-r170.js:7:452703
+      0.01  (anon) three-r170.js:7:444303
+      0.01  attDial nav.js:205
+      0.01  predict mission.js:14
+      0.01  hud flight.js:1091
+      0.01  warpBar nav.js:238
+      0.01  b three-r170.js:7:344959
+  self:
+      0.13  domBody flight.js:29
+      0.12  stepParticles flight.js:576
+      0.03  _pcmp flight.js:575
+      0.01  updateTree game.js:908
+      0.01  frame game.js:1281
+      0.01  engHud nav.js:197
+      0.01  warpBar nav.js:238
+      0.01  (garbage collector) :0
+      0.01  fillText :0
+      0.01  gravAt flight.js:24
+      0.01  satPos flight.js:14
+      0.01  getProgramParameter :0
+         0  attDial polish.js:11
+         0  step flight.js:1088
+         0  flightHud flight.js:757
+         0  flightVisuals flight.js:602
+         0  getProgramInfoLog :0
+         0  add :0
+         0  misPoll mission.js:234
+         0  hud flight.js:1091
+         0  readPixels :0
+         0  $ game.js:5
+         0  visuals flight.js:1090
+         0  getContext :0
+         0  getElementById :0
+         0  updateScreens flight.js:960
+         0  updateLight game.js:1235
+         0  rocketStep flight.js:376
+
+## map: JS 1.38 ms/frame over 8 frames (GPU wait 15.8 ms) special [{"fn":"(program) :0","ms":12.31},{"fn":"(idle) :0","ms":0.2}]
+  inclusive:
+     17.32  evaluate :305
+     17.32  (anon) :1
+     16.91  readPixels :0
+     16.91  H.sync :13
+      0.41  frame game.js:1281
+      0.41  H.flush :6
+      0.41  H.tick :9
+       0.3  mapRender places.js:73
+       0.3  mapRender net.js:229
+       0.3  render mission.js:190
+       0.3  render build.js:325
+       0.3  render inside.js:207
+      0.26  mapRender mission.js:112
+      0.26  mapRender extras.js:107
+      0.26  mapRender world.js:436
+      0.26  mapRender nav.js:148
+      0.26  mapRender station.js:265
+      0.13  satPos flight.js:14
+      0.06  prj mission.js:132
+      0.06  FLIGHT.visuals net.js:324
+      0.06  FLIGHT.visuals inside.js:199
+      0.06  FLIGHT.visuals models.js:189
+      0.04  (anon) places.js:73
+      0.03  warpBar nav.js:238
+      0.03  getElementById :0
+      0.03  engHud nav.js:197
+      0.03  FLIGHT.hud ui.js:49
+      0.03  FLIGHT.hud inside.js:202
+      0.03  FLIGHT.hud polish.js:83
+      0.03  domBody flight.js:29
+      0.03  stepParticles flight.js:576
+      0.03  flightVisuals flight.js:602
+      0.03  visuals flight.js:1090
+      0.03  FLIGHT.visuals mission.js:354
+      0.03  FLIGHT.visuals extras.js:113
+      0.03  FLIGHT.visuals world.js:412
+      0.03  FLIGHT.visuals world.js:434
+      0.03  clear :0
+      0.03  clear three-r170.js:7:443118
+      0.03  render three-r170.js:7:290515
+  self:
+     16.91  readPixels :0
+      0.13  satPos flight.js:14
+      0.06  mapRender mission.js:112
+      0.04  (anon) places.js:73
+      0.03  prj mission.js:132
+      0.03  warpBar nav.js:238
+      0.03  getElementById :0
+      0.03  domBody flight.js:29
+      0.03  clear :0
+      0.03  applyMatrix4 three-r170.js:7:37294 «applyMatrix3(t).normalize()}applyMatrix4(t){const e=this.x,n=this.y,i=this.z,r=t.elements,s=1/(r[3]*e+r[7]*n+r»
+      0.03  rocketStep flight.js:376
+
+## moon: JS 3.9 ms/frame over 8 frames (GPU wait 1095.5 ms) special [{"fn":"(program) :0","ms":6.51},{"fn":"(idle) :0","ms":0.3}]
+  inclusive:
+   1099.54  evaluate :305
+   1099.54  (anon) :1
+    1096.5  readPixels :0
+    1096.5  H.sync :13
+      3.01  H.tick :9
+      2.99  H.flush :6
+      2.95  frame game.js:1281
+       2.6  render game.js:618
+       2.6  render mission.js:190
+       2.6  render build.js:325
+       2.6  render inside.js:207
+      2.54  render three-r170.js:7:457936
+      1.25  Wt three-r170.js:7:454358
+      1.25  Ht three-r170.js:7:452703
+      1.23  renderBufferDirect three-r170.js:7:444215
+      1.23  Xt three-r170.js:7:454569
+      0.71  (anon) three-r170.js:7:444303
+      0.64  Vt three-r170.js:7:451685
+      0.57  upload three-r170.js:7:329510
+      0.56  intersectsObject three-r170.js:7:134136
+       0.5  applyMatrix4 three-r170.js:7:48429
+      0.44  ao three-r170.js:7:321993
+      0.44  fo three-r170.js:7:323329
+      0.41  b three-r170.js:7:370698
+      0.41  Bl.render three-r170.js:7:371603
+       0.3  update three-r170.js:7:317082
+       0.3  update three-r170.js:7:320571
+      0.24  setup three-r170.js:7:294033
+      0.21  FLIGHT.visuals net.js:324
+      0.21  FLIGHT.visuals inside.js:199
+      0.21  FLIGHT.visuals models.js:189
+       0.2  updateMatrixWorld three-r170.js:7:70040
+      0.14  pass game.js:616
+      0.14  FLIGHT.visuals mission.js:354
+      0.14  FLIGHT.visuals extras.js:113
+      0.14  FLIGHT.visuals world.js:412
+      0.14  FLIGHT.visuals world.js:434
+      0.11  updateMatrix three-r170.js:7:69927
+      0.11  stepParticles flight.js:576
+      0.11  flightVisuals flight.js:602
+  self:
+    1096.5  readPixels :0
+       0.5  applyMatrix4 three-r170.js:7:48429 «andByScalar(this.radius),t)}applyMatrix4(t){return this.center.applyMatrix4(t),this.radius=this.radius*t.getMa»
+      0.44  ao three-r170.js:7:321993 «n,t[i].toArray(s,r)}return s}function ao(t,e){if(t.length!==e.length)return!1;for(let n=0,i=t.length;n<i;n++)i»
+       0.3  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+      0.26  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.14  setup three-r170.js:7:294033 «ull,r.wireframe=!1}return{setup:function(n,r,l,f,g){let v=!1;const _=function(e,n,r){const s=!0===r.wireframe;»
+      0.14  Vt three-r170.js:7:451685 «){kt.start()}const kt=new la;function Vt(t,e,n,i){if(!1===t.visible)return;if(t.layers.test(e.layers))if(t.isG»
+      0.09  updateMatrixWorld three-r170.js:7:70040 «rixWorldNeedsUpdate=!0}updateMatrixWorld(t){this.matrixAutoUpdate&&this.updateMatrix(),(this.matrixWorldNeedsU»
+      0.09  stepParticles flight.js:576
+      0.07  bindTexture :0
+      0.06  bindVertexArray :0
+      0.06  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.05  compose three-r170.js:7:59640 «,0,t,1,s,0,e,i,1,0,0,0,0,1),this}compose(t,e,n){const i=this.elements,r=e._x,s=e._y,a=e._z,o=e._w,l=r+r,c=s+s,»
+      0.05  updateMatrix three-r170.js:7:69927 «(e),e.traverseAncestors(t))}updateMatrix(){this.matrix.compose(this.position,this.quaternion,this.scale),this.»
+      0.05  warpBar nav.js:238
+      0.05  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.04  uniformMatrix4fv :0
+      0.03  H.tick :9
+      0.03  (anon) :1
+      0.03  H.flush :6
+      0.03  update three-r170.js:7:135612 «(i.buffer),e.delete(n))},update:function(n,i){if(n.isInterleavedBufferAttribute&&(n=n.data),n.isGLBufferAttrib»
+      0.03  gravAt flight.js:24
+      0.03  Xt three-r170.js:7:454569 «(n.layers)&&Xt(a,e,n,o,l,c)}}function Xt(t,e,n,i,r,s){t.onBeforeRender(y,e,n,i,r,s),t.modelViewMatrix.multiply»
+      0.03  updateTree game.js:908
+      0.03  Ao three-r170.js:7:325498 «]=r),n.setTexture3D(e||$a,r)}function Ao(t,e,n){const i=this.cache,r=n.allocateTextureUnit();i[0]!==r&&(t.unif»
+      0.03  stationHud station.js:249
+      0.03  applyMatrix4 three-r170.js:7:22730 «=t,this.z*=t,this.w*=t,this}applyMatrix4(t){const e=this.x,n=this.y,i=this.z,r=this.w,s=t.elements;return this»
+      0.03  render three-r170.js:7:457936 «er("sessionend",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error("THREE.»
+
+## builder: JS 3 ms/frame over 8 frames (GPU wait 53.3 ms) special [{"fn":"(program) :0","ms":6.64},{"fn":"(garbage collector) :0","ms":0.07}]
+  inclusive:
+     56.29  evaluate :305
+     56.29  (anon) :1
+     53.33  readPixels :0
+     53.33  H.sync :13
+      2.91  H.flush :6
+      2.91  H.tick :9
+       2.2  bldRender build.js:85
+      2.15  render three-r170.js:7:457936
+      1.86  renderBufferDirect three-r170.js:7:444215
+      1.02  Wt three-r170.js:7:454358
+      1.02  Ht three-r170.js:7:452703
+      0.97  Bl.render three-r170.js:7:371603
+      0.95  Xt three-r170.js:7:454569
+      0.93  b three-r170.js:7:370698
+      0.91  (anon) three-r170.js:7:444303
+      0.71  frame game.js:1281
+      0.56  bindVertexArray :0
+      0.56  setup three-r170.js:7:294033
+      0.49  uniformMatrix4fv :0
+      0.49  go three-r170.js:7:323532
+      0.49  setValue three-r170.js:7:329372
+      0.46  FLIGHT.visuals net.js:324
+      0.46  FLIGHT.visuals inside.js:199
+      0.46  FLIGHT.visuals models.js:189
+       0.4  FLIGHT.visuals world.js:412
+       0.4  FLIGHT.visuals world.js:434
+      0.38  flightVisuals flight.js:602
+      0.38  visuals flight.js:1090
+      0.38  FLIGHT.visuals mission.js:354
+      0.38  FLIGHT.visuals extras.js:113
+      0.33  stepParticles flight.js:576
+      0.17  drawElements :0
+      0.17  update three-r170.js:7:318366
+      0.17  Wa.render three-r170.js:7:317626
+      0.17  (anon) :0
+      0.15  qt three-r170.js:7:455024
+      0.13  getProgramCacheKey three-r170.js:7:354379
+      0.11  updateTerrain game.js:925
+      0.11  setMaterial three-r170.js:7:378764
+      0.11  domBody flight.js:29
+  self:
+     53.33  readPixels :0
+      0.56  bindVertexArray :0
+      0.49  uniformMatrix4fv :0
+      0.21  stepParticles flight.js:576
+      0.17  drawElements :0
+      0.17  (anon) :0
+      0.13  getProgramCacheKey three-r170.js:7:354379 «.clear(),_t},getProgramCacheKey:function(e){const n=[];if(e.shaderID?n.push(e.shaderID):(n.push(e.customVertex»
+      0.11  domBody flight.js:29
+      0.09  (anon) three-r170.js:7:444303 «r.matrixWorld.determinant()<0,o=function(t,e,n,i,r){!0!==e.isScene&&(e=q);et.resetTextureUnits();const s=e.fog»
+      0.09  updateTree game.js:908
+      0.07  (garbage collector) :0
+      0.07  setMaterial three-r170.js:7:378764 «!0)},setBlending:lt,setMaterial:function(e,s){2===e.side?st(t.CULL_FACE):rt(t.CULL_FACE);let a=1===e.side;s&&(»
+      0.07  drawArrays :0
+      0.06  flightVisuals flight.js:602
+      0.06  warpBar nav.js:238
+      0.05  useProgram :0
+      0.05  Wt three-r170.js:7:454358 «.viewport=c),y.toneMapping=l}function Wt(t,e,n){const i=!0===e.isScene?e.overrideMaterial:null;for(let r=0,s=t»
+      0.05  renderBufferDirect three-r170.js:7:444215 «stop()},this.renderBufferDirect=function(t,e,n,i,r,s){null===e&&(e=q);const a=r.isMesh&&r.matrixWorld.determin»
+      0.05  _promiseAwareJsonValueNoThrow :327
+      0.04  enable :0
+      0.03  clear :0
+      0.03  setValue three-r170.js:7:328705 «is.id=t,this.seq=[],this.map={}}setValue(t,e,n){const i=this.seq;for(let r=0,s=i.length;r!==s;++r){const s=i[r»
+      0.03  copy three-r170.js:7:47578 «eturn this.radius=Math.sqrt(i),this}copy(t){return this.center.copy(t.center),this.radius=t.radius,this}isEmpt»
+      0.03  render three-r170.js:7:457936 «er("sessionend",zt),this.render=function(t,e){if(void 0!==e&&!0!==e.isCamera)return void console.error("THREE.»
+      0.03  FLIGHT.visuals world.js:412
+      0.03  updateMatrices three-r170.js:7:592524 «um(){return this._frustum}updateMatrices(t){const e=this.camera,n=this.matrix;ip.setFromMatrixPosition(t.matri»
+      0.03  moonRocks game.js:1318
+      0.03  update three-r170.js:7:317082 «.memory.geometries++),e},update:function(n){const i=n.attributes;for(const n in i)e.update(i[n],t.ARRAY_BUFFER»
+errors []

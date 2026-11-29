@@ -8,7 +8,7 @@ function instr() {
   const f0 = Node.prototype.free; Node.prototype.free = function () { if (this.mesh) T.frees++; return f0.call(this); };
   const u0 = updateTerrain; updateTerrain = function (budget) { T.cur = {n: 0, buildMs: 0}; const t0 = performance.now(); const q = u0(budget); const ms = performance.now() - t0; T.frames.push([ms, T.cur.n, q, T.cur.buildMs]); T.cur = null; return q; };
 }
-function summary(label, alt) {
+function summary({label, alt}) {
   const T = __T, fr = T.frames, n = fr.length; if (!n) return null; const ms = fr.map(f => f[0]).sort((a, b) => a - b), tot = ms.reduce((s, v) => s + v, 0), builds = fr.reduce((s, f) => s + f[1], 0), bms = fr.reduce((s, f) => s + f[3], 0);
   const by = {}; for (const [b, l, m] of T.builds) { const e = by[b] || (by[b] = {n: 0, ms: 0, max: 0}); e.n++; e.ms += m; e.max = Math.max(e.max, m); }
   const out = {label, frames: n, updateTerrainMsAvg: +(tot / n).toFixed(2), p50: +ms[n >> 1].toFixed(2), p95: +ms[Math.floor(n * .95)].toFixed(2), max: +ms[n - 1].toFixed(2), framesOver4ms: +(ms.filter(v => v > 4).length / n * 100).toFixed(1) + '%', framesOver8ms: +(ms.filter(v => v > 8).length / n * 100).toFixed(1) + '%', framesWithBuild: +(fr.filter(f => f[1] > 0).length / n * 100).toFixed(1) + '%',
@@ -19,7 +19,7 @@ function summary(label, alt) {
 (async () => {
   const g = await H.open({root: ROOT, gfx: 'med'}); const p = g.page; const res = [];
   const T0 = Date.now(), lap = s => console.error(`[${((Date.now() - T0) / 1000).toFixed(0)}s] ${s}`);
-  const seg = async (label, frames, dtMs = 1000 / 60) => { await H.tick(p, frames, {dtMs, render: false}); const st = await H.state(p); const s = await p.evaluate(({label, alt}) => summary(label, alt), {label, alt: st.alt}); if (s) { res.push(s); lap(JSON.stringify(s)); } fs.writeFileSync(path.join(OUT, 'p7a.json'), JSON.stringify(res, null, 1)); return st; };
+  const seg = async (label, frames, dtMs = 1000 / 60) => { await H.tick(p, frames, {dtMs, render: false}); const st = await H.state(p); const s = await p.evaluate(summary, {label, alt: st.alt}); if (s) { res.push(s); lap(JSON.stringify(s)); } fs.writeFileSync(path.join(OUT, 'p7a.json'), JSON.stringify(res, null, 1)); return st; };
   try {
     await H.start(p, {gfx: 'med'}); await p.evaluate(instr);
     await seg('standing at the site, 5 s', 300);

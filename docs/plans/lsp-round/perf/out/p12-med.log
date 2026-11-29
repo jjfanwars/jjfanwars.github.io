@@ -1,0 +1,300 @@
+{
+ "gfx": "med",
+ "site (spawn view)": {
+  "meshes": 3505,
+  "census": {
+   "transmissiveMaterials": [
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 1,
+     "type": "MeshPhysicalMaterial"
+    },
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 2,
+     "type": "MeshPhysicalMaterial"
+    }
+   ],
+   "lists": {
+    "opaque": 583,
+    "transmissive": 1,
+    "transparent": 157
+   },
+   "props": 100,
+   "propMeshes": 720,
+   "drawCallsIfMergedPerMaterial": 198,
+   "worstProps": [
+    "polyhaven/flood_lights: 6 placed x 75 meshes, 2 materials",
+    "kenney-car/sedan: 7 placed x 5 meshes, 5 materials",
+    "kenney-industrial/solar-panel-landscape-group: 15 placed x 2 meshes, 2 materials",
+    "polyhaven/fern_02: 4 placed x 4 meshes, 1 materials",
+    "polyhaven/portable_generator: 3 placed x 5 meshes, 2 materials",
+    "kenney-car/truck: 3 placed x 5 meshes, 5 materials",
+    "polyhaven/metal_toolbox: 2 placed x 6 meshes, 1 materials",
+    "kenney-car/suv: 2 placed x 6 meshes, 6 materials",
+    "kenney-car/delivery: 2 placed x 6 meshes, 6 materials",
+    "polyhaven/old_military_crate: 1 placed x 10 meshes, 1 materials",
+    "polyhaven/korean_fire_extinguisher_01: 3 placed x 3 meshes, 3 materials",
+    "polyhaven/propane_tank: 9 placed x 1 meshes, 1 materials"
+   ]
+  },
+  "base": {
+   "cpu": 18540,
+   "wall": 8524,
+   "calls": 1336,
+   "tris": 2976268
+  },
+  "baseSh": {
+   "cpu": 19950,
+   "wall": 9139,
+   "calls": 2521,
+   "tris": 4369292
+  },
+  "noTransmission": {
+   "cpu": 5235,
+   "wall": 2503,
+   "calls": 752,
+   "tris": 1525898,
+   "materials": 2
+  },
+  "noProps": {
+   "cpu": 5500,
+   "wall": 1452,
+   "calls": 615,
+   "tris": 1326071
+  },
+  "noPropsSh": {
+   "cpu": 6025,
+   "wall": 1623,
+   "calls": 1080,
+   "tris": 2194655
+  },
+  "propsNoCast": {
+   "cpu": 5905,
+   "wall": 1557,
+   "calls": 1217,
+   "tris": 2394482,
+   "casters": 720
+  },
+  "baseAgain": {
+   "cpu": 22370,
+   "wall": 5962,
+   "calls": 1336,
+   "tris": 2976268
+  }
+ },
+ "pad, chase view": {
+  "meshes": 3497,
+  "census": {
+   "transmissiveMaterials": [
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 1,
+     "type": "MeshPhysicalMaterial"
+    },
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 2,
+     "type": "MeshPhysicalMaterial"
+    }
+   ],
+   "lists": {
+    "opaque": 724,
+    "transmissive": 1,
+    "transparent": 185
+   },
+   "props": 100,
+   "propMeshes": 720,
+   "drawCallsIfMergedPerMaterial": 198,
+   "worstProps": [
+    "polyhaven/flood_lights: 6 placed x 75 meshes, 2 materials",
+    "kenney-car/sedan: 7 placed x 5 meshes, 5 materials",
+    "kenney-industrial/solar-panel-landscape-group: 15 placed x 2 meshes, 2 materials",
+    "polyhaven/fern_02: 4 placed x 4 meshes, 1 materials",
+    "polyhaven/portable_generator: 3 placed x 5 meshes, 2 materials",
+    "kenney-car/truck: 3 placed x 5 meshes, 5 materials",
+    "polyhaven/metal_toolbox: 2 placed x 6 meshes, 1 materials",
+    "kenney-car/suv: 2 placed x 6 meshes, 6 materials",
+    "kenney-car/delivery: 2 placed x 6 meshes, 6 materials",
+    "polyhaven/old_military_crate: 1 placed x 10 meshes, 1 materials",
+    "polyhaven/korean_fire_extinguisher_01: 3 placed x 3 meshes, 3 materials",
+    "polyhaven/propane_tank: 9 placed x 1 meshes, 1 materials"
+   ]
+  },
+  "base": {
+   "cpu": 17695,
+   "wall": 8280,
+   "calls": 1681,
+   "tris": 2715660
+  },
+  "baseSh": {
+   "cpu": 17850,
+   "wall": 8451,
+   "calls": 2773,
+   "tris": 3910835
+  },
+  "noTransmission": {
+   "cpu": 4655,
+   "wall": 2549,
+   "calls": 956,
+   "tris": 1394677,
+   "materials": 2
+  },
+  "noProps": {
+   "cpu": 4805,
+   "wall": 1661,
+   "calls": 672,
+   "tris": 1264762
+  },
+  "noPropsSh": {
+   "cpu": 5335,
+   "wall": 1392,
+   "calls": 1125,
+   "tris": 2113010
+  },
+  "propsNoCast": {
+   "cpu": 5595,
+   "wall": 1465,
+   "calls": 1409,
+   "tris": 2242925,
+   "casters": 639
+  },
+  "baseAgain": {
+   "cpu": 20680,
+   "wall": 5395,
+   "calls": 1681,
+   "tris": 2715660
+  }
+ },
+ "hangar inside": {
+  "meshes": 3505,
+  "census": {
+   "transmissiveMaterials": [
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 1,
+     "type": "MeshPhysicalMaterial"
+    },
+    {
+     "prop": "polyhaven/portable_generator",
+     "name": "portable_generator_glass",
+     "transmission": 1,
+     "opacity": 1,
+     "transparent": true,
+     "thickness": 0,
+     "ior": 1.5,
+     "meshes": 2,
+     "type": "MeshPhysicalMaterial"
+    }
+   ],
+   "lists": {
+    "opaque": 491,
+    "transmissive": 0,
+    "transparent": 149
+   },
+   "props": 100,
+   "propMeshes": 720,
+   "drawCallsIfMergedPerMaterial": 198,
+   "worstProps": [
+    "polyhaven/flood_lights: 6 placed x 75 meshes, 2 materials",
+    "kenney-car/sedan: 7 placed x 5 meshes, 5 materials",
+    "kenney-industrial/solar-panel-landscape-group: 15 placed x 2 meshes, 2 materials",
+    "polyhaven/fern_02: 4 placed x 4 meshes, 1 materials",
+    "polyhaven/portable_generator: 3 placed x 5 meshes, 2 materials",
+    "kenney-car/truck: 3 placed x 5 meshes, 5 materials",
+    "polyhaven/metal_toolbox: 2 placed x 6 meshes, 1 materials",
+    "kenney-car/suv: 2 placed x 6 meshes, 6 materials",
+    "kenney-car/delivery: 2 placed x 6 meshes, 6 materials",
+    "polyhaven/old_military_crate: 1 placed x 10 meshes, 1 materials",
+    "polyhaven/korean_fire_extinguisher_01: 3 placed x 3 meshes, 3 materials",
+    "polyhaven/propane_tank: 9 placed x 1 meshes, 1 materials"
+   ]
+  },
+  "base": {
+   "cpu": 5320,
+   "wall": 2284,
+   "calls": 644,
+   "tris": 1356609
+  },
+  "baseSh": {
+   "cpu": 5505,
+   "wall": 2438,
+   "calls": 1827,
+   "tris": 2744513
+  },
+  "noTransmission": {
+   "cpu": 5150,
+   "wall": 2491,
+   "calls": 644,
+   "tris": 1356609,
+   "materials": 2
+  },
+  "noProps": {
+   "cpu": 5150,
+   "wall": 2594,
+   "calls": 602,
+   "tris": 1319614
+  },
+  "noPropsSh": {
+   "cpu": 5450,
+   "wall": 2864,
+   "calls": 1065,
+   "tris": 2183078
+  },
+  "propsNoCast": {
+   "cpu": 5130,
+   "wall": 2552,
+   "calls": 1107,
+   "tris": 2220073,
+   "casters": 720
+  },
+  "baseAgain": {
+   "cpu": 5570,
+   "wall": 1474,
+   "calls": 644,
+   "tris": 1356609
+  }
+ },
+ "glb": {
+  "files": 41,
+  "kb": 10063
+ },
+ "mem": {
+  "chromeMB": 2058,
+  "gpuMB": 1140,
+  "rendererMB": 660,
+  "procs": 6,
+  "freeMB": 13749
+ },
+ "errors": []
+}

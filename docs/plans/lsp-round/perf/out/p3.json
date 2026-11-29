@@ -1,0 +1,261 @@
+{
+ "site": {
+  "dom": {
+   "frames": 120,
+   "mutationsPerFrame": 10.25,
+   "textContentSetsPerFrame": 0.2,
+   "classListOpsPerFrame": 31.3,
+   "top": [
+    "#mTgt attributes:class x1.00",
+    "#warpW attributes:class x1.00",
+    "#stTag attributes:class x1.00",
+    "#stInfo attributes:class x1.00",
+    "#fl attributes:class x1.00",
+    "#mPro attributes:class x1.00",
+    "#mRet attributes:class x1.00",
+    "#mGd attributes:class x1.00",
+    "#act attributes:class x1.00",
+    "#mNd attributes:class x1.00",
+    "#mis attributes:class x0.08",
+    "#hLoc childList x0.08",
+    "#hInfo childList x0.08"
+   ]
+  },
+  "allocLogic": {
+   "frames": 120,
+   "kbPerFrame": 209.1
+  },
+  "allocFull": {
+   "frames": 6,
+   "kbPerFrame": 77
+  },
+  "heapLogic": {
+   "frames": 200,
+   "kbPerFrame": 0,
+   "top": [
+    "0.02 kB/frame  noise3 game.js:29",
+    "0.02 kB/frame  Lr three-r170.js:7:64947"
+   ]
+  },
+  "heapFull": {
+   "frames": 6,
+   "kbPerFrame": 4.3,
+   "top": [
+    "1.34 kB/frame  go three-r170.js:7:323532",
+    "0.86 kB/frame  (IDLE_EXTERNAL) :0",
+    "0.72 kB/frame  Vt three-r170.js:7:451685",
+    "0.67 kB/frame  (anon) three-r170.js:7:294724",
+    "0.67 kB/frame  uo three-r170.js:7:322560"
+   ]
+  }
+ },
+ "fly2km": {
+  "dom": {
+   "frames": 120,
+   "mutationsPerFrame": 10.36,
+   "textContentSetsPerFrame": 1.1,
+   "classListOpsPerFrame": 34.4,
+   "top": [
+    "#rTag attributes:class x1.00",
+    "#mTgt attributes:class x1.00",
+    "#warpW attributes:class x1.00",
+    "#stTag attributes:class x1.00",
+    "#stInfo attributes:class x1.00",
+    "#fl attributes:class x1.00",
+    "BODY.fly attributes:class x1.00",
+    "#fN attributes:class x1.00",
+    "#mNd attributes:class x1.00",
+    "#fDv childList x0.47",
+    "#fAlt childList x0.14",
+    "#fAp childList x0.14",
+    "#fW childList x0.14",
+    "#fFuel attributes:style x0.14",
+    "#fSpd childList x0.09",
+    "#fVs childList x0.08",
+    "#mis attributes:class x0.07",
+    "#fTw childList x0.03",
+    "#fAttT childList x0.02",
+    "#fG childList x0.01",
+    "#fStk childList x0.01",
+    "#fTt childList x0.01"
+   ]
+  },
+  "allocLogic": {
+   "frames": 120,
+   "kbPerFrame": 17.5
+  },
+  "allocFull": {
+   "frames": 6,
+   "kbPerFrame": 441.9
+  },
+  "heapLogic": {
+   "frames": 200,
+   "kbPerFrame": 0,
+   "top": [
+    "0.02 kB/frame  updateScreens flight.js:960"
+   ]
+  },
+  "heapFull": {
+   "frames": 6,
+   "kbPerFrame": 4.1,
+   "top": [
+    "2.67 kB/frame  go three-r170.js:7:323532",
+    "0.70 kB/frame  (anon) three-r170.js:7:295161",
+    "0.70 kB/frame  multiplyMatrices three-r170.js:7:56052"
+   ]
+  }
+ },
+ "orbit": {
+  "dom": {
+   "frames": 120,
+   "mutationsPerFrame": 10.53,
+   "textContentSetsPerFrame": 0.4,
+   "classListOpsPerFrame": 34.4,
+   "top": [
+    "#rTag attributes:class x1.00",
+    "#mTgt attributes:class x1.00",
+    "#warpW attributes:class x1.00",
+    "#stTag attributes:class x1.00",
+    "#stInfo attributes:class x1.00",
+    "#fl attributes:class x1.00",
+    "BODY.fly attributes:class x1.00",
+    "#mGd attributes:class x1.00",
+    "#fN attributes:class x1.00",
+    "#mNd attributes:class x1.00",
+    "#fDv childList x0.30",
+    "#mis attributes:class x0.07",
+    "#hLoc childList x0.01",
+    "#fAlt childList x0.01",
+    "#fSpd childList x0.01",
+    "#fAp childList x0.01",
+    "#fPe childList x0.01",
+    "#fVs childList x0.01",
+    "#fTt childList x0.01",
+    "#fG childList x0.01",
+    "#fW childList x0.01",
+    "#fThr attributes:style x0.01",
+    "#fFuel attributes:style x0.01",
+    "#fStage childList x0.01",
+    "#fFlags childList x0.01"
+   ]
+  },
+  "allocLogic": {
+   "frames": 120,
+   "kbPerFrame": 73.7
+  },
+  "allocFull": {
+   "frames": 6,
+   "kbPerFrame": 243.1
+  },
+  "heapLogic": {
+   "frames": 200,
+   "kbPerFrame": 0.2,
+   "top": [
+    "0.02 kB/frame  _pcmp flight.js:575",
+    "0.02 kB/frame  lmStep places.js:55",
+    "0.02 kB/frame  markers flight.js:782",
+    "0.02 kB/frame  build game.js:812",
+    "0.02 kB/frame  toLowerCase :0",
+    "0.02 kB/frame  setIndex three-r170.js:7:106281",
+    "0.02 kB/frame  Lr three-r170.js:7:64947",
+    "0.02 kB/frame  Node game.js:810",
+    "0.02 kB/frame  Si three-r170.js:7:26651",
+    "0.02 kB/frame  sr three-r170.js:7:52968"
+   ]
+  },
+  "heapFull": {
+   "frames": 6,
+   "kbPerFrame": 2.7,
+   "top": [
+    "0.67 kB/frame  getParameters three-r170.js:7:348380",
+    "0.67 kB/frame  oo three-r170.js:7:322106",
+    "0.67 kB/frame  (anon) three-r170.js:7:430375",
+    "0.67 kB/frame  seqWithValue three-r170.js:7:329641"
+   ]
+  }
+ },
+ "map": {
+  "dom": {
+   "frames": 120,
+   "mutationsPerFrame": 13.36,
+   "textContentSetsPerFrame": 0.3,
+   "classListOpsPerFrame": 34.4,
+   "top": [
+    "#rTag attributes:class x1.00",
+    "#mTgt attributes:class x1.00",
+    "#warpW attributes:class x1.00",
+    "#stTag attributes:class x1.00",
+    "#stInfo attributes:class x1.00",
+    "#lmTag attributes:class x1.00",
+    "#fl attributes:class x1.00",
+    "BODY.fly attributes:class x1.00",
+    "#mPro attributes:class x1.00",
+    "#mRet attributes:class x1.00",
+    "#mGd attributes:class x1.00",
+    "#fN attributes:class x1.00",
+    "#mNd attributes:class x1.00",
+    "#fDv childList x0.28",
+    "#mis attributes:class x0.07"
+   ]
+  },
+  "allocLogic": {
+   "frames": 120,
+   "kbPerFrame": 32.2
+  },
+  "allocFull": {
+   "frames": 6,
+   "kbPerFrame": 809.3
+  },
+  "heapLogic": {
+   "frames": 200,
+   "kbPerFrame": 0,
+   "top": []
+  },
+  "heapFull": {
+   "frames": 6,
+   "kbPerFrame": 0.8,
+   "top": [
+    "0.77 kB/frame  join :0"
+   ]
+  }
+ },
+ "paused": {
+  "dom": {
+   "frames": 120,
+   "mutationsPerFrame": 10,
+   "textContentSetsPerFrame": 0,
+   "classListOpsPerFrame": 33,
+   "top": [
+    "#rTag attributes:class x1.00",
+    "#mTgt attributes:class x1.00",
+    "#warpW attributes:class x1.00",
+    "#stTag attributes:class x1.00",
+    "#stInfo attributes:class x1.00",
+    "#fl attributes:class x1.00",
+    "BODY.fly attributes:class x1.00",
+    "#mGd attributes:class x1.00",
+    "#fN attributes:class x1.00",
+    "#mNd attributes:class x1.00"
+   ]
+  },
+  "allocLogic": {
+   "frames": 120,
+   "kbPerFrame": 25.9
+  },
+  "allocFull": {
+   "frames": 6,
+   "kbPerFrame": 192.5
+  },
+  "heapLogic": {
+   "frames": 200,
+   "kbPerFrame": 0,
+   "top": []
+  },
+  "heapFull": {
+   "frames": 6,
+   "kbPerFrame": 0,
+   "top": []
+  }
+ },
+ "errors": []
+}

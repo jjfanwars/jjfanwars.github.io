@@ -1,0 +1,245 @@
+{
+ "gfx": "med",
+ "scene": "orbit",
+ "rows": [
+  {
+   "name": "M hide terrain (and its water)",
+   "ret": 206,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 650,
+     "wall": 171,
+     "cpuHi": 660
+    },
+    {
+     "cpu": 655,
+     "wall": 173,
+     "cpuHi": 665
+    }
+   ],
+   "abl": {
+    "cpu": 85,
+    "wall": 29,
+    "cpuHi": 145
+   },
+   "cpuChange": -87,
+   "wallChange": -83.1,
+   "cpuDelta": -567,
+   "baseDrift": 0.8
+  },
+  {
+   "name": "A atmo: sun-ward march 4 steps -> 1 step (about what one LUT tap would cost instead)",
+   "ret": true,
+   "hits": null,
+   "pass": "atmo",
+   "base": [
+    {
+     "cpu": 199,
+     "wall": 54,
+     "cpuHi": 206
+    },
+    {
+     "cpu": 198,
+     "wall": 52,
+     "cpuHi": 203
+    }
+   ],
+   "abl": {
+    "cpu": 186,
+    "wall": 50,
+    "cpuHi": 188
+   },
+   "cpuChange": -6.3,
+   "wallChange": -5.7,
+   "cpuDelta": -12,
+   "baseDrift": -0.5
+  },
+  {
+   "name": "F terrain: fragment shader cut to vertex colour (vertex shader, varyings, triangles and log depth all kept): the pure per-pixel share",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 670,
+     "wall": 175,
+     "cpuHi": 675
+    },
+    {
+     "cpu": 660,
+     "wall": 174,
+     "cpuHi": 685
+    }
+   ],
+   "abl": {
+    "cpu": 335,
+    "wall": 90,
+    "cpuHi": 340
+   },
+   "cpuChange": -49.6,
+   "wallChange": -48.4,
+   "cpuDelta": -330,
+   "baseDrift": -1.5
+  },
+  {
+   "name": "F water: fragment shader cut to a constant (the rest kept)",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 660,
+     "wall": 174,
+     "cpuHi": 685
+    },
+    {
+     "cpu": 660,
+     "wall": 173,
+     "cpuHi": 665
+    }
+   ],
+   "abl": {
+    "cpu": 525,
+    "wall": 136,
+    "cpuHi": 525
+   },
+   "cpuChange": -20.5,
+   "wallChange": -21.6,
+   "cpuDelta": -135,
+   "baseDrift": 0
+  },
+  {
+   "name": "W sea floor under deep water hidden (chunks whose highest point is below -10 m)",
+   "ret": 102,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 660,
+     "wall": 173,
+     "cpuHi": 665
+    },
+    {
+     "cpu": 665,
+     "wall": 176,
+     "cpuHi": 685
+    }
+   ],
+   "abl": {
+    "cpu": 375,
+    "wall": 103,
+    "cpuHi": 390
+   },
+   "cpuChange": -43.4,
+   "wallChange": -41,
+   "cpuDelta": -287,
+   "baseDrift": 0.8
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 326,
+   "v": 206,
+   "w": 287,
+   "wv": 167
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "passes": {
+  "frame": {
+   "cpu": 1200,
+   "min": 1185,
+   "max": 1280,
+   "wall": 325
+  },
+  "main": {
+   "cpu": 635,
+   "min": 630,
+   "max": 660,
+   "wall": 166
+  },
+  "mainPlusShadow": {
+   "cpu": 690,
+   "min": 665,
+   "max": 690,
+   "wall": 184
+  },
+  "atmo": {
+   "cpu": 198,
+   "min": 198,
+   "max": 202,
+   "wall": 55
+  },
+  "cloud": {
+   "cpu": 100,
+   "min": 99,
+   "max": 102,
+   "wall": 27
+  },
+  "cloudBlur x2": {
+   "cpu": 26,
+   "min": 24,
+   "max": 26,
+   "wall": 7
+  },
+  "taa": {
+   "cpu": 118,
+   "min": 117,
+   "max": 124,
+   "wall": 33
+  },
+  "sharp": {
+   "cpu": 36,
+   "min": 36,
+   "max": 37,
+   "wall": 10
+  },
+  "ssao": {
+   "cpu": 33,
+   "min": 33,
+   "max": 37,
+   "wall": 8
+  },
+  "rays (+4 blurs not counted)": {
+   "cpu": 19,
+   "min": 18,
+   "max": 21,
+   "wall": 5
+  },
+  "comp": {
+   "cpu": 48,
+   "min": 46,
+   "max": 49,
+   "wall": 12
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 11,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 0,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 42,
+   "min": 42,
+   "max": 43,
+   "wall": 14
+  }
+ },
+ "errors": []
+}

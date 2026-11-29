@@ -1,0 +1,8 @@
+ASCENT {"ship":"Lucas I","warp":4,"frames":1,"wallS":0.1,"gameS":0,"st":"pad","ap":null,"pe":null,"fuel":[19993,10000,0],"bot":0,"msPerFrame":20.7,"worstMs":20.7,"topG":0,"topQ":0}
+ASCENT {"ship":"Atlas Pro","warp":4,"frames":1,"wallS":0.1,"gameS":0,"st":"pad","ap":null,"pe":null,"fuel":[95934,39988,15000,0],"bot":0,"msPerFrame":11.3,"worstMs":11.3,"topG":0,"topQ":0}
+ASCENT {"ship":"Atlas Pro","warp":10,"frames":409,"wallS":20.5,"gameS":285,"st":"fly","ap":127.4,"pe":124.2,"fuel":[0,11226,15000,0],"bot":1,"msPerFrame":6.59,"worstMs":16.4,"topG":2.6,"topQ":24.3}
+ASCENT {"ship":"Sparrow (solids)","warp":10,"frames":481,"wallS":24.1,"gameS":308,"st":"fly","ap":81.1,"pe":80.8,"fuel":[0,4871,5000,0],"bot":1,"msPerFrame":5.79,"worstMs":57.9,"topG":3.1,"topQ":16.6}
+CHUTE {"warp":4,"from":3000,"frames":1124,"wallS":56.2,"gameS":225,"st":"landed","landV":5.6,"why":""}
+CHUTE {"warp":10,"from":3000,"frames":449,"wallS":22.5,"gameS":225,"st":"landed","landV":5.6,"why":""}
+CHUTE {"warp":50,"from":3000,"frames":90,"wallS":4.5,"gameS":225,"st":"landed","landV":5.6,"why":""}
+errors []

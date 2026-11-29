@@ -1,0 +1,13 @@
+[38s] menu: JS 21.64 ms/frame (gpu wait 3396.9)
+[41s] start {"first2":19,"sky":59,"terrain":1,"frame1":1683,"settle":1744}
+[57s] site: JS 17.85 ms/frame (gpu wait 1782)
+[68s] paused: JS 16.8 ms/frame (gpu wait 1793.7)
+[87s] hangar: JS 17.68 ms/frame (gpu wait 1855.5)
+[100s] fly2km: JS 8.53 ms/frame (gpu wait 696)
+[100s] flyLogic: JS 0.63 ms/frame (gpu wait 0)
+[100s] fly state {"t":37.87,"warp":1,"on":true,"paused":false,"inRocket":true,"st":"fly","body":"Home","stage":0,"stages":3,"lit":true,"thr":1,"sas":"guide","fuel":[13474,10000,0],"alt":2792,"speed":271,"ap":4162,"pe":-597557,"seat":0,"view":"out","playerBody":"Home","test":false,"mission":"space","done":["hop"]}
+[108s] orbit: JS 6.53 ms/frame (gpu wait 445.8)
+[108s] orbitLogic: JS 0.46 ms/frame (gpu wait 0)
+[109s] map: JS 1.38 ms/frame (gpu wait 15.8)
+[127s] moon: JS 3.9 ms/frame (gpu wait 1095.5)
+[128s] builder: JS 3 ms/frame (gpu wait 53.3)

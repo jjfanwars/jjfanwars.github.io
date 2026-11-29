@@ -1,0 +1,18 @@
+p10 exit 0
+p12 exit 0
+p7b exit 0
+queue1 done
+p13-med exit 0
+p11b-med-site exit 0
+p11-low-site exit 0
+p11-high-site exit 0
+p11-med-orbit exit 0
+p11-med-cabin exit 0
+p11-med-cloudy exit 0
+p3 exit 1
+p9 exit 0
+queue2 done
+p14 exit 0
+queue3 done
+p3b exit 0
+queue4 done

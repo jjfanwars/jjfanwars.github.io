@@ -1,0 +1,697 @@
+{
+ "gfx": "med",
+ "scene": "site",
+ "rows": [
+  {
+   "name": "M hide terrain (and its water)",
+   "ret": 872,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4795,
+     "wall": 2270,
+     "cpuHi": 5095
+    },
+    {
+     "cpu": 5025,
+     "wall": 2516,
+     "cpuHi": 5100
+    }
+   ],
+   "abl": {
+    "cpu": 1570,
+    "wall": 865,
+    "cpuHi": 1710
+   },
+   "cpuChange": -68,
+   "wallChange": -63.9,
+   "cpuDelta": -3340,
+   "baseDrift": 4.8
+  },
+  {
+   "name": "M hide water only",
+   "ret": 706,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5025,
+     "wall": 2516,
+     "cpuHi": 5100
+    },
+    {
+     "cpu": 4905,
+     "wall": 1933,
+     "cpuHi": 5205
+    }
+   ],
+   "abl": {
+    "cpu": 5175,
+    "wall": 2501,
+    "cpuHi": 5215
+   },
+   "cpuChange": 4.2,
+   "wallChange": 12.4,
+   "cpuDelta": 210,
+   "baseDrift": -2.4
+  },
+  {
+   "name": "M terrain flat shader (geometry cost kept)",
+   "ret": 1326,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4905,
+     "wall": 1933,
+     "cpuHi": 5205
+    },
+    {
+     "cpu": 5675,
+     "wall": 1489,
+     "cpuHi": 5765
+    }
+   ],
+   "abl": {
+    "cpu": 1815,
+    "wall": 821,
+    "cpuHi": 1885
+   },
+   "cpuChange": -65.7,
+   "wallChange": -52,
+   "cpuDelta": -3475,
+   "baseDrift": 15.7
+  },
+  {
+   "name": "M hide site (buildings, grounds, town, trees)",
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5675,
+     "wall": 1489,
+     "cpuHi": 5765
+    },
+    {
+     "cpu": 5785,
+     "wall": 1533,
+     "cpuHi": 5790
+    }
+   ],
+   "abl": {
+    "cpu": 3840,
+    "wall": 997,
+    "cpuHi": 3860
+   },
+   "cpuChange": -33,
+   "wallChange": -34,
+   "cpuDelta": -1890,
+   "baseDrift": 1.9
+  },
+  {
+   "name": "M hide trees+flora (gFl)",
+   "ret": true,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5785,
+     "wall": 1533,
+     "cpuHi": 5790
+    },
+    {
+     "cpu": 5790,
+     "wall": 1541,
+     "cpuHi": 5840
+    }
+   ],
+   "abl": {
+    "cpu": 4585,
+    "wall": 1199,
+    "cpuHi": 4595
+   },
+   "cpuChange": -20.8,
+   "wallChange": -22,
+   "cpuDelta": -1202,
+   "baseDrift": 0.1
+  },
+  {
+   "name": "T terrain+water: sunTrans() 6-step march -> constant (LUT upper bound)",
+   "hits": 2,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5790,
+     "wall": 1541,
+     "cpuHi": 5840
+    },
+    {
+     "cpu": 5695,
+     "wall": 1509,
+     "cpuHi": 5855
+    }
+   ],
+   "abl": {
+    "cpu": 5480,
+    "wall": 1453,
+    "cpuHi": 5555
+   },
+   "cpuChange": -4.6,
+   "wallChange": -4.7,
+   "cpuDelta": -262,
+   "baseDrift": -1.6
+  },
+  {
+   "name": "T terrain+water: cloud shadow lookup off",
+   "hits": 2,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5695,
+     "wall": 1509,
+     "cpuHi": 5855
+    },
+    {
+     "cpu": 5410,
+     "wall": 1412,
+     "cpuHi": 5505
+    }
+   ],
+   "abl": {
+    "cpu": 5335,
+    "wall": 1408,
+    "cpuHi": 5580
+   },
+   "cpuChange": -3.9,
+   "wallChange": -3.6,
+   "cpuDelta": -217,
+   "baseDrift": -5
+  },
+  {
+   "name": "T terrain: per-pixel relief (tDetail + bump) off",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5410,
+     "wall": 1412,
+     "cpuHi": 5505
+    },
+    {
+     "cpu": 4955,
+     "wall": 2123,
+     "cpuHi": 5060
+    }
+   ],
+   "abl": {
+    "cpu": 5175,
+    "wall": 1448,
+    "cpuHi": 5475
+   },
+   "cpuChange": -0.1,
+   "wallChange": -18.1,
+   "cpuDelta": -7,
+   "baseDrift": -8.4
+  },
+  {
+   "name": "T terrain: far field noise (2 x vn) off",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4955,
+     "wall": 2123,
+     "cpuHi": 5060
+    },
+    {
+     "cpu": 4875,
+     "wall": 2111,
+     "cpuHi": 4895
+    }
+   ],
+   "abl": {
+    "cpu": 4820,
+    "wall": 2052,
+    "cpuHi": 4865
+   },
+   "cpuChange": -1.9,
+   "wallChange": -3.1,
+   "cpuDelta": -95,
+   "baseDrift": -1.6
+  },
+  {
+   "name": "T terrain: near textures (8 colour + 4 normal taps) off",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4875,
+     "wall": 2111,
+     "cpuHi": 4895
+    },
+    {
+     "cpu": 5030,
+     "wall": 2311,
+     "cpuHi": 5075
+    }
+   ],
+   "abl": {
+    "cpu": 3075,
+    "wall": 1459,
+    "cpuHi": 3100
+   },
+   "cpuChange": -37.9,
+   "wallChange": -34,
+   "cpuDelta": -1877,
+   "baseDrift": 3.2
+  },
+  {
+   "name": "S terrain out of the shadow maps",
+   "ret": 392,
+   "hits": null,
+   "pass": "mainSh",
+   "base": [
+    {
+     "cpu": 5290,
+     "wall": 2444,
+     "cpuHi": 5495
+    },
+    {
+     "cpu": 5210,
+     "wall": 2379,
+     "cpuHi": 5400
+    }
+   ],
+   "abl": {
+    "cpu": 5160,
+    "wall": 2394,
+    "cpuHi": 5275
+   },
+   "cpuChange": -1.7,
+   "wallChange": -0.7,
+   "cpuDelta": -90,
+   "baseDrift": -1.5
+  },
+  {
+   "name": "S site out of the shadow maps",
+   "ret": 276,
+   "hits": null,
+   "pass": "mainSh",
+   "base": [
+    {
+     "cpu": 5210,
+     "wall": 2379,
+     "cpuHi": 5400
+    },
+    {
+     "cpu": 5300,
+     "wall": 2512,
+     "cpuHi": 5335
+    }
+   ],
+   "abl": {
+    "cpu": 5175,
+    "wall": 2478,
+    "cpuHi": 5225
+   },
+   "cpuChange": -1.5,
+   "wallChange": 1.3,
+   "cpuDelta": -80,
+   "baseDrift": 1.7
+  },
+  {
+   "name": "A atmo: sun-ward 4-step march -> one texture tap (LUT emulation)",
+   "ret": true,
+   "hits": null,
+   "pass": "atmo",
+   "base": [
+    {
+     "cpu": 336,
+     "wall": 189,
+     "cpuHi": 340
+    },
+    {
+     "cpu": 333,
+     "wall": 180,
+     "cpuHi": 336
+    }
+   ],
+   "abl": {
+    "cpu": 3,
+    "wall": 4,
+    "cpuHi": 4
+   },
+   "cpuChange": -99.1,
+   "wallChange": -97.8,
+   "cpuDelta": -331,
+   "baseDrift": -0.9
+  },
+  {
+   "name": "A atmo: steps halved",
+   "ret": "10->5",
+   "hits": null,
+   "pass": "atmo",
+   "base": [
+    {
+     "cpu": 333,
+     "wall": 180,
+     "cpuHi": 336
+    },
+    {
+     "cpu": 333,
+     "wall": 180,
+     "cpuHi": 340
+    }
+   ],
+   "abl": {
+    "cpu": 249,
+    "wall": 135,
+    "cpuHi": 254
+   },
+   "cpuChange": -25.2,
+   "wallChange": -25,
+   "cpuDelta": -84,
+   "baseDrift": 0
+  },
+  {
+   "name": "L skip lights whose colour is zero (branch around RE_Direct; recompiles lit materials)",
+   "ret": "3 call sites, 283 materials",
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4815,
+     "wall": 2213,
+     "cpuHi": 4880
+    },
+    {
+     "cpu": 4985,
+     "wall": 2349,
+     "cpuHi": 5000
+    }
+   ],
+   "abl": {
+    "cpu": 5075,
+    "wall": 2327,
+    "cpuHi": 5095
+   },
+   "cpuChange": 3.6,
+   "wallChange": 2,
+   "cpuDelta": 175,
+   "baseDrift": 3.5
+  },
+  {
+   "name": "P comp: sun-visibility 25 depth taps per pixel -> 1",
+   "ret": true,
+   "hits": null,
+   "pass": "comp",
+   "base": [
+    {
+     "cpu": 110,
+     "wall": 58,
+     "cpuHi": 111
+    },
+    {
+     "cpu": 108,
+     "wall": 57,
+     "cpuHi": 114
+    }
+   ],
+   "abl": {
+    "cpu": 50,
+    "wall": 29,
+    "cpuHi": 53
+   },
+   "cpuChange": -54.1,
+   "wallChange": -49.6,
+   "cpuDelta": -59,
+   "baseDrift": -1.8
+  },
+  {
+   "name": "L sun shadows off entirely (receive + cast; recompiles)",
+   "ret": true,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4760,
+     "wall": 2199,
+     "cpuHi": 4865
+    },
+    {
+     "cpu": 4855,
+     "wall": 2263,
+     "cpuHi": 4855
+    }
+   ],
+   "abl": {
+    "cpu": 4665,
+    "wall": 2170,
+    "cpuHi": 4725
+   },
+   "cpuChange": -3,
+   "wallChange": -2.7,
+   "cpuDelta": -142,
+   "baseDrift": 2
+  },
+  {
+   "name": "W sea floor under deep water hidden (chunks whose highest point is below -10 m)",
+   "ret": 328,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4855,
+     "wall": 2263,
+     "cpuHi": 4855
+    },
+    {
+     "cpu": 4835,
+     "wall": 2219,
+     "cpuHi": 4970
+    }
+   ],
+   "abl": {
+    "cpu": 4315,
+    "wall": 1919,
+    "cpuHi": 4350
+   },
+   "cpuChange": -10.9,
+   "wallChange": -14.4,
+   "cpuDelta": -530,
+   "baseDrift": -0.4
+  },
+  {
+   "name": "S flat terrain chunks out of the shadow map (height range under 5% of the chunk size, or under water)",
+   "ret": 392,
+   "hits": null,
+   "pass": "mainSh",
+   "base": [
+    {
+     "cpu": 5100,
+     "wall": 2301,
+     "cpuHi": 5180
+    },
+    {
+     "cpu": 5115,
+     "wall": 2387,
+     "cpuHi": 5250
+    }
+   ],
+   "abl": {
+    "cpu": 4865,
+    "wall": 2217,
+    "cpuHi": 5105
+   },
+   "cpuChange": -4.7,
+   "wallChange": -5.4,
+   "cpuDelta": -242,
+   "baseDrift": 0.3
+  },
+  {
+   "name": "L unused lights really removed (sunL2 when it casts nothing, lights with intensity 0): fewer light loops in every lit shader",
+   "ret": "DirectionalLight,PointLight,PointLight",
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4745,
+     "wall": 2094,
+     "cpuHi": 4755
+    },
+    {
+     "cpu": 4710,
+     "wall": 2117,
+     "cpuHi": 4805
+    }
+   ],
+   "abl": {
+    "cpu": 4910,
+    "wall": 2156,
+    "cpuHi": 5045
+   },
+   "cpuChange": 3.9,
+   "wallChange": 2.4,
+   "cpuDelta": 183,
+   "baseDrift": -0.7
+  },
+  {
+   "name": "M skirts one-sided (index count 15360 -> 13824 per chunk; here: drawRange cut as a stand-in, drops the last skirt edge and a half)",
+   "ret": 0,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4710,
+     "wall": 2117,
+     "cpuHi": 4805
+    },
+    {
+     "cpu": 5005,
+     "wall": 2220,
+     "cpuHi": 5005
+    }
+   ],
+   "abl": {
+    "cpu": 5150,
+    "wall": 2367,
+    "cpuHi": 5270
+   },
+   "cpuChange": 6,
+   "wallChange": 9.2,
+   "cpuDelta": 293,
+   "baseDrift": 6.3
+  },
+  {
+   "name": "M terrain chunks: every other one hidden (what halving the chunk count is worth)",
+   "ret": 421,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5005,
+     "wall": 2220,
+     "cpuHi": 5005
+    },
+    {
+     "cpu": 4875,
+     "wall": 2340,
+     "cpuHi": 5040
+    }
+   ],
+   "abl": {
+    "cpu": 3315,
+    "wall": 1552,
+    "cpuHi": 3400
+   },
+   "cpuChange": -32.9,
+   "wallChange": -31.9,
+   "cpuDelta": -1625,
+   "baseDrift": -2.6
+  },
+  {
+   "name": "Q anisotropy 8 -> 1 on the ground textures",
+   "ret": 20,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4875,
+     "wall": 2340,
+     "cpuHi": 5040
+    },
+    {
+     "cpu": 4890,
+     "wall": 2251,
+     "cpuHi": 5025
+    }
+   ],
+   "abl": {
+    "cpu": 3235,
+    "wall": 1498,
+    "cpuHi": 3335
+   },
+   "cpuChange": -33.7,
+   "wallChange": -34.7,
+   "cpuDelta": -1647,
+   "baseDrift": 0.3
+  },
+  {
+   "name": "Q shadow filter PCFSoft -> PCF (recompiles)",
+   "ret": 2,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 4890,
+     "wall": 2251,
+     "cpuHi": 5025
+    },
+    {
+     "cpu": 5040,
+     "wall": 2267,
+     "cpuHi": 5090
+    }
+   ],
+   "abl": {
+    "cpu": 4765,
+    "wall": 2123,
+    "cpuHi": 4985
+   },
+   "cpuChange": -4,
+   "wallChange": -6,
+   "cpuDelta": -200,
+   "baseDrift": 3.1
+  },
+  {
+   "name": "Q no sky reflections (scene.environment off; recompiles)",
+   "ret": true,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5040,
+     "wall": 2267,
+     "cpuHi": 5090
+    },
+    {
+     "cpu": 5160,
+     "wall": 2401,
+     "cpuHi": 5270
+    }
+   ],
+   "abl": {
+    "cpu": 4250,
+    "wall": 2007,
+    "cpuHi": 4415
+   },
+   "cpuChange": -16.7,
+   "wallChange": -14,
+   "cpuDelta": -850,
+   "baseDrift": 2.4
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "errors": [
+  "console.error: THREE.WebGLProgram: Shader Error 0 - VALIDATE_STATUS false\n\nMaterial Name: \nMaterial Type: ShaderMaterial\n\nProgram Info Log: Fragment shader is not compiled.\n\nFRAGMENT\n\nERROR: 0:70: 'tCol' : undeclared identifier\nERROR: 0:70: 'texture' : no matching overloaded function found\nERROR: 0:70: '=' : dimension mismatch\nERROR: 0:70: '=' : cannot convert from 'const mediump float' to 'highp 4-component vector of float'\n\n  65:   for (int i = 0; i < 24; i++) { if (i >= steps) break;\n  66:     vec3 p = o + d * (t0 + ds * (float(i) + .5)); float hh = max(0., length(p) - R);\n  67:     float dR = exp(-hh / hR) * ds, dM = exp(-hh / hM) * ds; odR += dR; odM += dM; odO += ozone(hh) * ds;\n  68:     vec2 sh = rs(p, sunDir, R - 60.); if (sh.x > 0. && sh.x < 1e19) continue; // in the planet's shadow\n  69:     float lt = rs(p, sunDir, Ra).y / 4., lR = 0., lM = 0., lO = 0.;\n> 70:     vec4 lut = texture2D(tCol, vec2(fract(hh * 1e-4), .5)); lR = lut.r * 1e-9; lM = lut.g * 1e-9; lO = lut.b * 1e-9;\n  71:     vec3 at = exp(-(bR * (odR + lR) + bM * 1.1 * (odM + lM) + bO * (odO + lO))); sR += at * dR; sM += at * dM; }\n  72:   float mu = dot(d, sunDir), g = .76;\n  73:   float pR = .0596831 * (1. + mu*mu), pM = .1193662 * ((1. - g*g) * (1. + mu*mu)) / ((2. + g*g) * pow(1. + g*g - 2.*g*mu, 1.5));\n  74:   trans = exp(-(bR * odR + bM * 1.1 * odM + bO * odO));\n  75:   return sunI * (sR * bR * pR + sM * bM * pM);\n  76: }uniform sampler2D tCol, tDep, tAO, tCl; uniform float clOn; uniform mat4 invProj; uniform mat3 camRot; uniform vec3 camPos, sunDir; uniform float logC, aoOn; uniform int steps; uniform vec2 aoPx; varying vec2 vUv; @/three-r170.js:6"
+ ]
+}

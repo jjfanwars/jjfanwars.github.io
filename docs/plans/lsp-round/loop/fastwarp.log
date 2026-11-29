@@ -1,0 +1,12 @@
+ASCENT {"ship":"Lucas I","warp":4,"frames":1,"wallS":0.1,"gameS":0,"st":"pad","ap":null,"pe":null,"fuel":[19993,10000,0],"bot":0,"msPerFrame":24.2,"worstMs":24.2,"topG":0,"topQ":0}
+ASCENT {"ship":"Lucas I","warp":10,"frames":690,"wallS":34.5,"gameS":336,"st":"fly","ap":80.1,"pe":79.2,"fuel":[0,6604,0],"bot":1,"msPerFrame":6.03,"worstMs":26.2,"topG":1.4,"topQ":9.1}
+ASCENT {"ship":"Lucas I","warp":50,"frames":248,"wallS":12.4,"gameS":339,"st":"fly","ap":87.5,"pe":80.2,"fuel":[0,6583,0],"bot":1,"msPerFrame":6.11,"worstMs":98.4,"topG":1.4,"topQ":9.1}
+ASCENT {"ship":"Hopper","warp":10,"frames":308,"wallS":15.4,"gameS":188,"st":"fly","ap":83.1,"pe":80.5,"fuel":[175,0],"bot":0,"msPerFrame":4.53,"worstMs":26.1,"topG":10.1,"topQ":28.4}
+ASCENT {"ship":"Hopper","warp":50,"frames":182,"wallS":9.1,"gameS":211,"st":"fly","ap":225.7,"pe":99.8,"fuel":[0,0],"bot":0,"msPerFrame":3.84,"worstMs":129.8,"topG":9.9,"topQ":28.4}
+ASCENT {"ship":"Heavy","warp":10,"frames":444,"wallS":22.2,"gameS":267,"st":"fly","ap":81.7,"pe":80.9,"fuel":[1080,15000,0],"bot":0,"msPerFrame":4.15,"worstMs":26.6,"topG":4.3,"topQ":10.5}
+ASCENT {"ship":"Atlas Pro","warp":50,"frames":207,"wallS":10.4,"gameS":286,"st":"fly","ap":143.6,"pe":129.8,"fuel":[0,10948,15000,0],"bot":1,"msPerFrame":4.28,"worstMs":114,"topG":2.2,"topQ":24.3}
+ASCENT {"ship":"Atlas Pro","warp":4,"frames":1,"wallS":0.1,"gameS":0,"st":"pad","ap":null,"pe":null,"fuel":[95934,39988,15000,0],"bot":0,"msPerFrame":18.5,"worstMs":18.5,"topG":0,"topQ":0}
+CHUTE {"warp":4,"from":3007,"frames":244,"wallS":12.2,"gameS":49,"st":"dead","landV":0,"why":"Hit the ground at 48 m/s (safe is under 12)"}
+CHUTE {"warp":10,"from":3007,"frames":98,"wallS":4.9,"gameS":49,"st":"dead","landV":0,"why":"Hit the ground at 48 m/s (safe is under 12)"}
+CHUTE {"warp":50,"from":3007,"frames":20,"wallS":1,"gameS":50,"st":"dead","landV":0,"why":"Hit the ground at 48 m/s (safe is under 12)"}
+errors []

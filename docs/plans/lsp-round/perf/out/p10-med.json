@@ -1,0 +1,1055 @@
+{
+ "gfx": "med",
+ "menu": {
+  "passes": [
+   {
+    "label": "shadow",
+    "size": "1024x1024",
+    "perFrame": 1,
+    "calls": 459,
+    "tris": 868344,
+    "ms": 196.6,
+    "avg": 242.7
+   },
+   {
+    "label": "main",
+    "size": "800x450",
+    "perFrame": 1,
+    "calls": 615,
+    "tris": 1326071,
+    "ms": 2390.4,
+    "avg": 2524.8
+   },
+   {
+    "label": "cloud",
+    "size": "400x225",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 9.6,
+    "avg": 11.5
+   },
+   {
+    "label": "cloudBlur",
+    "size": "400x225",
+    "perFrame": 2,
+    "calls": 2,
+    "tris": 4,
+    "ms": 10.1,
+    "avg": 17
+   },
+   {
+    "label": "atmo",
+    "size": "800x450",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 159.7,
+    "avg": 168.6
+   },
+   {
+    "label": "lum",
+    "size": "16x8",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 3.9,
+    "avg": 4.7
+   },
+   {
+    "label": "avg",
+    "size": "1x1",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 0.4,
+    "avg": 1.9
+   },
+   {
+    "label": "bright",
+    "size": "200x112",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 1.2,
+    "avg": 1.2
+   },
+   {
+    "label": "blur",
+    "size": "200x112",
+    "perFrame": 2,
+    "calls": 2,
+    "tris": 4,
+    "ms": 3.4,
+    "avg": 3.6
+   },
+   {
+    "label": "down",
+    "size": "50x28",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 0.5,
+    "avg": 0.5
+   },
+   {
+    "label": "blur",
+    "size": "50x28",
+    "perFrame": 4,
+    "calls": 4,
+    "tris": 8,
+    "ms": 1.4,
+    "avg": 1.6
+   },
+   {
+    "label": "comp",
+    "size": "800x450",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 47.7,
+    "avg": 48.2
+   },
+   {
+    "label": "taa",
+    "size": "800x450",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 38.2,
+    "avg": 49.1
+   },
+   {
+    "label": "sharp",
+    "size": "800x450",
+    "perFrame": 1,
+    "calls": 1,
+    "tris": 2,
+    "ms": 18.1,
+    "avg": 20.2
+   }
+  ],
+  "total": {
+   "calls": 1091,
+   "tris": 2194449,
+   "passMs": 2881.2,
+   "wallMs": 3112
+  },
+  "gfx": "med",
+  "lite": false,
+  "w": 800,
+  "h": 450
+ },
+ "menuState": {
+  "alt": 23,
+  "rOn": false,
+  "clOn": 1,
+  "w": 800,
+  "h": 450,
+  "chunks": 2155
+ },
+ "lights": {
+  "lights": [
+   {
+    "type": "DirectionalLight",
+    "intensity": 3.4,
+    "visibleChain": true,
+    "castShadow": true,
+    "name": "",
+    "parent": "scene"
+   },
+   {
+    "type": "DirectionalLight",
+    "intensity": 0,
+    "visibleChain": true,
+    "castShadow": false,
+    "name": "",
+    "parent": "scene"
+   },
+   {
+    "type": "HemisphereLight",
+    "intensity": 0.238,
+    "visibleChain": true,
+    "castShadow": false,
+    "name": "",
+    "parent": "scene"
+   },
+   {
+    "type": "PointLight",
+    "intensity": 0,
+    "visibleChain": true,
+    "castShadow": false,
+    "name": "",
+    "parent": "scene"
+   },
+   {
+    "type": "PointLight",
+    "intensity": 0,
+    "visibleChain": true,
+    "castShadow": false,
+    "name": "",
+    "parent": "scene"
+   }
+  ],
+  "programs": 106,
+  "byProgram": {
+   "": {
+    "n": 101,
+    "used": 355,
+    "fsLen": 78776,
+    "dir": null,
+    "pt": null,
+    "hemi": null,
+    "dirSh": null,
+    "fragDepth": true,
+    "soft": true
+   },
+   " [terrain]": {
+    "n": 2,
+    "used": 2,
+    "fsLen": 84031,
+    "dir": null,
+    "pt": null,
+    "hemi": null,
+    "dirSh": null,
+    "fragDepth": true,
+    "soft": true
+   },
+   " [terrain moon]": {
+    "n": 1,
+    "used": 5,
+    "fsLen": 84402,
+    "dir": null,
+    "pt": null,
+    "hemi": null,
+    "dirSh": null,
+    "fragDepth": true,
+    "soft": true
+   },
+   "SphericalGaussianBlur": {
+    "n": 1,
+    "used": 1,
+    "fsLen": 6773,
+    "dir": null,
+    "pt": null,
+    "hemi": null,
+    "dirSh": null,
+    "fragDepth": false,
+    "soft": false
+   },
+   "BackgroundCubeMaterial": {
+    "n": 1,
+    "used": 1,
+    "fsLen": 6366,
+    "dir": null,
+    "pt": null,
+    "hemi": null,
+    "dirSh": null,
+    "fragDepth": false,
+    "soft": true
+   }
+  },
+  "materials": 327,
+  "litMaterials": 283,
+  "ext": {
+   "clip": true,
+   "consDepth": true,
+   "timer": false,
+   "halfFloat": true,
+   "float": true,
+   "aniso": 16
+  },
+  "px": {
+   "w": 800,
+   "h": 450,
+   "pr": 1,
+   "dpr": 1,
+   "rs": 1
+  }
+ },
+ "over": {
+  "site": {
+   "w": 800,
+   "h": 450,
+   "rasterised": {
+    "perPixel": {
+     "terrain": 1.43,
+     "water": 0.001,
+     "flora": 0.087,
+     "other": 2.506,
+     "all": 4.024
+    },
+    "covered": {
+     "terrain": 0.419,
+     "water": 0.001,
+     "flora": 0.027,
+     "other": 0.584
+    },
+    "maxLayers": 26,
+    "meshes": 614
+   },
+   "afterEarlyZ": {
+    "perPixel": {
+     "terrain": 0.44,
+     "water": 0,
+     "flora": 0.002,
+     "other": 2.82,
+     "all": 3.262
+    },
+    "covered": {
+     "terrain": 0.419,
+     "water": 0,
+     "flora": 0.001,
+     "other": 0.652
+    },
+    "maxLayers": 23,
+    "meshes": 614
+   },
+   "fractionSavedByEarlyZ": {
+    "terrain": 0.692,
+    "water": 1,
+    "flora": 0.977,
+    "other": -0.125,
+    "all": 0.189
+   },
+   "lists": {
+    "opaque": 469,
+    "transparent": 145,
+    "transmissive": 0
+   }
+  },
+  "siteEast": {
+   "w": 800,
+   "h": 450,
+   "rasterised": {
+    "perPixel": {
+     "terrain": 1.622,
+     "water": 0.002,
+     "flora": 0.089,
+     "other": -0.832,
+     "all": 0.881
+    },
+    "covered": {
+     "terrain": 0.501,
+     "water": 0.002,
+     "flora": 0.036,
+     "other": 0.33
+    },
+    "maxLayers": 7,
+    "meshes": 670
+   },
+   "afterEarlyZ": {
+    "perPixel": {
+     "terrain": 0.539,
+     "water": 0,
+     "flora": 0.046,
+     "other": 0.292,
+     "all": 0.877
+    },
+    "covered": {
+     "terrain": 0.501,
+     "water": 0,
+     "flora": 0.032,
+     "other": 0.384
+    },
+    "maxLayers": 3,
+    "meshes": 670
+   },
+   "fractionSavedByEarlyZ": {
+    "terrain": 0.668,
+    "water": 1,
+    "flora": 0.483,
+    "other": 0,
+    "all": 0.005
+   },
+   "lists": {
+    "opaque": 521,
+    "transparent": 149,
+    "transmissive": 0
+   }
+  },
+  "hangar": {
+   "w": 800,
+   "h": 450,
+   "rasterised": {
+    "perPixel": {
+     "terrain": 1.476,
+     "water": 0.001,
+     "flora": 0.097,
+     "other": 6.433,
+     "all": 8.007
+    },
+    "covered": {
+     "terrain": 0.47,
+     "water": 0.001,
+     "flora": 0.03,
+     "other": 0.946
+    },
+    "maxLayers": 26,
+    "meshes": 601
+   },
+   "afterEarlyZ": {
+    "perPixel": {
+     "terrain": 0.504,
+     "water": 0,
+     "flora": 0,
+     "other": 7.019,
+     "all": 7.522
+    },
+    "covered": {
+     "terrain": 0.47,
+     "water": 0,
+     "flora": 0,
+     "other": 1
+    },
+    "maxLayers": 21,
+    "meshes": 601
+   },
+   "fractionSavedByEarlyZ": {
+    "terrain": 0.659,
+    "water": 1,
+    "flora": 1,
+    "other": -0.091,
+    "all": 0.061
+   },
+   "lists": {
+    "opaque": 456,
+    "transparent": 145,
+    "transmissive": 0
+   }
+  },
+  "fly2km": {
+   "w": 800,
+   "h": 450,
+   "rasterised": {
+    "perPixel": {
+     "terrain": 0.826,
+     "water": 0.378,
+     "flora": 0,
+     "other": -0.811,
+     "all": 0.393
+    },
+    "covered": {
+     "terrain": 0.445,
+     "water": 0.378,
+     "flora": 0,
+     "other": 0.006
+    },
+    "maxLayers": 11,
+    "meshes": 496
+   },
+   "afterEarlyZ": {
+    "perPixel": {
+     "terrain": 0.468,
+     "water": 0.257,
+     "flora": 0,
+     "other": -0.458,
+     "all": 0.268
+    },
+    "covered": {
+     "terrain": 0.445,
+     "water": 0.257,
+     "flora": 0,
+     "other": 0.006
+    },
+    "maxLayers": 5,
+    "meshes": 496
+   },
+   "fractionSavedByEarlyZ": {
+    "terrain": 0.433,
+    "water": 0.32,
+    "flora": 0,
+    "other": 0,
+    "all": 0.318
+   },
+   "lists": {
+    "opaque": 349,
+    "transparent": 147,
+    "transmissive": 0
+   }
+  },
+  "orbit": {
+   "w": 800,
+   "h": 450,
+   "rasterised": {
+    "perPixel": {
+     "terrain": 0.157,
+     "water": 0.087,
+     "flora": 0,
+     "other": -0.15,
+     "all": 0.094
+    },
+    "covered": {
+     "terrain": 0.085,
+     "water": 0.087,
+     "flora": 0,
+     "other": 0.004
+    },
+    "maxLayers": 7,
+    "meshes": 235
+   },
+   "afterEarlyZ": {
+    "perPixel": {
+     "terrain": 0.09,
+     "water": 0.083,
+     "flora": 0,
+     "other": -0.085,
+     "all": 0.088
+    },
+    "covered": {
+     "terrain": 0.085,
+     "water": 0.083,
+     "flora": 0,
+     "other": 0.004
+    },
+    "maxLayers": 3,
+    "meshes": 235
+   },
+   "fractionSavedByEarlyZ": {
+    "terrain": 0.427,
+    "water": 0.046,
+    "flora": 0,
+    "other": 0,
+    "all": 0.064
+   },
+   "lists": {
+    "opaque": 186,
+    "transparent": 49,
+    "transmissive": 0
+   }
+  }
+ },
+ "sea": {
+  "site": {
+   "visible": 842,
+   "inFrustum": 278,
+   "withWater": 405,
+   "deep10": 328,
+   "deep30": 321,
+   "deep10InFrustum": 113,
+   "deep30InFrustum": 112,
+   "trisTerrainInFrustum": 711680,
+   "trisDeep10InFrustum": 289280,
+   "casters": 318,
+   "castersInFrustum": 102,
+   "flatCasters": {
+    "r02": 318,
+    "r05": 318,
+    "r10": 318
+   },
+   "casterLevels": {
+    "12": 72,
+    "13": 70,
+    "14": 80,
+    "15": 96
+   },
+   "levels": {
+    "4": 20,
+    "5": 72,
+    "6": 72,
+    "7": 72,
+    "8": 72,
+    "9": 72,
+    "10": 72,
+    "11": 72,
+    "12": 72,
+    "13": 70,
+    "14": 80,
+    "15": 96
+   },
+   "underwaterCasters": 0,
+   "skirtTrisShare": 0.2
+  },
+  "siteEast": {
+   "visible": 830,
+   "inFrustum": 283,
+   "withWater": 405,
+   "deep10": 328,
+   "deep30": 321,
+   "deep10InFrustum": 116,
+   "deep30InFrustum": 111,
+   "trisTerrainInFrustum": 724480,
+   "trisDeep10InFrustum": 296960,
+   "casters": 308,
+   "castersInFrustum": 109,
+   "flatCasters": {
+    "r02": 308,
+    "r05": 308,
+    "r10": 308
+   },
+   "casterLevels": {
+    "12": 81,
+    "13": 70,
+    "14": 65,
+    "15": 92
+   },
+   "levels": {
+    "4": 20,
+    "5": 72,
+    "6": 72,
+    "7": 72,
+    "8": 72,
+    "9": 72,
+    "10": 72,
+    "11": 70,
+    "12": 81,
+    "13": 70,
+    "14": 65,
+    "15": 92
+   },
+   "underwaterCasters": 0,
+   "skirtTrisShare": 0.2
+  },
+  "hangar": {
+   "visible": 842,
+   "inFrustum": 282,
+   "withWater": 405,
+   "deep10": 328,
+   "deep30": 321,
+   "deep10InFrustum": 113,
+   "deep30InFrustum": 112,
+   "trisTerrainInFrustum": 721920,
+   "trisDeep10InFrustum": 289280,
+   "casters": 318,
+   "castersInFrustum": 106,
+   "flatCasters": {
+    "r02": 318,
+    "r05": 318,
+    "r10": 318
+   },
+   "casterLevels": {
+    "12": 72,
+    "13": 70,
+    "14": 80,
+    "15": 96
+   },
+   "levels": {
+    "4": 20,
+    "5": 72,
+    "6": 72,
+    "7": 72,
+    "8": 72,
+    "9": 72,
+    "10": 72,
+    "11": 72,
+    "12": 72,
+    "13": 70,
+    "14": 80,
+    "15": 96
+   },
+   "underwaterCasters": 0,
+   "skirtTrisShare": 0.2
+  },
+  "fly2km": {
+   "visible": 500,
+   "inFrustum": 157,
+   "withWater": 418,
+   "deep10": 339,
+   "deep30": 331,
+   "deep10InFrustum": 119,
+   "deep30InFrustum": 116,
+   "trisTerrainInFrustum": 401920,
+   "trisDeep10InFrustum": 304640,
+   "casters": 0,
+   "castersInFrustum": 0,
+   "flatCasters": {
+    "r02": 0,
+    "r05": 0,
+    "r10": 0
+   },
+   "casterLevels": {},
+   "levels": {
+    "3": 8,
+    "4": 36,
+    "5": 72,
+    "6": 72,
+    "7": 72,
+    "8": 72,
+    "9": 78,
+    "10": 66,
+    "11": 24
+   },
+   "underwaterCasters": 0,
+   "skirtTrisShare": 0.2
+  },
+  "orbit": {
+   "visible": 176,
+   "inFrustum": 49,
+   "withWater": 167,
+   "deep10": 102,
+   "deep30": 101,
+   "deep10InFrustum": 26,
+   "deep30InFrustum": 25,
+   "trisTerrainInFrustum": 125440,
+   "trisDeep10InFrustum": 66560,
+   "casters": 0,
+   "castersInFrustum": 0,
+   "flatCasters": {
+    "r02": 0,
+    "r05": 0,
+    "r10": 0
+   },
+   "casterLevels": {},
+   "levels": {
+    "2": 16,
+    "3": 48,
+    "4": 48,
+    "5": 64
+   },
+   "underwaterCasters": 0,
+   "skirtTrisShare": 0.2
+  }
+ },
+ "screens": {
+  "sizes": {
+   "tele": "512x256 mats 4",
+   "orbit": "512x256 mats 2",
+   "graph": "512x256 mats 2",
+   "net": "512x256 mats 1",
+   "wx": "512x256 mats 1",
+   "map": "1024x512 mats 3",
+   "sys": "512x256 mats 2",
+   "code": "512x256 mats 1"
+  },
+  "drawMs": {
+   "tele": 0.1,
+   "orbit": 0.1,
+   "graph": 0,
+   "net": 0,
+   "wx": 0,
+   "map": 3.9,
+   "sys": 0,
+   "code": 0
+  },
+  "uploads": 0,
+  "nearMC": true,
+  "distToMC": 85,
+  "logicFrameMs": {
+   "quiet": 8,
+   "redraw": 12.6
+  }
+ },
+ "buildHome": {
+  "builtChunks": 514,
+  "ms": 1658,
+  "msPerChunk": 3.23,
+  "incl": [
+   {
+    "fn": "evaluate :305",
+    "ms": 1607.8
+   },
+   {
+    "fn": "(anon) :1",
+    "ms": 1607.8
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "ms": 1607.6
+   },
+   {
+    "fn": "build game.js:812",
+    "ms": 1597.7
+   },
+   {
+    "fn": "noise3 game.js:29",
+    "ms": 1172
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "ms": 1078.2
+   },
+   {
+    "fn": "fbm game.js:36",
+    "ms": 1064.1
+   },
+   {
+    "fn": "hsh game.js:28",
+    "ms": 376.3
+   },
+   {
+    "fn": "colorAt game.js:151",
+    "ms": 312.1
+   },
+   {
+    "fn": "ridged game.js:37",
+    "ms": 261
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "ms": 47.5
+   },
+   {
+    "fn": "computeVertexNormals three-r170.js:7:112190",
+    "ms": 26.1
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "ms": 18.5
+   },
+   {
+    "fn": "setIndex three-r170.js:7:106281",
+    "ms": 16.1
+   },
+   {
+    "fn": "setAttribute three-r170.js:7:106492",
+    "ms": 7.7
+   },
+   {
+    "fn": "fromBufferAttribute three-r170.js:7:41723",
+    "ms": 7.7
+   },
+   {
+    "fn": "setFromBufferAttribute three-r170.js:7:42413",
+    "ms": 7.3
+   },
+   {
+    "fn": "computeBoundingSphere three-r170.js:7:109350",
+    "ms": 7.3
+   },
+   {
+    "fn": "Bs three-r170.js:7:116279",
+    "ms": 5.1
+   },
+   {
+    "fn": "Lr three-r170.js:7:64947",
+    "ms": 4.2
+   },
+   {
+    "fn": "updateTree game.js:908",
+    "ms": 3.8
+   },
+   {
+    "fn": "Gn three-r170.js:7:3518",
+    "ms": 2.2
+   },
+   {
+    "fn": "Es three-r170.js:7:105886",
+    "ms": 2
+   },
+   {
+    "fn": "setXYZ three-r170.js:7:103076",
+    "ms": 2
+   }
+  ],
+  "self": [
+   {
+    "fn": "noise3 game.js:29",
+    "selfMs": 823.4
+   },
+   {
+    "fn": "hsh game.js:28",
+    "selfMs": 376.3
+   },
+   {
+    "fn": "fbm game.js:36",
+    "selfMs": 144.5
+   },
+   {
+    "fn": "build game.js:812",
+    "selfMs": 111.9
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "selfMs": 47.5
+   },
+   {
+    "fn": "ridged game.js:37",
+    "selfMs": 30.4
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "selfMs": 27.8
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "selfMs": 18.5
+   },
+   {
+    "fn": "setIndex three-r170.js:7:106281",
+    "selfMs": 16.1
+   },
+   {
+    "fn": "computeVertexNormals three-r170.js:7:112190",
+    "selfMs": 11.1
+   },
+   {
+    "fn": "setAttribute three-r170.js:7:106492",
+    "selfMs": 7.7
+   },
+   {
+    "fn": "fromBufferAttribute three-r170.js:7:41723",
+    "selfMs": 7.7
+   },
+   {
+    "fn": "setFromBufferAttribute three-r170.js:7:42413",
+    "selfMs": 7.3
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "selfMs": 4.6
+   }
+  ]
+ },
+ "buildMoon": {
+  "builtChunks": 290,
+  "ms": 2654,
+  "msPerChunk": 9.15,
+  "incl": [
+   {
+    "fn": "evaluate :305",
+    "ms": 2621.2
+   },
+   {
+    "fn": "(anon) :1",
+    "ms": 2621.2
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "ms": 2620.9
+   },
+   {
+    "fn": "build game.js:812",
+    "ms": 2612.9
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "ms": 1566.1
+   },
+   {
+    "fn": "fbm game.js:36",
+    "ms": 950.2
+   },
+   {
+    "fn": "noise3 game.js:29",
+    "ms": 831.1
+   },
+   {
+    "fn": "microCraters game.js:111",
+    "ms": 662.5
+   },
+   {
+    "fn": "colorAt game.js:151",
+    "ms": 587.8
+   },
+   {
+    "fn": "mareAt game.js:110",
+    "ms": 375.2
+   },
+   {
+    "fn": "hsh game.js:28",
+    "ms": 282
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "ms": 28.2
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "ms": 22.3
+   },
+   {
+    "fn": "(anon) game.js:813",
+    "ms": 5.5
+   },
+   {
+    "fn": "setIndex three-r170.js:7:106281",
+    "ms": 4.8
+   },
+   {
+    "fn": "setFromBufferAttribute three-r170.js:7:42413",
+    "ms": 4.2
+   },
+   {
+    "fn": "computeBoundingSphere three-r170.js:7:109350",
+    "ms": 4.2
+   },
+   {
+    "fn": "normalize three-r170.js:7:39496",
+    "ms": 2.9
+   },
+   {
+    "fn": "Bs three-r170.js:7:116279",
+    "ms": 2.6
+   },
+   {
+    "fn": "Lr three-r170.js:7:64947",
+    "ms": 2.2
+   },
+   {
+    "fn": "divideScalar three-r170.js:7:38129",
+    "ms": 1.8
+   },
+   {
+    "fn": "setAttribute three-r170.js:7:106492",
+    "ms": 1.1
+   },
+   {
+    "fn": "updateTree game.js:908",
+    "ms": 0.9
+   },
+   {
+    "fn": "length three-r170.js:7:39348",
+    "ms": 0.7
+   }
+  ],
+  "self": [
+   {
+    "fn": "microCraters game.js:111",
+    "selfMs": 662.5
+   },
+   {
+    "fn": "noise3 game.js:29",
+    "selfMs": 586.5
+   },
+   {
+    "fn": "build game.js:812",
+    "selfMs": 410.6
+   },
+   {
+    "fn": "colorAt game.js:151",
+    "selfMs": 371.2
+   },
+   {
+    "fn": "hsh game.js:28",
+    "selfMs": 282
+   },
+   {
+    "fn": "fbm game.js:36",
+    "selfMs": 134.5
+   },
+   {
+    "fn": "heightAt game.js:119",
+    "selfMs": 124.8
+   },
+   {
+    "fn": "(garbage collector) :0",
+    "selfMs": 28.2
+   },
+   {
+    "fn": "cubeDir game.js:805",
+    "selfMs": 22.3
+   },
+   {
+    "fn": "updateTerrain game.js:925",
+    "selfMs": 6.3
+   },
+   {
+    "fn": "(anon) game.js:813",
+    "selfMs": 5.3
+   },
+   {
+    "fn": "setIndex three-r170.js:7:106281",
+    "selfMs": 4.8
+   },
+   {
+    "fn": "setFromBufferAttribute three-r170.js:7:42413",
+    "selfMs": 4.2
+   },
+   {
+    "fn": "Lr three-r170.js:7:64947",
+    "selfMs": 1.7
+   }
+  ]
+ },
+ "errors": []
+}

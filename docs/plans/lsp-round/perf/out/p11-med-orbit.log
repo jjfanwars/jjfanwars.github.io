@@ -1,0 +1,21 @@
+[0s] gpu pid 10309
+[33s] setup {"terrChunks":{"n":326,"v":206,"w":287,"wv":167}} {"w":800,"h":450,"cl":"400x225","sh":1024,"atmoSteps":10,"cloudSteps":40,"clOn":1,"lite":true,"taa":true}
+[35s] frame {"cpu":1200,"min":1185,"max":1280,"wall":325}
+[37s] main {"cpu":635,"min":630,"max":660,"wall":166} +shadow {"cpu":690,"min":665,"max":690,"wall":184}
+[40s] atmo {"cpu":198,"min":198,"max":202,"wall":55}
+[41s] cloud {"cpu":100,"min":99,"max":102,"wall":27}
+[41s] cloudBlur x2 {"cpu":26,"min":24,"max":26,"wall":7}
+[42s] taa {"cpu":118,"min":117,"max":124,"wall":33}
+[42s] sharp {"cpu":36,"min":36,"max":37,"wall":10}
+[43s] ssao {"cpu":33,"min":33,"max":37,"wall":8}
+[43s] rays (+4 blurs not counted) {"cpu":19,"min":18,"max":21,"wall":5}
+[43s] comp {"cpu":48,"min":46,"max":49,"wall":12}
+[44s] bloom chain (bright, 6 blurs, down) {"cpu":11,"min":10,"max":11,"wall":3}
+[44s] lum+avg {"cpu":0,"min":0,"max":1,"wall":0}
+[44s] copy (reference: 1 texture tap per pixel, full res) {"cpu":42,"min":42,"max":43,"wall":14}
+[47s] M hide terrain (and its water) [ret 206 hits null] main: base cpu 650/655 wall 171/173 -> abl cpu 85 wall 29 => cpu -87% wall -83.1% (drift 0.8%)
+[51s] A atmo: sun-ward march 4 steps -> 1 step (about what one LUT tap would cost instead) [ret true hits null] atmo: base cpu 199/198 wall 54/52 -> abl cpu 186 wall 50 => cpu -6.3% wall -5.7% (drift -0.5%)
+[55s] F terrain: fragment shader cut to vertex colour (vertex shader, varyings, triangles and log depth all kept): the pure per-pixel share [ret undefined hits 1] main: base cpu 670/660 wall 175/174 -> abl cpu 335 wall 90 => cpu -49.6% wall -48.4% (drift -1.5%)
+[57s] F water: fragment shader cut to a constant (the rest kept) [ret undefined hits 1] main: base cpu 660/660 wall 174/173 -> abl cpu 525 wall 136 => cpu -20.5% wall -21.6% (drift 0%)
+[59s] W sea floor under deep water hidden (chunks whose highest point is below -10 m) [ret 102 hits null] main: base cpu 660/665 wall 173/176 -> abl cpu 375 wall 103 => cpu -43.4% wall -41% (drift 0.8%)
+errors []

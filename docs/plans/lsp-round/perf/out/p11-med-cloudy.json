@@ -1,0 +1,219 @@
+{
+ "gfx": "med",
+ "scene": "cloudy",
+ "rows": [
+  {
+   "name": "C cloud: steps halved",
+   "ret": "40->20",
+   "hits": null,
+   "pass": "cloud",
+   "base": [
+    {
+     "cpu": 73,
+     "wall": 19,
+     "cpuHi": 74
+    },
+    {
+     "cpu": 76,
+     "wall": 21,
+     "cpuHi": 76
+    }
+   ],
+   "abl": {
+    "cpu": 55,
+    "wall": 15,
+    "cpuHi": 55
+   },
+   "cpuChange": -26.2,
+   "wallChange": -25,
+   "cpuDelta": -19,
+   "baseDrift": 4.1
+  },
+  {
+   "name": "C cloud: light march 5 -> 2 steps",
+   "ret": true,
+   "hits": null,
+   "pass": "cloud",
+   "base": [
+    {
+     "cpu": 76,
+     "wall": 21,
+     "cpuHi": 76
+    },
+    {
+     "cpu": 74,
+     "wall": 19,
+     "cpuHi": 76
+    }
+   ],
+   "abl": {
+    "cpu": 59,
+    "wall": 17,
+    "cpuHi": 66
+   },
+   "cpuChange": -21.3,
+   "wallChange": -15,
+   "cpuDelta": -16,
+   "baseDrift": -2.6
+  },
+  {
+   "name": "C cloud: 8-step sun transmittance -> constant",
+   "ret": true,
+   "hits": null,
+   "pass": "cloud",
+   "base": [
+    {
+     "cpu": 74,
+     "wall": 19,
+     "cpuHi": 76
+    },
+    {
+     "cpu": 73,
+     "wall": 19,
+     "cpuHi": 74
+    }
+   ],
+   "abl": {
+    "cpu": 73,
+    "wall": 20,
+    "cpuHi": 78
+   },
+   "cpuChange": -0.7,
+   "wallChange": 5.3,
+   "cpuDelta": 0,
+   "baseDrift": -1.4
+  },
+  {
+   "name": "C cloud cover 0 (clear sky: what an empty march costs)",
+   "hits": null,
+   "pass": "cloud",
+   "base": [
+    {
+     "cpu": 73,
+     "wall": 19,
+     "cpuHi": 74
+    },
+    {
+     "cpu": 71,
+     "wall": 19,
+     "cpuHi": 74
+    }
+   ],
+   "abl": {
+    "cpu": 214,
+    "wall": 56,
+    "cpuHi": 220
+   },
+   "cpuChange": 197.2,
+   "wallChange": 194.7,
+   "cpuDelta": 142,
+   "baseDrift": -2.7
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "passes": {
+  "frame": {
+   "cpu": 2215,
+   "min": 2125,
+   "max": 2430,
+   "wall": 644
+  },
+  "main": {
+   "cpu": 960,
+   "min": 900,
+   "max": 1035,
+   "wall": 301
+  },
+  "mainPlusShadow": {
+   "cpu": 1715,
+   "min": 1455,
+   "max": 1725,
+   "wall": 511
+  },
+  "atmo": {
+   "cpu": 337,
+   "min": 328,
+   "max": 343,
+   "wall": 90
+  },
+  "cloud": {
+   "cpu": 76,
+   "min": 73,
+   "max": 78,
+   "wall": 21
+  },
+  "cloudBlur x2": {
+   "cpu": 25,
+   "min": 24,
+   "max": 26,
+   "wall": 6
+  },
+  "taa": {
+   "cpu": 118,
+   "min": 117,
+   "max": 118,
+   "wall": 33
+  },
+  "sharp": {
+   "cpu": 39,
+   "min": 36,
+   "max": 41,
+   "wall": 11
+  },
+  "ssao": {
+   "cpu": 33,
+   "min": 33,
+   "max": 36,
+   "wall": 9
+  },
+  "rays (+4 blurs not counted)": {
+   "cpu": 20,
+   "min": 19,
+   "max": 20,
+   "wall": 6
+  },
+  "comp": {
+   "cpu": 134,
+   "min": 134,
+   "max": 144,
+   "wall": 34
+  },
+  "bloom chain (bright, 6 blurs, down)": {
+   "cpu": 10,
+   "min": 10,
+   "max": 11,
+   "wall": 3
+  },
+  "lum+avg": {
+   "cpu": 0,
+   "min": 0,
+   "max": 1,
+   "wall": 0
+  },
+  "copy (reference: 1 texture tap per pixel, full res)": {
+   "cpu": 42,
+   "min": 42,
+   "max": 42,
+   "wall": 13
+  }
+ },
+ "errors": []
+}

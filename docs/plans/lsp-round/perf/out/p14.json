@@ -1,0 +1,129 @@
+{
+ "on foot, spawn view": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.43,
+   "terrainPx": 0.419,
+   "floraFragPerPx": 0.083,
+   "floraPx": 0.026,
+   "nT": 1326,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0.001,
+   "terrainPx": 0.001,
+   "floraFragPerPx": 0.002,
+   "floraPx": 0.001,
+   "nT": 1326,
+   "nF": 223
+  }
+ },
+ "inside the hangar, facing the stand": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.476,
+   "terrainPx": 0.47,
+   "floraFragPerPx": 0.093,
+   "floraPx": 0.029,
+   "nT": 1326,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0,
+   "terrainPx": 0,
+   "floraFragPerPx": 0,
+   "floraPx": 0,
+   "nT": 1326,
+   "nF": 223
+  }
+ },
+ "inside the hangar, facing the other way": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.438,
+   "terrainPx": 0.475,
+   "floraFragPerPx": 0.039,
+   "floraPx": 0.019,
+   "nT": 1318,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0.005,
+   "terrainPx": 0.005,
+   "floraFragPerPx": 0.008,
+   "floraPx": 0.006,
+   "nT": 1318,
+   "nF": 223
+  }
+ },
+ "mission control, ground floor": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.599,
+   "terrainPx": 0.506,
+   "floraFragPerPx": 0.12,
+   "floraPx": 0.031,
+   "nT": 1298,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0,
+   "terrainPx": 0,
+   "floraFragPerPx": 0.001,
+   "floraPx": 0.001,
+   "nT": 1298,
+   "nF": 223
+  }
+ },
+ "pilot seat on the pad (cabin view)": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.359,
+   "terrainPx": 0.563,
+   "floraFragPerPx": 0.028,
+   "floraPx": 0.016,
+   "nT": 1298,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0.434,
+   "terrainPx": 0.413,
+   "floraFragPerPx": 0.018,
+   "floraPx": 0.015,
+   "nT": 1298,
+   "nF": 223
+  }
+ },
+ "cabin, standing (walk view)": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.265,
+   "terrainPx": 0.492,
+   "floraFragPerPx": 0.028,
+   "floraPx": 0.017,
+   "nT": 1298,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0.098,
+   "terrainPx": 0.095,
+   "floraFragPerPx": 0.004,
+   "floraPx": 0.004,
+   "nT": 1298,
+   "nF": 223
+  }
+ },
+ "pad, chase view": {
+  "shadedToday": {
+   "terrainFragPerPx": 1.408,
+   "terrainPx": 0.548,
+   "floraFragPerPx": 0.044,
+   "floraPx": 0.025,
+   "nT": 1318,
+   "nF": 223
+  },
+  "behindOpaqueOccluders": {
+   "terrainFragPerPx": 0.451,
+   "terrainPx": 0.408,
+   "floraFragPerPx": 0.028,
+   "floraPx": 0.022,
+   "nT": 1318,
+   "nF": 223
+  }
+ },
+ "errors": []
+}

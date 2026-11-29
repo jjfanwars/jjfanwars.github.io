@@ -1,0 +1,263 @@
+{
+ "gfx": "med",
+ "scene": "site",
+ "rows": [
+  {
+   "name": "A atmo: sun-ward march 4 steps -> 1 step (about what one LUT tap would cost instead)",
+   "ret": true,
+   "hits": null,
+   "pass": "atmo",
+   "base": [
+    {
+     "cpu": 340,
+     "wall": 92,
+     "cpuHi": 340
+    },
+    {
+     "cpu": 339,
+     "wall": 90,
+     "cpuHi": 349
+    }
+   ],
+   "abl": {
+    "cpu": 284,
+    "wall": 75,
+    "cpuHi": 295
+   },
+   "cpuChange": -16.3,
+   "wallChange": -17.6,
+   "cpuDelta": -55,
+   "baseDrift": -0.3
+  },
+  {
+   "name": "G terrain: texture taps only for materials that have weight here (> 1%): the proposed tap diet, same picture",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5695,
+     "wall": 1506,
+     "cpuHi": 5710
+    },
+    {
+     "cpu": 5805,
+     "wall": 1552,
+     "cpuHi": 5865
+    }
+   ],
+   "abl": {
+    "cpu": 4250,
+    "wall": 1121,
+    "cpuHi": 4300
+   },
+   "cpuChange": -26.1,
+   "wallChange": -26.7,
+   "cpuDelta": -1500,
+   "baseDrift": 1.9
+  },
+  {
+   "name": "G terrain: normal-map taps off only (colour taps kept)",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5805,
+     "wall": 1552,
+     "cpuHi": 5865
+    },
+    {
+     "cpu": 5390,
+     "wall": 1430,
+     "cpuHi": 5495
+    }
+   ],
+   "abl": {
+    "cpu": 5365,
+    "wall": 1410,
+    "cpuHi": 5450
+   },
+   "cpuChange": -4.2,
+   "wallChange": -5.4,
+   "cpuDelta": -232,
+   "baseDrift": -7.1
+  },
+  {
+   "name": "G terrain: colour taps off only (normal maps kept)",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5390,
+     "wall": 1430,
+     "cpuHi": 5495
+    },
+    {
+     "cpu": 5310,
+     "wall": 1400,
+     "cpuHi": 5330
+    }
+   ],
+   "abl": {
+    "cpu": 3650,
+    "wall": 963,
+    "cpuHi": 3720
+   },
+   "cpuChange": -31.8,
+   "wallChange": -31.9,
+   "cpuDelta": -1700,
+   "baseDrift": -1.5
+  },
+  {
+   "name": "G terrain: the 64 m second-scale colour tap dropped (4 taps fewer)",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5310,
+     "wall": 1400,
+     "cpuHi": 5330
+    },
+    {
+     "cpu": 5720,
+     "wall": 1514,
+     "cpuHi": 5760
+    }
+   ],
+   "abl": {
+    "cpu": 4785,
+    "wall": 1263,
+    "cpuHi": 4805
+   },
+   "cpuChange": -13.2,
+   "wallChange": -13.3,
+   "cpuDelta": -730,
+   "baseDrift": 7.7
+  },
+  {
+   "name": "F terrain: fragment shader cut to vertex colour (vertex shader, varyings, triangles and log depth all kept): the pure per-pixel share",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5720,
+     "wall": 1514,
+     "cpuHi": 5760
+    },
+    {
+     "cpu": 5460,
+     "wall": 1435,
+     "cpuHi": 5695
+    }
+   ],
+   "abl": {
+    "cpu": 2105,
+    "wall": 567,
+    "cpuHi": 2205
+   },
+   "cpuChange": -62.3,
+   "wallChange": -61.5,
+   "cpuDelta": -3485,
+   "baseDrift": -4.5
+  },
+  {
+   "name": "F water: fragment shader cut to a constant (the rest kept)",
+   "hits": 1,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5460,
+     "wall": 1435,
+     "cpuHi": 5695
+    },
+    {
+     "cpu": 5515,
+     "wall": 1442,
+     "cpuHi": 5595
+    }
+   ],
+   "abl": {
+    "cpu": 5825,
+    "wall": 1547,
+    "cpuHi": 5955
+   },
+   "cpuChange": 6.2,
+   "wallChange": 7.5,
+   "cpuDelta": 338,
+   "baseDrift": 1
+  },
+  {
+   "name": "F flora: basic material (triangles kept): how much of the trees is shading, how much is triangle throughput",
+   "ret": 223,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5515,
+     "wall": 1442,
+     "cpuHi": 5595
+    },
+    {
+     "cpu": 5295,
+     "wall": 1384,
+     "cpuHi": 5530
+    }
+   ],
+   "abl": {
+    "cpu": 5500,
+    "wall": 1446,
+    "cpuHi": 5670
+   },
+   "cpuChange": 1.8,
+   "wallChange": 2.3,
+   "cpuDelta": 95,
+   "baseDrift": -4
+  },
+  {
+   "name": "F everything lit -> one cheap unlit material per mesh (triangles kept): the whole per-pixel + per-vertex shading share of the main pass",
+   "ret": 1941,
+   "hits": null,
+   "pass": "main",
+   "base": [
+    {
+     "cpu": 5295,
+     "wall": 1384,
+     "cpuHi": 5530
+    },
+    {
+     "cpu": 5525,
+     "wall": 1458,
+     "cpuHi": 5695
+    }
+   ],
+   "abl": {
+    "cpu": 1400,
+    "wall": 401,
+    "cpuHi": 1645
+   },
+   "cpuChange": -74.1,
+   "wallChange": -71.8,
+   "cpuDelta": -4010,
+   "baseDrift": 4.3
+  }
+ ],
+ "setup": {
+  "terrChunks": {
+   "n": 1326,
+   "v": 872,
+   "w": 706,
+   "wv": 405
+  }
+ },
+ "px": {
+  "w": 800,
+  "h": 450,
+  "cl": "400x225",
+  "sh": 1024,
+  "atmoSteps": 10,
+  "cloudSteps": 40,
+  "clOn": 1,
+  "lite": true,
+  "taa": true
+ },
+ "errors": []
+}

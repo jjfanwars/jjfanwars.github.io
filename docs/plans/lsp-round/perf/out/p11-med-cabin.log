@@ -1,0 +1,18 @@
+[0s] gpu pid 10522
+[33s] setup {"terrChunks":{"n":1298,"v":851,"w":706,"wv":405}} {"w":800,"h":450,"cl":"400x225","sh":1024,"atmoSteps":10,"cloudSteps":40,"clOn":1,"lite":true,"taa":true}
+[43s] frame {"cpu":5910,"min":5840,"max":5970,"wall":1559}
+[59s] main {"cpu":5075,"min":5030,"max":5095,"wall":1322} +shadow {"cpu":5375,"min":5345,"max":5610,"wall":1392}
+[64s] atmo {"cpu":333,"min":332,"max":338,"wall":92}
+[64s] cloud {"cpu":46,"min":46,"max":47,"wall":14}
+[65s] cloudBlur x2 {"cpu":24,"min":24,"max":26,"wall":7}
+[66s] taa {"cpu":119,"min":118,"max":121,"wall":34}
+[66s] sharp {"cpu":37,"min":36,"max":38,"wall":9}
+[66s] ssao {"cpu":33,"min":33,"max":36,"wall":9}
+[67s] rays (+4 blurs not counted) {"cpu":19,"min":19,"max":21,"wall":5}
+[68s] comp {"cpu":107,"min":107,"max":108,"wall":29}
+[68s] bloom chain (bright, 6 blurs, down) {"cpu":10,"min":10,"max":11,"wall":3}
+[68s] lum+avg {"cpu":0,"min":0,"max":1,"wall":0}
+[68s] copy (reference: 1 texture tap per pixel, full res) {"cpu":43,"min":42,"max":50,"wall":13}
+[86s] M hide terrain (and its water) [ret 851 hits null] main: base cpu 4845/4920 wall 1252/1278 -> abl cpu 1045 wall 278 => cpu -78.6% wall -78% (drift 1.5%)
+[96s] A atmo: no march when the view ray through the air is shorter than 60 m (walls, cabin, the rocket in close-up) [ret true hits null] atmo: base cpu 331/336 wall 87/91 -> abl cpu 231 wall 63 => cpu -30.7% wall -29.2% (drift 1.5%)
+errors []
